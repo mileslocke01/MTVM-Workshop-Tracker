@@ -1,0 +1,256 @@
+name: MTVM Workshop Tracker
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 7,19 * * *'
+      timezone: 'America/St_Johns'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: workshop-tracker
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Collect Steam Workshop statistics
+        run: |
+          python3 <<'PY'
+          import json
+          import time
+          import urllib.request
+          import urllib.parse
+          from pathlib import Path
+          from datetime import datetime, timezone
+
+          MODS = [
+              ("BRP", "3818579618", 55, 199, 5),
+              ("MTVM50", "3842230025", 22, 79, 2),
+              ("MTVM408", "3842450523", 24, 119, 8),
+              ("MTVM308", "3842661346", 36, 85, 4),
+              ("MTVM Attachments", "3842684301", 44, 119, 6),
+              ("MTVM Ammo", "3843276988", 25, 56, 3),
+              ("MTVM338", "3843587482", 26, 71, 6),
+              ("MTVM300PRC", "3843872999", 23, 49, 3),
+              ("MTVM300WM", "3845419659", 7, 34, 1),
+              ("MTVM3006", "3845419090", 6, 25, 1),
+              ("MTVM Bevs", "3846225397", 5, 8, 1),
+          ]
+
+          URL = (
+              "https://api.steampowered.com/"
+              "ISteamRemoteStorage/GetPublishedFileDetails/v1/"
+          )
+
+          def ratio(subs, views):
+              return round(subs / views * 100, 1) if views else None
+
+          def totals(items):
+              result = {
+                  k: sum(i[k] for i in items)
+                  for k in ("subscribers", "visitors", "favorites")
+              }
+              result["conversion_pct"] = ratio(
+                  result["subscribers"], result["visitors"]
+              )
+              return result
+
+          data = Path("data")
+          data.mkdir(exist_ok=True)
+
+          latest = data / "latest.json"
+          history = data / "history.jsonl"
+          baseline_file = data / "baseline.json"
+
+          baseline_items = [
+              {
+                  "name": name,
+                  "id": item_id,
+                  "subscribers": subs,
+                  "visitors": views,
+                  "favorites": favs,
+                  "conversion_pct": ratio(subs, views),
+                  "subscriber_peak": subs,
+              }
+              for name, item_id, subs, views, favs in MODS
+          ]
+
+          baseline_items.sort(
+              key=lambda x: -x["visitors"]
+          )
+
+          baseline = {
+              "collected_at": "2026-11-27T14:01:00Z",
+              "source": "Verified pre-update screenshots",
+              "items": baseline_items,
+              "totals": totals(baseline_items),
+          }
+
+          previous = (
+              json.loads(latest.read_text())
+              if latest.exists() else baseline
+          )
+
+          old = {
+              i["id"]: i for i in previous["items"]
+          }
+
+          payload = {"itemcount": len(MODS)}
+
+          for index, mod in enumerate(MODS):
+              payload[f"publishedfileids[{index}]"] = mod[1]
+
+          request = urllib.request.Request(
+              URL,
+              data=urllib.parse.urlencode(payload).encode(),
+              headers={
+                  "Content-Type":
+                      "application/x-www-form-urlencoded",
+                  "User-Agent": "MTVM-Workshop-Tracker/1.0",
+              },
+          )
+
+          for attempt in range(3):
+              try:
+                  with urllib.request.urlopen(
+                      request, timeout=30
+                  ) as response:
+                      raw = json.load(response)
+
+                  details = raw["response"]["publishedfiledetails"]
+                  break
+
+              except (OSError, ValueError, KeyError):
+                  if attempt == 2:
+                      raise
+                  time.sleep(5 * (attempt + 1))
+
+          by_id = {
+              str(i["publishedfileid"]): i
+              for i in details
+          }
+
+          expected = {m[1] for m in MODS}
+
+          if len(details) != len(MODS) or set(by_id) != expected:
+              raise RuntimeError("Missing or unexpected Workshop IDs")
+
+          creator = str(
+              by_id["3818579618"].get("creator", "")
+          )
+
+          if not creator.isdigit() or creator == "0":
+              raise RuntimeError("Invalid creator")
+
+          if previous.get("creator_steamid", creator) != creator:
+              raise RuntimeError("Creator changed")
+
+          def count(item, key):
+              value = item[key]
+              if type(value) is not int or value < 0:
+                  raise RuntimeError(f"Invalid {key}")
+              return value
+
+          items = []
+
+          for name, item_id, _, _, _ in MODS:
+              d = by_id[item_id]
+              p = old[item_id]
+
+              if d.get("result") != 1:
+                  raise RuntimeError(f"Unavailable: {name}")
+
+              if int(d.get("consumer_app_id", 0)) != 221100:
+                  raise RuntimeError(f"Wrong game: {name}")
+
+              if str(d.get("creator")) != creator:
+                  raise RuntimeError(f"Creator mismatch: {name}")
+
+              subs = count(d, "subscriptions")
+              views = count(d, "views")
+              favs = count(d, "favorited")
+
+              if views < p["visitors"]:
+                  raise RuntimeError(
+                      f"Potential stale statistics: {name}"
+                  )
+
+              items.append({
+                  "name": name,
+                  "id": item_id,
+                  "title": d["title"],
+                  "subscribers": subs,
+                  "visitors": views,
+                  "favorites": favs,
+                  "conversion_pct": ratio(subs, views),
+                  "subscriber_peak": max(
+                      subs, p["subscriber_peak"]
+                  ),
+                  "delta_subscribers":
+                      subs - p["subscribers"],
+                  "delta_visitors":
+                      views - p["visitors"],
+                  "delta_favorites":
+                      favs - p["favorites"],
+              })
+
+          items.sort(key=lambda x: -x["visitors"])
+
+          combined = totals(items)
+          leader = max(items, key=lambda x: x["subscribers"])
+
+          snapshot = {
+              "collected_at": datetime.now(
+                  timezone.utc
+              ).isoformat(),
+              "source": "Steam Workshop API",
+              "creator_steamid": creator,
+              "items": items,
+              "totals": combined,
+              "goals": {
+                  "individual_target": 100,
+                  "leading_mod": leader["name"],
+                  "individual_current": leader["subscribers"],
+                  "combined_target": 1000,
+                  "combined_current": combined["subscribers"],
+              },
+          }
+
+          if not baseline_file.exists():
+              baseline_file.write_text(
+                  json.dumps(baseline, indent=2) + "\n"
+              )
+
+          if not history.exists():
+              history.write_text(
+                  json.dumps(baseline) + "\n"
+              )
+
+          with history.open("a") as f:
+              f.write(json.dumps(snapshot) + "\n")
+
+          latest.write_text(
+              json.dumps(snapshot, indent=2) + "\n"
+          )
+
+          print(json.dumps(combined, indent=2))
+          PY
+
+      - name: Save statistics
+        run: |
+          git config user.name "MTVM Workshop Tracker"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Workshop statistics"
+            git push
+          fi
