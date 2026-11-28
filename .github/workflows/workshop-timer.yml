@@ -1,0 +1,51 @@
+name: MTVM Workshop Timer
+run-name: ${{ inputs.due_at && format('Workshop lookup due {0}', inputs.due_at) || 'Start Workshop timer' }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      due_at:
+        type: string
+        description: Set automatically by the timer. Leave blank to start it.
+        required: false
+
+permissions: {}
+
+concurrency:
+  group: workshop-collection-timer
+  cancel-in-progress: false
+
+jobs:
+  start:
+    if: github.ref == 'refs/heads/main' && !inputs.due_at
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Start the timer and collect once
+        env:
+          TRACKER_ACTIONS_TOKEN: ${{ github.token }}
+        run: python3 scripts/workshop_timer.py
+
+  collect:
+    if: github.ref == 'refs/heads/main' && inputs.due_at
+    runs-on: ubuntu-latest
+    environment: workshop-collection-clock
+    timeout-minutes: 12
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Dispatch the Workshop lookup and rearm the timer
+        env:
+          TRACKER_ACTIONS_TOKEN: ${{ github.token }}
+          TRACKER_DUE_AT: ${{ inputs.due_at }}
+        run: python3 scripts/workshop_timer.py
