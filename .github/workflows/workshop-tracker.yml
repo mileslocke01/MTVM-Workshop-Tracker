@@ -2,11 +2,6 @@ name: MTVM Workshop Tracker
 
 on:
   workflow_dispatch:
-  schedule:
-    # :45 UTC is :15 in Newfoundland in both standard and daylight time.
-    - cron: '45 * * * *'
-    # Retry the same hourly slot if the primary run was dropped or failed.
-    - cron: '57 * * * *'
 
 permissions:
   contents: write
