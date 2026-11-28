@@ -236,6 +236,22 @@ def markdown_report(report):
             lines.append(f'| {title} | {local_date(change["reference_at"])} | {triplet(change["net"], True)} '
                          f'| {triplet(change["same_mods"], True)} | {triplet(change["added_first_counts"], True)} '
                          f'| {triplet(change["added_later_growth"], True)} |')
+    lines.extend([
+        "", "<details>", "<summary>Individual comparisons by window</summary>", "",
+        "Cells show subscriber / visitor / favorite changes. New means the item started tracking during that window.",
+        "", "| Mod | Previous | 24h | 7d | 30d | All-time |", "|---|---|---|---|---|---|",
+    ])
+    for row in report["rows"]:
+        values = []
+        for key, _ in SHORT_PERIODS:
+            change = report["changes"][key]
+            item_id = row["id"]
+            if change and item_id in change["added_ids"]:
+                values.append("New")
+            else:
+                values.append(triplet(change["per_mod"].get(item_id) if change else None, True))
+        lines.append(f'| {markdown_clean(row["name"])} | {" | ".join(values)} |')
+    lines.extend(["", "</details>"])
     lines.extend(["", "## Milestones", "", "![Progress bars for the four subscriber milestones](milestones.svg)", ""])
     goals = report["milestones"]
     target = goals["next_portfolio_target"]
