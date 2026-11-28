@@ -1,0 +1,65 @@
+import json
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from urllib.request import Request, urlopen
+
+INTERVAL = timedelta(hours=6)
+MAX_EARLY = timedelta(minutes=10)
+API = "https://api.github.com/repos/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/"
+
+
+def next_run(now, due):
+    if due is not None and due > now + MAX_EARLY:
+        raise ValueError("Timer woke early. Check the Workshop timer environment wait rule.")
+    if due is None or now > due + timedelta(minutes=2):
+        return now.replace(microsecond=0) + INTERVAL
+    return due + INTERVAL
+
+
+def dispatch(token, workflow, inputs=None):
+    body = {"ref": "main"}
+    if inputs is not None:
+        body["inputs"] = inputs
+    request = Request(
+        f"{API}{workflow}/dispatches",
+        data=json.dumps(body).encode("utf-8"),
+        headers={
+            "Accept": "application/vnd.github+json",
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "MTVM-Workshop-Timer",
+            "X-GitHub-Api-Version": "2026-03-10",
+        },
+        method="POST",
+    )
+    with urlopen(request, timeout=25) as response:
+        if response.status == 200:
+            run_id = json.load(response).get("workflow_run_id")
+            print(f"GitHub accepted {workflow} as run {run_id}")
+        else:
+            print(f"GitHub accepted {workflow}")
+
+
+def main():
+    token = os.environ["TRACKER_ACTIONS_TOKEN"]
+    value = os.environ.get("TRACKER_DUE_AT", "")
+    due = datetime.fromisoformat(value).astimezone(timezone.utc) if value else None
+    now = datetime.now(timezone.utc)
+    planned = next_run(now, due)
+    if due is not None and now < due:
+        time.sleep((due - now).total_seconds())
+
+    # Arm the next lookup even if this collection dispatch fails.
+    try:
+        dispatch(token, "workshop-timer.yml", {"due_at": planned.isoformat()})
+    finally:
+        dispatch(token, "workshop-tracker.yml")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (OSError, ValueError, KeyError) as error:
+        sys.exit(f"Timer run failed: {error}")
