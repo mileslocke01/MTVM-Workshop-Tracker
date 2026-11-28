@@ -28,11 +28,14 @@ jobs:
       - name: Collect Steam Workshop statistics
         run: python3 scripts/collect_workshop.py
 
-      - name: Save statistics
+      - name: Render Workshop report
+        run: python3 scripts/render_workshop.py
+
+      - name: Save statistics and report
         run: |
           git config user.name "MTVM Workshop Tracker"
           git config user.email "actions@users.noreply.github.com"
-          git add -- data/latest.json data/history.jsonl
+          git add -- data/latest.json data/history.jsonl reports
           if ! git diff --cached --quiet; then
             git commit -m "Update Workshop statistics"
             git push origin "HEAD:${GITHUB_REF}"
