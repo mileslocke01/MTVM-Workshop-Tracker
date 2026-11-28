@@ -6,7 +6,9 @@ from datetime import datetime, timedelta, timezone
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
-INTERVAL = timedelta(hours=6)
+INTERVAL = timedelta(hours=1)
+WAIT = timedelta(minutes=57)
+UTC_MINUTE = 45
 MAX_EARLY = timedelta(minutes=10)
 API = "https://api.github.com/repos/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/"
 
@@ -14,9 +16,15 @@ API = "https://api.github.com/repos/mileslocke01/MTVM-Workshop-Tracker/actions/w
 def next_run(now, due):
     if due is not None and due > now + MAX_EARLY:
         raise ValueError("Timer woke early. Check the Workshop timer environment wait rule.")
-    if due is None or now > due + timedelta(minutes=2):
-        return now.replace(microsecond=0) + INTERVAL
-    return due + INTERVAL
+    if due is not None:
+        if due.minute != UTC_MINUTE or due.second != 0 or due.microsecond != 0:
+            raise ValueError("Workshop lookups must be aligned to :15 Newfoundland local time")
+        if now <= due + timedelta(minutes=2):
+            return due + INTERVAL
+    # Both NST and NDT have a 30-minute component to the UTC offset.
+    earliest = now + WAIT
+    on_the_hour = earliest.replace(minute=UTC_MINUTE, second=0, microsecond=0)
+    return on_the_hour if on_the_hour >= earliest else on_the_hour + INTERVAL
 
 
 def dispatch(token, workflow, inputs=None):

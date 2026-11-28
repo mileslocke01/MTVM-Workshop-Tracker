@@ -303,9 +303,10 @@ def collect_items(details, history, known_ids, collected_at):
             "first_seen_at": history.first_seen[item_id][0] if previous else collected_at,
             "is_new": previous is None,
         }
-        steam_created = detail.get("time_created")
-        if type(steam_created) is int and 0 < steam_created < 2 ** 32:
-            row["published_at"] = utc_stamp(datetime.fromtimestamp(steam_created, timezone.utc))
+        for source_key, row_key in (("time_created", "published_at"), ("time_updated", "steam_updated_at")):
+            value = detail.get(source_key)
+            if type(value) is int and 0 < value < 2 ** 32:
+                row[row_key] = utc_stamp(datetime.fromtimestamp(value, timezone.utc))
         items.append(row)
     items.sort(key=lambda row: -row["visitors"])
     return items, excluded_ids, renamed_items
