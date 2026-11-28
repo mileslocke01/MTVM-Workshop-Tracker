@@ -163,7 +163,7 @@ def release_events(frames, benchmarks_file):
         for item_id, row in frame.items.items():
             released_at = row.get("published_at")
             if released_at and timestamp(released_at) <= frame.when:
-                releases.setdefault(item_id, (timestamp(released_at), row["title"]))
+                releases.setdefault(item_id, timestamp(released_at))
             prior = previous.get(item_id)
             previous[item_id] = (frame, row)
             if not prior:
@@ -183,9 +183,9 @@ def release_events(frames, benchmarks_file):
                     "previous_at": utc_stamp(old_frame.when),
                 })
     events = [
-        {"id": item_id, "type": "Release", "label": title, "at": utc_stamp(when),
+        {"id": item_id, "type": "Release", "label": "Workshop listing created", "at": utc_stamp(when),
          "timing": "Steam creation timestamp"}
-        for item_id, (when, title) in releases.items()
+        for item_id, when in releases.items()
     ] + changes
     if benchmarks_file.exists():
         for group in json.loads(benchmarks_file.read_text(encoding="utf-8")):
