@@ -2,6 +2,11 @@ name: MTVM Workshop Tracker
 
 on:
   workflow_dispatch:
+  schedule:
+    # :45 UTC is :15 Newfoundland time in both NST and NDT.
+    - cron: '45 * * * *'
+    # The collector skips this attempt if an observation was already saved for the slot.
+    - cron: '57 * * * *'
 
 permissions:
   contents: write

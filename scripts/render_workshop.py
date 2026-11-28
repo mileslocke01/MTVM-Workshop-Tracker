@@ -1,10 +1,9 @@
 """Publish a verified Workshop report and compact, dark-mode SVG charts."""
 import json
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from html import escape
 from itertools import groupby
 from math import ceil, floor
-from pathlib import Path
 from pathlib import Path
 
 from collect_workshop import timestamp
@@ -15,7 +14,7 @@ BG, PANEL, GRID, TEXT, MUTED, ACCENT = "#101721", "#192432", "#35465a", "#edf3f9
 DARK_GREEN, GREEN, YELLOW, RED = "#24875a", "#81db9e", "#f4cf70", "#f37c86"
 METRICS = (("subscribers", "Subscriptions"), ("visitors", "Item visitors"), ("favorites", "Favorites"))
 SHORT_PERIODS = (("previous", "Previous collection"), ("24h", "Last 24 hours"), ("7d", "Last 7 days"),
-                 ("30d", "Last 30 days"), ("all_time", "All-time"))
+                 ("30d", "Last 30 days"), ("all_time", "Since first tracker snapshot"))
 
 
 def local_date(value, include_seconds=False):
@@ -107,7 +106,9 @@ def milestone_chart(report):
     for index, (title, goal) in enumerate(entries):
         y = 50 + index * 88
         reached = goal["first_observed_at"]
-        description = f'First observed {local_date(reached)}' if reached else f'{goal["remaining"]:,} to go'
+        description = f'{goal["remaining"]:,} to go'
+        if reached:
+            description += f" · First observed {local_date(reached)}"
         body.extend([
             rect(18, y, 940, 76, PANEL, 9), label(32, y + 23, title, 15, bold=True),
             label(940, y + 23, f'{goal["current"]:,} / {goal["target"]:,} · {percent(goal["percent"])}',
@@ -120,16 +121,37 @@ def milestone_chart(report):
     return svg("Portfolio and individual subscriber milestone progress", 414, body)
 
 
-def line_chart(frames, name, metric, x, y, width, height, item_id=None):
+def reported_date(observation, short=False):
+    day = date.fromisoformat(observation["date"])
+    clock = observation.get("time")
+    period = (datetime.strptime(clock, "%H:%M").strftime("%I:%M %p").lstrip("0")
+              if clock else observation["period"])
+    return f'{day.strftime("%b %d" if short else "%b %d, %Y")} {period}'
+
+
+def chart_points(frames, reported, metric, item_id):
+    verified_values = [frame.totals[metric] if item_id is None else
+                       frame.items.get(item_id, {}).get(metric) for frame in frames]
+    if reported:
+        old_values = [row["totals"][metric] if item_id is None else
+                      row.get("subscribers_by_id", {}).get(item_id) for row in reported]
+        # Observation order keeps day-part-only snapshots off an exact time axis.
+        final_index = len(old_values) + len(verified_values) - 1
+        return [(index / final_index, value, index < len(old_values))
+                for index, value in enumerate(old_values + verified_values)]
+    first = frames[0].when
+    elapsed = max((frames[-1].when - first).total_seconds(), 1)
+    return [((frame.when - first).total_seconds() / elapsed, value, False)
+            for frame, value in zip(frames, verified_values)]
+
+
+def line_chart(frames, reported, name, metric, x, y, width, height, item_id=None):
     body = [rect(x, y, width, height, PANEL, 9), label(x + 14, y + 27, name, 15, bold=True)]
-    points = [(frame.when, frame.totals[metric] if item_id is None else
-               frame.items.get(item_id, {}).get(metric)) for frame in frames]
-    values = [value for _, value in points if value is not None]
+    points = chart_points(frames, reported, metric, item_id)
+    values = [value for _, value, _ in points if value is not None]
     if not values:
-        return body + [label(x + 14, y + 66, "No verified observations", 13, MUTED)]
+        return body + [label(x + 14, y + 66, "No observations", 13, MUTED)]
     body.append(label(x + width - 14, y + 27, f"{values[-1]:,}", 17, anchor="end", bold=True))
-    start, end = frames[0].when, frames[-1].when
-    elapsed = max((end - start).total_seconds(), 1)
     spread = max(2, max(values) - min(values))
     step = max(1, ceil(spread / 3))
     low = max(0, floor((min(values) - step / 2) / step) * step)
@@ -140,27 +162,31 @@ def line_chart(frames, name, metric, x, y, width, height, item_id=None):
         line_y = round(plot_y + plot_h - (tick - low) * plot_h / (high - low), 1)
         body.extend([rect(plot_x, line_y, plot_w, 1, GRID),
                      label(plot_x - 7, line_y + 4, f"{tick:,}", 10, MUTED, "end")])
-    # When a pixel contains several observations, preserve its first, last and both extrema.
-    for missing, segment in groupby(points, lambda point: point[1] is None):
+    # Break the line at gaps and whenever the source changes.
+    for (is_reported, missing), segment in groupby(points, lambda point: (point[2], point[1] is None)):
         if missing:
             continue
-        coordinates = [(round(plot_x + (when - start).total_seconds() * plot_w / elapsed),
+        coordinates = [(round(plot_x + position * plot_w),
                         round(plot_y + plot_h - (value - low) * plot_h / (high - low), 1))
-                       for when, value in segment]
+                       for position, value, _ in segment]
         compact = []
+        # Keep the extrema when several observations fall on one pixel.
         for _, group in groupby(coordinates, key=lambda point: point[0]):
             pixel = list(group)
             indices = {0, len(pixel) - 1, min(range(len(pixel)), key=lambda i: pixel[i][1]),
                        max(range(len(pixel)), key=lambda i: pixel[i][1])}
             compact.extend(pixel[i] for i in sorted(indices))
-        path = " ".join(f"{px},{py}" for px, py in compact)
+        color = YELLOW if is_reported else ACCENT
         if len(compact) == 1:
             px, py = compact[0]
-            body.append(f'<circle cx="{px}" cy="{py}" r="2.8" fill="{ACCENT}"/>')
+            body.append(f'<circle cx="{px}" cy="{py}" r="2.8" fill="{color}"/>')
         else:
-            body.append(f'<polyline points="{path}" fill="none" stroke="{ACCENT}" stroke-width="2.4"/>')
-    start_text = start.astimezone(LOCAL).strftime("%b %d %H:%M")
-    end_text = end.astimezone(LOCAL).strftime("%b %d %H:%M")
+            path = " ".join(f"{px},{py}" for px, py in compact)
+            dash = ' stroke-dasharray="5 4"' if is_reported else ""
+            body.append(f'<polyline points="{path}" fill="none" stroke="{color}" stroke-width="2.4"{dash}/>')
+    start_text = (reported_date(reported[0], short=True) if reported else
+                  frames[0].when.astimezone(LOCAL).strftime("%b %d %H:%M"))
+    end_text = frames[-1].when.astimezone(LOCAL).strftime("%b %d %H:%M")
     body.extend([label(plot_x, y + height - 8, start_text, 10, MUTED),
                  label(plot_x + plot_w, y + height - 8, end_text, 10, MUTED, "end")])
     return body
@@ -168,16 +194,20 @@ def line_chart(frames, name, metric, x, y, width, height, item_id=None):
 
 def history_chart(frames, report):
     count = len(report["rows"])
+    reported = (report.get("reported_history") or {}).get("observations", [])
     body = [label(24, 31, "Portfolio history", 22, bold=True)]
+    if reported:
+        body.extend([label(590, 31, "User-reported", 13, YELLOW),
+                     label(737, 31, "Workshop tracker", 13, ACCENT)])
     for index, (metric, title) in enumerate(METRICS):
-        body.extend(line_chart(frames, title, metric, 18 + 316 * index, 48, 308, 168))
+        body.extend(line_chart(frames, reported, title, metric, 18 + 316 * index, 48, 308, 168))
+    axis = "Observation order" if reported else "Newfoundland local time"
     body.extend([label(24, 251, "Individual subscriber history", 22, bold=True),
-                 label(950, 251, "Each mod uses its own scale · Newfoundland local time", 12, MUTED, "end")])
+                 label(950, 251, f"Each mod uses its own scale · {axis}", 12, MUTED, "end")])
     for index, row in enumerate(report["rows"]):
-        body.extend(line_chart(frames, row["name"], "subscribers", 18 + 316 * (index % 3),
+        body.extend(line_chart(frames, reported, row["name"], "subscribers", 18 + 316 * (index % 3),
                                266 + 143 * (index // 3), 308, 134, row["id"]))
     return svg("Historical portfolio totals and individual subscriber trends", 271 + 143 * ceil(count / 3), body)
-
 
 def markdown_clean(text):
     return str(text).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("|", "&#124;").replace("\n", " ")
@@ -191,6 +221,60 @@ def triplet(values, sign=False):
     if values is None:
         return "—"
     return " / ".join(signed(values[key]) if sign else f"{values[key]:,}" for key, _ in METRICS)
+
+
+def signed_decimal(value, unit="%"):
+    return f"{value:+.1f}{unit}".replace("-", "−") if value is not None else "—"
+
+
+def reported_growth_section(report):
+    history = report.get("reported_history") or {}
+    comparison = history.get("comparison")
+    if not comparison:
+        return []
+    reference = comparison["reference"]
+    totals = report["totals"]
+    reference_label = reported_date(reference)
+    lines = [
+        "", f"### Growth since {reference_label}", "",
+        f"Baseline supplied by the author. The latest column uses the {local_date(report['collected_at'], True)} tracker snapshot.",
+        "", "| Metric | Reported baseline | Latest | Net change | Growth |",
+        "|---|---:|---:|---:|---:|",
+    ]
+    for key, title in METRICS:
+        lines.append(f'| {title} | {reference["totals"][key]:,} | {totals[key]:,} '
+                     f'| {signed(comparison["net"][key])} | {signed_decimal(comparison["percent_change"][key])} |')
+    lines.extend([
+        f'| Published mods | {reference["mods"]} | {report["count"]} | {signed(comparison["mod_count_change"])} '
+        f'| {signed_decimal(comparison["mod_count_percent_change"])} |',
+        f'| Conversion | {percent(comparison["baseline_conversion_pct"])} | {percent(totals["conversion_pct"])} '
+        f'| {signed_decimal(comparison["conversion_change_pp"], " pp")} | — |',
+    ])
+    split = comparison["subscriber_growth"]
+    if split:
+        net = comparison["net"]["subscribers"]
+        existing, new = split["existing_mods"], split["new_releases"]
+        existing_share = f" ({percent(existing / net * 100)})" if net > 0 and min(existing, new) >= 0 else ""
+        new_share = f" ({percent(new / net * 100)})" if existing_share else ""
+        lines.extend(["", f"Subscriber growth came from **{signed(existing)} on existing mods{existing_share}** "
+                      f"and **{signed(new)} on new releases{new_share}**."])
+    lines.extend([
+        "", "<details>", "<summary>Reported observations and individual subscriber growth</summary>", "",
+        "| Reported observation (Newfoundland) | Mods | Subscriptions | Visitors | Favorites |",
+        "|---|---:|---:|---:|---:|",
+    ])
+    for observation in history["observations"]:
+        counts = observation["totals"]
+        lines.append(f'| {reported_date(observation)} | {observation["mods"]} | {counts["subscribers"]:,} '
+                     f'| {counts["visitors"]:,} | {counts["favorites"]:,} |')
+    lines.extend(["", f"| Mod | {reference_label} | Latest subscribers | Change |", "|---|---:|---:|---:|"])
+    for row in report["rows"]:
+        result = comparison["per_mod_subscribers"].get(row["id"])
+        baseline = "—" if result is None else "Unreleased" if result["baseline"] is None else result["baseline"]
+        delta = signed(result["net"]) if result is not None else "—"
+        lines.append(f'| {markdown_clean(row["name"])} | {baseline} | {row["subscribers"]:,} | {delta} |')
+    lines.extend(["", "</details>"])
+    return lines
 
 
 def markdown_report(report):
@@ -224,7 +308,10 @@ def markdown_report(report):
         "Current subscriptions divided by cumulative unique item visitors. This ratio does not measure cohort conversion.",
         "", "![Horizontal ratio chart using the same order as the table](conversion.svg)",
         "", "## Historical growth", "", "![Combined subscriptions, visitors, favorites and individual subscriber history](growth.svg)",
-        "", "Growth is shown as subscriptions / visitors / favorites. The all-time comparison starts at the first verified snapshot.",
+        "",
+        *(["Gold marks user-reported observations. Blue marks tracker snapshots. The chart uses observation order.",
+           ""] if (report.get("reported_history") or {}).get("observations") else []),
+        "Growth is shown as subscriptions / visitors / favorites. These comparisons use tracker snapshots.",
         "", "| Window | Reference in Newfoundland | Net growth | Existing mods | Opening counts from new mods | Later growth of new mods |",
         "|---|---|---|---|---|---|",
     ])
@@ -239,7 +326,7 @@ def markdown_report(report):
     lines.extend([
         "", "<details>", "<summary>Individual comparisons by window</summary>", "",
         "Cells show subscriber / visitor / favorite changes. New means the item started tracking during that window.",
-        "", "| Mod | Previous | 24h | 7d | 30d | All-time |", "|---|---|---|---|---|---|",
+        "", "| Mod | Previous | 24h | 7d | 30d | Since first tracker snapshot |", "|---|---|---|---|---|---|",
     ])
     for row in report["rows"]:
         values = []
@@ -252,6 +339,7 @@ def markdown_report(report):
                 values.append(triplet(change["per_mod"].get(item_id) if change else None, True))
         lines.append(f'| {markdown_clean(row["name"])} | {" | ".join(values)} |')
     lines.extend(["", "</details>"])
+    lines.extend(reported_growth_section(report))
     lines.extend(["", "## Milestones", "", "![Progress bars for the four subscriber milestones](milestones.svg)", ""])
     goals = report["milestones"]
     target = goals["next_portfolio_target"]
@@ -281,10 +369,17 @@ def markdown_report(report):
     lines.extend(["", "## Release and update timeline", "",
                   "| Mod | Event | Newfoundland date and time | Evidence |",
                   "|---|---|---|---|"])
+    timeline = []
     for event in report["events"]:
         at = local_date(event["at"]) if event["at"] else "Unverified"
-        lines.append(f'| {markdown_clean(event["name"])} | {event["type"]} · {markdown_clean(event["label"])} '
-                     f'| {at} | {event["timing"]} |')
+        day = timestamp(event["at"] or event["previous_at"]).astimezone(LOCAL).date()
+        timeline.append((day, f'| {markdown_clean(event["name"])} | {event["type"]} · {markdown_clean(event["label"])} '
+                         f'| {at} | {event["timing"]} |'))
+    for event in (report.get("reported_history") or {}).get("events", []):
+        day = date.fromisoformat(event["date"])
+        timeline.append((day, f'| Portfolio | {markdown_clean(event["label"])} '
+                         f'| {day:%b %d, %Y} | User-reported date |'))
+    lines.extend(row for _, row in sorted(timeline, key=lambda entry: entry[0], reverse=True))
     lines.extend(["", "Post-update values are changes in subscriptions / visitors / favorites from the last verified baseline. "
                   "Timing uses a confirmed Steam timestamp or the labeled first observation. A dash marks unavailable data.",
                   "", "| Mod and update | Pre-update snapshot | Since baseline | 24h | 48h | 72h | 7d | 30d |",
@@ -296,7 +391,10 @@ def markdown_report(report):
         windows = [triplet((event["windows"][key] or {}).get("delta"), True) for key in AFTER_UPDATE]
         lines.append(f'| {markdown_clean(event["name"])} · {markdown_clean(event["label"])} | {baseline} '
                      f'| {triplet(event["latest_delta"], True)} | {" | ".join(windows)} |')
-    lines.extend(["", "[Latest source snapshot](../data/latest.json) · [Verified history](../data/history.jsonl) · [Original baseline](../data/baseline.json)", ""])
+    sources = "[Latest source snapshot](../data/latest.json) · [Verified history](../data/history.jsonl) · [Original baseline](../data/baseline.json)"
+    if report.get("reported_history"):
+        sources += " · [User-reported history](../data/reported_history.json)"
+    lines.extend(["", sources, ""])
     return "\n".join(lines)
 
 

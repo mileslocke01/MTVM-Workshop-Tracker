@@ -2,7 +2,7 @@
 
 Tracks public DayZ Workshop items published by **mtvmiles** (SteamID64 `76561198255759143`, app `221100`). The collector pages through the public, game-filtered [creator listing](https://steamcommunity.com/profiles/76561198255759143/myworkshopfiles/?appid=221100&browsefilter=myfiles), then validates each item's creator and game through Steam's `GetPublishedFileDetails` endpoint. Discovery needs no Steam key. Titles and release times come from Steam. The Workshop ID is the stable key.
 
-GitHub starts a lookup hourly at **:15 Newfoundland time** (the :45 UTC slot under both NST and NDT). The wait timer queues each next run and dispatches the collector. The collector records the actual Steam observation in UTC and Newfoundland time, saves unchanged observations once per hourly slot, and supports manual dispatch.
+GitHub schedules a lookup hourly at **:15 Newfoundland time** (the :45 UTC slot in NST and NDT) and retries at **:27** within the same slot. The collector records the actual Steam observation time, saves unchanged observations once per hourly slot, and also supports manual dispatch.
 
 ## Data
 
@@ -11,6 +11,7 @@ GitHub starts a lookup hourly at **:15 Newfoundland time** (the :45 UTC slot und
 | [data/latest.json](data/latest.json) | Latest validated counts, local and UTC times, discovery status, growth and milestones |
 | [data/history.jsonl](data/history.jsonl) | Append-only measurements with the legacy fields and each run's hourly slot |
 | [data/baseline.json](data/baseline.json) | Original November 27, 2026 pre-update benchmark |
+| [data/reported_history.json](data/reported_history.json) | Six user-reported observations from November 23–26, with a subscriber breakdown for November 23 morning |
 
 If the listing is unavailable or pagination is inconsistent, the collector queries the 11 verified seed IDs and every ID in history. An item absent from a successful listing remains tracked and appears in `discovery.unlisted_tracked_ids`. Missing records, invalid statistics, lower cumulative visitor counts, or scope mismatches for tracked IDs fail the job before it publishes a snapshot.
 
@@ -22,11 +23,13 @@ Items are sorted by visitors descending. Each ID keeps its historical subscriber
 
 [Latest visual report](reports/latest.md) contains portfolio cards, all Workshop rows by item visitors, color-coded conversion bars, historical charts, milestone dates, and a release and update timeline. [Summary data](reports/summary.json) provides the same underlying counts and comparisons for automation. Reports are generated with the collector and share its source timestamp. Steam timestamps and observed version changes are listed with their evidence. [Update benchmarks](data/update_benchmarks.json) keeps the verified November 27 baselines linked. Add a verified benchmark and an optional ISO UTC update time there for coordinated releases with known baselines. A missing event time prevents timed window comparisons but does not erase the baseline.
 
-## Checking the timer
+Earlier user-reported observations extend the growth charts and the comparison from November 23 morning. The chart uses observation order to preserve day parts such as morning and evening without assigning clock times. Gold marks user reports and blue marks tracker snapshots. Timed growth comparisons, update comparisons and milestone dates use tracker observations. Earlier per-mod observations show subscriber counts where supplied.
 
-[Timer runs](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-timer.yml) show the next UTC target and the run ID of each collector dispatch. The [collector run](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-tracker.yml) uses the workflow_dispatch event. Match its ID to collection_run_id in data/latest.json to verify a fresh snapshot.
+## Checking scheduled collection
 
-The workshop-collection-clock environment has a 57-minute wait. The timer uses GitHub's built-in Actions token to dispatch itself and the collector. If the timer stops and no run is waiting, use Run workflow on the timer with the due_at input blank to restart it. To collect once, use Run workflow on the collector instead.
+[Collector runs](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-tracker.yml) record the schedule or manual dispatch. Match the run ID to `collection_run_id` in `data/latest.json` to verify a saved observation. GitHub may queue a scheduled run. Use the saved collection timestamp for the report.
+
+The :27 attempt queries Steam only if the current slot still needs a snapshot. The [wait timer](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-timer.yml) is an optional manual fallback. For a single collection, select **Run workflow** on the collector instead.
 
 ## MTVM Workshop Growth prompt
 
@@ -36,6 +39,8 @@ The schedule is **8 a.m. and 8 p.m. Newfoundland time**.
 >
 > For scheduled delivery compare with the last delivered report when its snapshot is known. Otherwise use the verified 12h comparison in summary.json. If unavailable, identify the exact earlier snapshot used and the shorter window. Notify for a verified subscription or favorite gain or loss, a gain of at least five item visitors across the portfolio or on one mod, a newly tracked listing, an observed version update, a new all-time subscriber peak, or a newly reached milestone within the comparison window. Skip unchanged, duplicate, unavailable and trivial scheduled results. A requested manual report always includes the full report even if nothing changed.
 >
-> Lead with the exact Newfoundland collection date and time, then embed reports/overview.svg for the numerical cards or format the five figures prominently. Show net subscriptions, unique item visitors and favorites versus the previous verified collection, overall ratio and tracked mod count. Include the full table in visitors-descending order with columns Mod | Visitors | Subscribers | Favorites | Conversion, signed changes in parentheses by the values, a combined row, one decimal place for all ratios, and labels on new rows. Item sums may count the same person across mods. Conversion means current subscriptions divided by cumulative item visitors and is descriptive.
+> Lead with the exact Newfoundland collection date and time, then embed reports/overview.svg for the numerical cards. Show net subscriptions, unique item visitors and favorites versus the previous verified collection, overall ratio and tracked mod count. Include the full table in visitors-descending order with columns Mod | Visitors | Subscribers | Favorites | Conversion, signed changes in parentheses by the values, a combined row, one decimal place for all ratios, and labels on new rows. Item sums may count the same person across mods. Conversion means current subscriptions divided by cumulative item visitors and is descriptive.
 >
 > Embed reports/conversion.svg, reports/growth.svg, and reports/milestones.svg from the same commit with Markdown image links to raw.githubusercontent.com, and link to reports/latest.md from that commit. Use the existing conversion bands and order. Include previous collection, 24h, 7d, 30d and all-time comparisons when covered. Separate matched-mod growth, initial counts from newly tracked mods, and their later growth. Include progress, remaining counts, the individual leader, first observed achievement dates when available, and the next portfolio target. Briefly identify meaningful gains, losses, peaks, ratios and portfolio trend. Qualify ratios under 30 visitors. Put reported update changes alongside the last verified pre-update observation and show 24h, 48h, 72h, 7d and 30d values only where summary.json has a verified match. Use the preserved November 27 benchmark for 408, 50, 300WM and 3006, and label their update times as unverified until confirmed. Never estimate missing time windows, invent a subscriber change or present a server installation count.
+>
+> Use reported_history.comparison for growth from the first user-reported observation, including the existing-mod and new-release subscriber contributions when available. Label the comparison by its original local date and day part or minute. Keep it separate from exact tracker windows, and preserve the user-reported source of the earlier chart series and timeline events.

@@ -1,15 +1,16 @@
-"""Build reports from verified observations and Steam timestamps."""
+"""Build Workshop reports from tracker snapshots and pre-tracker history."""
 import json
 import re
 from dataclasses import dataclass
 from collections import Counter
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from collect_workshop import APP_ID, COUNTS, CREATOR, count, difference, ratio, sums, timestamp, utc_stamp
+from collect_workshop import APP_ID, COUNTS, CREATOR, count, difference, ratio, sums, timestamp, utc_stamp, valid_id
 
 LOCAL = ZoneInfo("America/St_Johns")
+REPORTED_SOURCE = "User-reported Workshop statistics"
 PERIODS = {"12h": 12, "24h": 24, "7d": 168, "30d": 720}
 AFTER_UPDATE = {"24h": 24, "48h": 48, "72h": 72, "7d": 168, "30d": 720}
 REFERENCE_TOLERANCE = timedelta(hours=2)
@@ -59,6 +60,84 @@ def read_observations(data):
     if latest["source"] != "Steam Workshop API":
         raise ValueError("Latest statistics must be a verified Steam collection")
     return frames, latest
+
+
+def read_reported_history(path, first_verified):
+    if not path.exists():
+        return None
+    history = json.loads(path.read_text(encoding="utf-8"))
+    if history["source"] != REPORTED_SOURCE or history["reporting_timezone"] != LOCAL.key:
+        raise ValueError("User-reported history must identify its source and Newfoundland timezone")
+    first_verified_date = first_verified.astimezone(LOCAL).date()
+    previous_date = date.min
+    seen = set()
+    for observation in history["observations"]:
+        day = date.fromisoformat(observation["date"])
+        clock, period = observation.get("time"), observation.get("period")
+        if clock is None:
+            if period not in {"morning", "evening"}:
+                raise ValueError("A reported snapshot needs a local time or a recorded day part")
+        elif period is not None or datetime.strptime(clock, "%H:%M").strftime("%H:%M") != clock:
+            raise ValueError("Reported times must use their original local minute precision")
+        identity = (day, clock or period)
+        if day >= first_verified_date or day < previous_date or identity in seen:
+            raise ValueError("Reported history must be ordered, unique, and older than tracker history")
+        previous_date = day
+        seen.add(identity)
+        mods = count(observation["mods"], "reported mod count")
+        totals = observation["totals"]
+        for key in COUNTS:
+            count(totals[key], f"reported {key}")
+        subscribers = observation.get("subscribers_by_id", {})
+        if any(not valid_id(item_id) for item_id in subscribers):
+            raise ValueError("Reported counts need valid Workshop IDs")
+        sum_subscribers = sum(count(value, "reported subscribers") for value in subscribers.values())
+        if len(subscribers) > mods or sum_subscribers > totals["subscribers"] or (
+            len(subscribers) == mods and sum_subscribers != totals["subscribers"]
+        ):
+            raise ValueError("Reported item counts disagree with the reported portfolio total")
+    for event in history.get("events", []):
+        date.fromisoformat(event["date"])
+    return history
+
+
+def compare_reported(reference, current):
+    totals = reference["totals"]
+    net = difference(current.totals, totals)
+    mods = len(current.items) - reference["mods"]
+    comparison = {
+        "reference": reference,
+        "net": net,
+        "percent_change": {key: round(net[key] / totals[key] * 100, 1) if totals[key] else None
+                           for key in COUNTS},
+        "mod_count_change": mods,
+        "mod_count_percent_change": round(mods / reference["mods"] * 100, 1) if reference["mods"] else None,
+        "baseline_conversion_pct": ratio(totals["subscribers"], totals["visitors"]),
+        "conversion_change_pp": (
+            round(100 * (current.totals["subscribers"] / current.totals["visitors"]
+                         - totals["subscribers"] / totals["visitors"]), 1)
+            if totals["visitors"] and current.totals["visitors"] else None
+        ),
+        "per_mod_subscribers": {},
+        "subscriber_growth": None,
+    }
+    reference_date = date.fromisoformat(reference["date"])
+    before = reference.get("subscribers_by_id", {})
+    per_mod = comparison["per_mod_subscribers"]
+    for item_id, row in current.items.items():
+        published_at = row.get("published_at")
+        if item_id in before:
+            per_mod[item_id] = {"baseline": before[item_id], "net": row["subscribers"] - before[item_id]}
+        elif published_at and timestamp(published_at).astimezone(LOCAL).date() > reference_date:
+            per_mod[item_id] = {"baseline": None, "net": row["subscribers"]}
+    if (
+        len(before) == reference["mods"]
+        and before.keys() <= current.items.keys()
+        and len(per_mod) == len(current.items)
+    ):
+        existing = sum(per_mod[item_id]["net"] for item_id in before)
+        comparison["subscriber_growth"] = {"existing_mods": existing, "new_releases": net["subscribers"] - existing}
+    return comparison
 
 
 def version(title):
@@ -250,8 +329,12 @@ def highlights(frames, rows, previous, names):
 
 
 def build_report(data):
-    frames, latest = read_observations(Path(data))
+    data = Path(data)
+    frames, latest = read_observations(data)
     current = frames[-1]
+    reported = read_reported_history(data / "reported_history.json", frames[0].when)
+    if reported and reported["observations"]:
+        reported["comparison"] = compare_reported(reported["observations"][0], current)
     first = first_seen(frames)
     names = display_names(frames)
     changes = comparisons(frames, first)
@@ -263,7 +346,7 @@ def build_report(data):
         "delta": previous["per_mod"].get(row["id"]) if previous else None,
         "newly_tracked": bool(previous and row["id"] in previous["added_ids"]),
     } for row in ordered]
-    events = release_events(frames, Path(data) / "update_benchmarks.json")
+    events = release_events(frames, data / "update_benchmarks.json")
     active_ids = set(current.items)
     totals = {**current.totals, "conversion_pct": ratio(current.totals["subscribers"], current.totals["visitors"])}
     return frames, names, {
@@ -271,7 +354,7 @@ def build_report(data):
         "fresh_until": utc_stamp(current.when + FRESH_FOR), "source": latest["source"],
         "collection_run_id": latest.get("collection_run_id"), "count": len(rows),
         "discovery": latest.get("discovery"), "rows": rows, "totals": totals,
-        "changes": changes, "milestones": milestones(frames, names),
+        "changes": changes, "reported_history": reported, "milestones": milestones(frames, names),
         "highlights": highlights(frames, rows, previous, names),
         "events": [{**event, "name": names[event["id"]]} for event in events if event["id"] in active_ids],
     }

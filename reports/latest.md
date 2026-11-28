@@ -2,7 +2,7 @@
 
 **Collected Nov 28, 2026 01:32:37 PM NST** · Steam Workshop API
 
-Treat this snapshot as stale after Nov 28, 2026 03:32:37 PM NST.
+This report is stale. Treat this snapshot as stale after Nov 28, 2026 03:32:37 PM NST.
 
 ![Subscription, visitor, favorite, conversion and tracked mod cards](overview.svg)
 
@@ -38,7 +38,9 @@ Current subscriptions divided by cumulative unique item visitors. This ratio doe
 
 ![Combined subscriptions, visitors, favorites and individual subscriber history](growth.svg)
 
-Growth is shown as subscriptions / visitors / favorites. The all-time comparison starts at the first verified snapshot.
+Gold marks user-reported observations. Blue marks tracker snapshots. The chart uses observation order.
+
+Growth is shown as subscriptions / visitors / favorites. These comparisons use tracker snapshots.
 
 | Window | Reference in Newfoundland | Net growth | Existing mods | Opening counts from new mods | Later growth of new mods |
 |---|---|---|---|---|---|
@@ -46,14 +48,14 @@ Growth is shown as subscriptions / visitors / favorites. The all-time comparison
 | Last 24 hours | Nov 27, 2026 12:33 PM NST | +13 / +61 / +3 | +11 / +50 / +1 | +1 / +1 / +1 | +1 / +10 / +1 |
 | Last 7 days | Insufficient history | — | — | — | — |
 | Last 30 days | Insufficient history | — | — | — | — |
-| All-time | Nov 27, 2026 10:31 AM NST | +13 / +66 / +3 | +11 / +55 / +1 | +1 / +1 / +1 | +1 / +10 / +1 |
+| Since first tracker snapshot | Nov 27, 2026 10:31 AM NST | +13 / +66 / +3 | +11 / +55 / +1 | +1 / +1 / +1 | +1 / +10 / +1 |
 
 <details>
 <summary>Individual comparisons by window</summary>
 
 Cells show subscriber / visitor / favorite changes. New means the item started tracking during that window.
 
-| Mod | Previous | 24h | 7d | 30d | All-time |
+| Mod | Previous | 24h | 7d | 30d | Since first tracker snapshot |
 |---|---|---|---|---|---|
 | BRP | 0 / 0 / 0 | 0 / +1 / +1 | — | — | 0 / +3 / +1 |
 | Attachments | 0 / +2 / 0 | +1 / +5 / −1 | — | — | +1 / +5 / −1 |
@@ -67,6 +69,49 @@ Cells show subscriber / visitor / favorite changes. New means the item started t
 | 3006 | 0 / +1 / 0 | 0 / +4 / 0 | — | — | 0 / +4 / 0 |
 | ULR Scopes | +1 / +4 / 0 | New | — | — | New |
 | Bevs | 0 / +1 / 0 | 0 / +1 / 0 | — | — | −1 / +1 / 0 |
+
+</details>
+
+### Growth since Nov 23, 2026 morning
+
+Baseline supplied by the author. The latest column uses the Nov 28, 2026 01:32:37 PM NST tracker snapshot.
+
+| Metric | Reported baseline | Latest | Net change | Growth |
+|---|---:|---:|---:|---:|
+| Subscriptions | 128 | 286 | +158 | +123.4% |
+| Item visitors | 529 | 910 | +381 | +72.0% |
+| Favorites | 28 | 43 | +15 | +53.6% |
+| Published mods | 8 | 12 | +4 | +50.0% |
+| Conversion | 24.2% | 31.4% | +7.2 pp | — |
+
+Subscriber growth came from **+137 on existing mods (86.7%)** and **+21 on new releases (13.3%)**.
+
+<details>
+<summary>Reported observations and individual subscriber growth</summary>
+
+| Reported observation (Newfoundland) | Mods | Subscriptions | Visitors | Favorites |
+|---|---:|---:|---:|---:|
+| Nov 23, 2026 morning | 8 | 128 | 529 | 28 |
+| Nov 23, 2026 evening | 8 | 146 | 565 | 28 |
+| Nov 24, 2026 3:43 PM | 8 | 180 | 627 | 31 |
+| Nov 24, 2026 10:07 PM | 10 | 201 | 664 | 33 |
+| Nov 25, 2026 5:22 PM | 10 | 225 | 739 | 32 |
+| Nov 26, 2026 9:34 AM | 10 | 232 | 782 | 36 |
+
+| Mod | Nov 23, 2026 morning | Latest subscribers | Change |
+|---|---:|---:|---:|
+| BRP | 52 | 55 | +3 |
+| Attachments | 20 | 45 | +25 |
+| 408 | 12 | 25 | +13 |
+| 308 | 16 | 38 | +22 |
+| 338 | 5 | 28 | +23 |
+| 50 | 11 | 24 | +13 |
+| Ammo | 5 | 25 | +20 |
+| 300PRC | 7 | 25 | +18 |
+| 300WM | Unreleased | 9 | +9 |
+| 3006 | Unreleased | 6 | +6 |
+| ULR Scopes | Unreleased | 2 | +2 |
+| Bevs | Unreleased | 4 | +4 |
 
 </details>
 
@@ -102,6 +147,7 @@ Next portfolio target is **300**.
 | Bevs | Release · Workshop listing created | Nov 26, 2026 10:14 AM NST | Steam creation timestamp |
 | 300WM | Release · Workshop listing created | Nov 24, 2026 04:36 PM NST | Steam creation timestamp |
 | 3006 | Release · Workshop listing created | Nov 24, 2026 04:35 PM NST | Steam creation timestamp |
+| Portfolio | Major updates to the existing MTVM mods | Nov 23, 2026 | User-reported date |
 | 300PRC | Release · Workshop listing created | Nov 21, 2026 10:20 PM NST | Steam creation timestamp |
 | 338 | Release · Workshop listing created | Nov 21, 2026 12:50 PM NST | Steam creation timestamp |
 | Ammo | Release · Workshop listing created | Nov 21, 2026 12:11 AM NST | Steam creation timestamp |
@@ -122,4 +168,4 @@ Post-update values are changes in subscriptions / visitors / favorites from the 
 | 408 · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +1 / +4 / −1 | — | — | — | — | — |
 | 50 · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +2 / +3 / 0 | — | — | — | — | — |
 
-[Latest source snapshot](../data/latest.json) · [Verified history](../data/history.jsonl) · [Original baseline](../data/baseline.json)
+[Latest source snapshot](../data/latest.json) · [Verified history](../data/history.jsonl) · [Original baseline](../data/baseline.json) · [User-reported history](../data/reported_history.json)
