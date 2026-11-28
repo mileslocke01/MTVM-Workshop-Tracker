@@ -3,6 +3,7 @@ import os
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 INTERVAL = timedelta(hours=6)
@@ -34,12 +35,22 @@ def dispatch(token, workflow, inputs=None):
         },
         method="POST",
     )
-    with urlopen(request, timeout=25) as response:
-        if response.status == 200:
-            run_id = json.load(response).get("workflow_run_id")
-            print(f"GitHub accepted {workflow} as run {run_id}")
+    for attempt in range(3):
+        try:
+            response = urlopen(request, timeout=15)
+        except OSError as error:
+            temporary = not isinstance(error, HTTPError) or error.code in (429, 500, 502, 503, 504)
+            if not temporary or attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
         else:
-            print(f"GitHub accepted {workflow}")
+            with response:
+                if response.status == 200:
+                    run_id = json.load(response).get("workflow_run_id")
+                    print(f"GitHub accepted {workflow} as run {run_id}")
+                else:
+                    print(f"GitHub accepted {workflow}")
+            return
 
 
 def main():
