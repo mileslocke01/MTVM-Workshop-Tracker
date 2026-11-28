@@ -47,6 +47,27 @@ Growth is shown as subscriptions / visitors / favorites. The all-time comparison
 | Last 30 days | Insufficient history | — | — | — | — |
 | All-time | Nov 27, 2026 10:31 AM NST | +7 / +32 / 0 | +7 / +32 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
 
+<details>
+<summary>Individual comparisons by window</summary>
+
+Cells show subscriber / visitor / favorite changes. New means the item started tracking during that window.
+
+| Mod | Previous | 24h | 7d | 30d | All-time |
+|---|---|---|---|---|---|
+| BRP | 0 / 0 / 0 | — | — | — | 0 / +2 / 0 |
+| 408 | 0 / 0 / 0 | — | — | — | 0 / +4 / 0 |
+| Attachments | 0 / 0 / 0 | — | — | — | +1 / +3 / 0 |
+| 308 | 0 / 0 / 0 | — | — | — | +3 / +3 / 0 |
+| 50 | 0 / 0 / 0 | — | — | — | +1 / +3 / 0 |
+| 338 | 0 / 0 / 0 | — | — | — | +3 / +8 / 0 |
+| Ammo | 0 / 0 / 0 | — | — | — | +1 / +3 / 0 |
+| 300PRC | 0 / 0 / 0 | — | — | — | 0 / +2 / 0 |
+| 300WM | 0 / 0 / 0 | — | — | — | −1 / +3 / 0 |
+| 3006 | 0 / 0 / 0 | — | — | — | 0 / +1 / 0 |
+| Bevs | 0 / 0 / 0 | — | — | — | −1 / 0 / 0 |
+
+</details>
+
 ## Milestones
 
 ![Progress bars for the four subscriber milestones](milestones.svg)
@@ -74,17 +95,17 @@ Next portfolio target is **300**.
 | 3006 | Update benchmark · November 27 update baseline | Unverified | Update time unverified |
 | 408 | Update benchmark · November 27 update baseline | Unverified | Update time unverified |
 | 50 | Update benchmark · November 27 update baseline | Unverified | Update time unverified |
-| Bevs | Release · MTVM - Beverages | Nov 26, 2026 10:14 AM NST | Steam creation timestamp |
-| 300WM | Release · MTVM - 300WM | Nov 24, 2026 04:36 PM NST | Steam creation timestamp |
-| 3006 | Release · MTVM - 3006 | Nov 24, 2026 04:35 PM NST | Steam creation timestamp |
-| 300PRC | Release · MTVM - 300PRC | Nov 21, 2026 10:20 PM NST | Steam creation timestamp |
-| 338 | Release · MTVM - 338 | Nov 21, 2026 12:50 PM NST | Steam creation timestamp |
-| Ammo | Release · MTVM - Ammo | Nov 21, 2026 12:11 AM NST | Steam creation timestamp |
-| Attachments | Release · MTVM - Attachments | Nov 19, 2026 08:31 PM NST | Steam creation timestamp |
-| 308 | Release · MTVM - 308 | Nov 19, 2026 07:23 PM NST | Steam creation timestamp |
-| 408 | Release · MTVM - 408 | Nov 19, 2026 11:03 AM NST | Steam creation timestamp |
-| 50 | Release · MTVM - 50 | Nov 18, 2026 10:01 PM NST | Steam creation timestamp |
-| BRP | Release · Budget Rifle Pack - 1.30.6 | Oct 12, 2026 01:17 PM NDT | Steam creation timestamp |
+| Bevs | Release · Workshop listing created | Nov 26, 2026 10:14 AM NST | Steam creation timestamp |
+| 300WM | Release · Workshop listing created | Nov 24, 2026 04:36 PM NST | Steam creation timestamp |
+| 3006 | Release · Workshop listing created | Nov 24, 2026 04:35 PM NST | Steam creation timestamp |
+| 300PRC | Release · Workshop listing created | Nov 21, 2026 10:20 PM NST | Steam creation timestamp |
+| 338 | Release · Workshop listing created | Nov 21, 2026 12:50 PM NST | Steam creation timestamp |
+| Ammo | Release · Workshop listing created | Nov 21, 2026 12:11 AM NST | Steam creation timestamp |
+| Attachments | Release · Workshop listing created | Nov 19, 2026 08:31 PM NST | Steam creation timestamp |
+| 308 | Release · Workshop listing created | Nov 19, 2026 07:23 PM NST | Steam creation timestamp |
+| 408 | Release · Workshop listing created | Nov 19, 2026 11:03 AM NST | Steam creation timestamp |
+| 50 | Release · Workshop listing created | Nov 18, 2026 10:01 PM NST | Steam creation timestamp |
+| BRP | Release · Workshop listing created | Oct 12, 2026 01:17 PM NDT | Steam creation timestamp |
 
 Post-update values are changes in subscriptions / visitors / favorites from the last verified baseline. Timing uses a confirmed Steam timestamp or the labeled first observation. A dash marks unavailable data.
 
