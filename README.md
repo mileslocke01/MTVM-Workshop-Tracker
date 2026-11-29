@@ -25,6 +25,12 @@ Items are sorted by visitors descending. Each ID keeps its historical subscriber
 
 Earlier user-reported observations extend the growth charts and the comparison from November 23 morning. The chart uses observation order to preserve day parts such as morning and evening without assigning clock times. Gold marks user reports and blue marks tracker snapshots. Timed growth comparisons, update comparisons and milestone dates use tracker observations. Earlier per-mod observations show subscriber counts where supplied.
 
+## Repack subscriptions
+
+[Repack report](reports/repacks.md) shows each original mod's direct subscriptions beside subscriptions to confirmed third-party Workshop packs containing it. The repack portfolio total counts each pack once. Subscribers can overlap across packs and original listings, and the totals do not measure individual players or server installations.
+
+The collector refreshes [confirmed packs](data/repack_registry.json) in the existing GitHub workflow. Add a confirmed pack's Workshop ID, title, and original mod IDs to the registry after verifying file evidence. [The November 29 audit baseline](data/repack_audit_baseline.json) has date-only precision. Subsequent Steam observations go to `data/repack_history.jsonl` with their actual timestamps. A failed Steam lookup leaves the last complete measurement in place and marks the report stale. Direct Workshop collection continues independently.
+
 ## Checking scheduled collection
 
 [Collector runs](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-tracker.yml) record the schedule or manual dispatch. Match the run ID to `collection_run_id` in `data/latest.json` to verify a saved observation. GitHub may queue a scheduled run. Use the saved collection timestamp for the report.

@@ -28,19 +28,36 @@ jobs:
           ref: ${{ github.event.repository.default_branch }}
 
       - name: Test collection and history safeguards
+        id: tests
         run: python3 -m unittest discover -s scripts/tests
 
       - name: Collect Steam Workshop statistics
         run: python3 scripts/collect_workshop.py
 
       - name: Render Workshop report
+        id: direct_report
         run: python3 scripts/render_workshop.py
 
-      - name: Save statistics and report
+      - name: Collect confirmed repack statistics
+        id: repacks
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        continue-on-error: true
+        run: python3 scripts/collect_repacks.py
+
+      - name: Save statistics and reports
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: |
           git config user.name "MTVM Workshop Tracker"
           git config user.email "actions@users.noreply.github.com"
-          git add -- data/latest.json data/history.jsonl reports
+          if [[ "${{ steps.direct_report.outcome }}" == "success" ]]; then
+            git add -- data/latest.json data/history.jsonl reports ':(exclude)reports/repacks.md'
+          fi
+          if [[ "${{ steps.repacks.outcome }}" == "success" ]]; then
+            git add -- reports/repacks.md
+            if [[ -f data/repack_history.jsonl ]]; then
+              git add -- data/repack_history.jsonl
+            fi
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "Update Workshop statistics"
             git push origin "HEAD:${GITHUB_REF}"
