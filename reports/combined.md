@@ -33,8 +33,8 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 ## Server adoption
 
-**9 servers with inventory evidence** · 5 direct · 4 indirect · 0 both · 0 confirmed online.
+**11 servers with inventory evidence** · 5 direct · 6 indirect · 0 both · 0 confirmed online.
 
-**Server data** · partial · 2026-11-29T17:39:34.301529-03:30
+**Server data** · partial · 2026-11-29T19:49:43.617546-03:30
 
 [Server inventory, coverage and charts](servers.md)
