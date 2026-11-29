@@ -1,0 +1,348 @@
+{
+  "collected_at": "2026-11-29T18:03:01.447Z",
+  "collected_at_local": "2026-11-29T14:33:01.447000-03:30",
+  "fresh_until": "2026-11-29T22:03:01.447000Z",
+  "collection_run_id": null,
+  "feed_attempt_at": null,
+  "tracked_ids": [
+    "3760914787",
+    "3818579618",
+    "3827514401",
+    "3832533759",
+    "3833235363",
+    "3838704760",
+    "3839315696",
+    "3842230025",
+    "3842450523",
+    "3842661346",
+    "3842684301",
+    "3843276988",
+    "3843587482",
+    "3843754734",
+    "3843872999",
+    "3845419090",
+    "3845419659",
+    "3846225397",
+    "3847135921"
+  ],
+  "coverage_complete": false,
+  "sources": {
+    "DayZMetrics": {
+      "status": "public_lookup_only",
+      "source_url": "https://dayzmetrics.com/"
+    },
+    "DayZ Beans": {
+      "status": "manual_inventory_match",
+      "source_url": "https://dayzbeanslauncher.com/metrics",
+      "retrieved_at": "2026-11-29T18:03:01.447Z"
+    },
+    "DZSA Launcher": {
+      "status": "not_attempted",
+      "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz"
+    }
+  },
+  "changes": {
+    "new_servers": [
+      "46.4.107.80:2491"
+    ],
+    "returning_servers": [],
+    "added_installations": [
+      {
+        "server": "46.4.107.80:2491",
+        "workshop_id": "3833235363"
+      }
+    ],
+    "removed_installations": [],
+    "population_changes": [],
+    "capacity_changes": []
+  },
+  "metrics": {
+    "direct": 0,
+    "indirect": 1,
+    "either": 1,
+    "both": 0,
+    "matched_in_this_collection": 1,
+    "last_known_only": 0,
+    "online_confirmed": 0,
+    "population": 0,
+    "population_reporting_servers": 1,
+    "capacity": 20,
+    "capacity_reporting_servers": 1,
+    "countries": {
+      "Germany": 1
+    },
+    "maps": {
+      "Nasdara": 1
+    }
+  },
+  "mods": [
+    {
+      "id": "3818579618",
+      "name": "BRP",
+      "direct": 0,
+      "indirect": 0,
+      "either": 0
+    },
+    {
+      "id": "3842684301",
+      "name": "MTVM Attachments",
+      "direct": 0,
+      "indirect": 1,
+      "either": 1
+    },
+    {
+      "id": "3842450523",
+      "name": "MTVM408",
+      "direct": 0,
+      "indirect": 0,
+      "either": 0
+    },
+    {
+      "id": "3843587482",
+      "name": "MTVM338",
+      "direct": 0,
+      "indirect": 0,
+      "either": 0
+    },
+    {
+      "id": "3842661346",
+      "name": "MTVM308",
+      "direct": 0,
+      "indirect": 1,
+      "either": 1
+    },
+    {
+      "id": "3842230025",
+      "name": "MTVM50",
+      "direct": 0,
+      "indirect": 0,
+      "either": 0
+    },
+    {
+      "id": "3843276988",
+      "name": "MTVM Ammo",
+      "direct": 0,
+      "indirect": 0,
+      "either": 0
+    },
+    {
+      "id": "3843872999",
+      "name": "MTVM300PRC",
+      "direct": 0,
+      "indirect": 0,
+      "either": 0
+    },
+    {
+      "id": "3845419659",
+      "name": "MTVM300WM",
+      "direct": 0,
+      "indirect": 0,
+      "either": 0
+    },
+    {
+      "id": "3845419090",
+      "name": "MTVM3006",
+      "direct": 0,
+      "indirect": 0,
+      "either": 0
+    },
+    {
+      "id": "3847135921",
+      "name": "MTVM - ULR Scopes",
+      "direct": 0,
+      "indirect": 0,
+      "either": 0
+    },
+    {
+      "id": "3846225397",
+      "name": "MTVM Bevs",
+      "direct": 0,
+      "indirect": 0,
+      "either": 0
+    }
+  ],
+  "servers": [
+    {
+      "source": "DayZ Beans",
+      "source_url": "https://dayzbeanslauncher.com/metrics/server/ua-your-nasdara-story-97588",
+      "source_id": "97588",
+      "retrieved_at": "2026-11-29T18:03:01.447Z",
+      "inventory_observed_at": null,
+      "source_last_online_date": "2026-11-28",
+      "name": "[UA] Your Nasdara Story",
+      "ip": "46.4.107.80",
+      "game_port": 2491,
+      "query_port": 2492,
+      "country": "Germany",
+      "map": "Nasdara",
+      "online": false,
+      "players": 0,
+      "max_players": 20,
+      "peak_players": 0,
+      "peak_window": "24h",
+      "rank": 6136,
+      "rank_source": "DayZ Beans",
+      "password": null,
+      "perspective": "1PP",
+      "inventory_complete": true,
+      "mods": [
+        {
+          "id": "1559212036",
+          "title": "CF"
+        },
+        {
+          "id": "1828439124",
+          "title": "VPPAdminTools"
+        },
+        {
+          "id": "2291785308",
+          "title": "DayZ-Expansion-Core"
+        },
+        {
+          "id": "2545327648",
+          "title": "Dabs Framework"
+        },
+        {
+          "id": "2572328470",
+          "title": "DayZ-Expansion-Market"
+        },
+        {
+          "id": "2792982069",
+          "title": "DayZ-Expansion-AI"
+        },
+        {
+          "id": "2792984722",
+          "title": "DayZ-Expansion-Navigation"
+        },
+        {
+          "id": "3381261297",
+          "title": "InediaPain"
+        },
+        {
+          "id": "3649957186",
+          "title": "Terje-Core"
+        },
+        {
+          "id": "3649958397",
+          "title": "Terje-Skills"
+        },
+        {
+          "id": "3649959866",
+          "title": "Terje-Compatibility-VPP"
+        },
+        {
+          "id": "3767913539",
+          "title": "Moving AI Convoy"
+        },
+        {
+          "id": "3833235363",
+          "title": "YNS_Nasdara_v2"
+        }
+      ],
+      "key": "46.4.107.80:2491",
+      "removal_evidence": false,
+      "evidence": [
+        {
+          "source": "DayZ Beans",
+          "source_url": "https://dayzbeanslauncher.com/metrics/server/ua-your-nasdara-story-97588",
+          "source_id": "97588",
+          "retrieved_at": "2026-11-29T18:03:01.447Z",
+          "inventory_observed_at": null,
+          "source_last_online_date": "2026-11-28",
+          "name": "[UA] Your Nasdara Story",
+          "ip": "46.4.107.80",
+          "game_port": 2491,
+          "query_port": 2492,
+          "country": "Germany",
+          "map": "Nasdara",
+          "online": false,
+          "players": 0,
+          "max_players": 20,
+          "peak_players": 0,
+          "peak_window": "24h",
+          "rank": 6136,
+          "rank_source": "DayZ Beans",
+          "password": null,
+          "perspective": "1PP",
+          "inventory_complete": true,
+          "mods": [
+            {
+              "id": "1559212036",
+              "title": "CF"
+            },
+            {
+              "id": "1828439124",
+              "title": "VPPAdminTools"
+            },
+            {
+              "id": "2291785308",
+              "title": "DayZ-Expansion-Core"
+            },
+            {
+              "id": "2545327648",
+              "title": "Dabs Framework"
+            },
+            {
+              "id": "2572328470",
+              "title": "DayZ-Expansion-Market"
+            },
+            {
+              "id": "2792982069",
+              "title": "DayZ-Expansion-AI"
+            },
+            {
+              "id": "2792984722",
+              "title": "DayZ-Expansion-Navigation"
+            },
+            {
+              "id": "3381261297",
+              "title": "InediaPain"
+            },
+            {
+              "id": "3649957186",
+              "title": "Terje-Core"
+            },
+            {
+              "id": "3649958397",
+              "title": "Terje-Skills"
+            },
+            {
+              "id": "3649959866",
+              "title": "Terje-Compatibility-VPP"
+            },
+            {
+              "id": "3767913539",
+              "title": "Moving AI Convoy"
+            },
+            {
+              "id": "3833235363",
+              "title": "YNS_Nasdara_v2"
+            }
+          ],
+          "key": "46.4.107.80:2491"
+        }
+      ],
+      "first_observed_at": "2026-11-29T18:03:01.447Z",
+      "latest_observed_at": "2026-11-29T18:03:01.447Z",
+      "observed_this_collection": true,
+      "matched_this_collection": [
+        "3833235363"
+      ],
+      "installed_ids": [
+        "3833235363"
+      ],
+      "matched_original_ids": [],
+      "matched_repack_ids": [
+        "3833235363"
+      ]
+    }
+  ],
+  "repack_candidates": [],
+  "growth": {
+    "previous": null,
+    "all_time": null,
+    "24h": null,
+    "7d": null,
+    "30d": null
+  }
+}

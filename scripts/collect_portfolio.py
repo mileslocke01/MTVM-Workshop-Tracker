@@ -12,6 +12,7 @@ from uuid import uuid4
 from . import collect_repacks as repacks
 from . import collect_workshop as workshop
 from .render_workshop import render_reports
+from .render_servers import portfolio_markdown, portfolio_section
 from .workshop_report_data import FRESH_FOR
 
 
@@ -152,6 +153,7 @@ def combined_report(summary, direct, indirect):
         "",
         "[Original growth and charts](latest.md) · [Repack details](repacks.md) · [Summary JSON](combined.json)",
         "",
+        portfolio_markdown(summary["server_adoption"]),
     ])
     return "\n".join(lines)
 
@@ -227,6 +229,9 @@ def collect(root, started, run_id, trigger):
     packs = repacks.validate_packs({item_id: details[item_id] for item_id in sorted(registered)}, registered)
     indirect = repacks.repack_snapshot(packs, repack_at, slot, run_id)
     summary = combined_summary(direct, indirect)
+    adoption_path = root / "reports" / "servers_summary.json"
+    adoption = repacks.read_json(adoption_path) if adoption_path.exists() else None
+    summary["server_adoption"] = portfolio_section(adoption, now_utc())
     previous_repack = pack_history[-1] if pack_history else repacks.read_json(data / "repack_audit_baseline.json")
     write_pair(root, direct, indirect, previous_repack, registered, summary)
     print(json.dumps({

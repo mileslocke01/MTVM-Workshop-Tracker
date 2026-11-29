@@ -39,6 +39,16 @@ The combined counts sum unique Workshop listing IDs across both datasets. Pack c
 
 Both histories and all reports publish in a single GitHub commit. If a fetch, validation, or report generation step fails, the run fails and the last verified set stays published with its original timestamps. The report includes a freshness cutoff.
 
+## Server adoption
+
+[Server adoption report](reports/servers.md) and [JSON summary](reports/servers_summary.json) cover exact Workshop listing IDs in public DayZ server inventories. Each public game endpoint counts once across providers. Direct and indirect installations are attributed from the original and confirmed repack datasets. The combined portfolio links to this report and reports independent freshness. Publisher associations have their own table and never contribute to counts. Offline and missing servers keep their last known matches. Removal requires an online, explicitly complete inventory that omits the ID. Unknown fields are null, and provider peaks retain their stated window.
+
+[DayZMetrics](https://dayzmetrics.com/support) is the preferred public lookup source. [DayZ Beans](https://dayzbeanslauncher.com/metrics) is the secondary verification source. Both provide public ID-based filters, linked for every currently tracked listing. Supported anonymous inventory API contracts and published quotas were not found for those sites. The collector can ingest exact-ID browser-verified inventory observations in [server evidence](data/servers/evidence.json). List each item's canonical Steam link ID and use the actual retrieval time. A cached offline inventory retains its offline status.
+
+Routine GitHub Actions discovery uses the public [DZSA Launcher server feed](https://dayzsalauncher.com/api/v1/launcher/servers/dayz), also used by the [dayz-ctl client](https://github.com/WoozyMasta/dayz-ctl). The collector removes irrelevant rows in memory and stores only matched or previously known servers. It checks robots rules, fetches at most once per two hours, and records blocked or rate-limited responses as unavailable. No provider's full population is inferred from these counts. Country, map, status, rankings and times remain absent if not exposed. Co-listed custom packs are leads for WorkshopCrawler, with no change to the confirmed repack registry.
+
+The server step runs separately from publishing the synchronized subscription data. It records provider coverage even when the feed is blocked. [History](data/servers/history.jsonl) preserves verified observations. The previous, 24-hour, 7-day, 30-day and all-time deltas require comparable coverage. The report expires after four hours. Public lookups cover only listings the providers can see, so the verified count is a lower bound.
+
 ## Checking scheduled collection
 
 [Collector runs](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-tracker.yml) record the schedule or manual dispatch. Match the run ID and slot in `data/latest.json`, the last row of `data/repack_history.jsonl`, and the combined summary to verify a saved pair. GitHub may queue a scheduled run. Use the saved collection timestamp for the report.
