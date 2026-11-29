@@ -6,8 +6,12 @@ from itertools import groupby
 from math import ceil, floor
 from pathlib import Path
 
-from collect_workshop import timestamp
-from workshop_report_data import AFTER_UPDATE, LOCAL, MIN_VISITORS, build_report
+if __package__:
+    from .collect_workshop import timestamp
+    from .workshop_report_data import AFTER_UPDATE, LOCAL, MIN_VISITORS, build_report
+else:
+    from collect_workshop import timestamp
+    from workshop_report_data import AFTER_UPDATE, LOCAL, MIN_VISITORS, build_report
 
 WIDTH = 976
 BG, PANEL, GRID, TEXT, MUTED, ACCENT = "#101721", "#192432", "#35465a", "#edf3f9", "#aebdcd", "#79bfff"
@@ -398,9 +402,8 @@ def markdown_report(report):
     return "\n".join(lines)
 
 
-def main():
-    root = Path(__file__).resolve().parents[1]
-    frames, _, report = build_report(root / "data")
+def render_reports(data, target):
+    frames, _, report = build_report(data)
     files = {
         "latest.md": markdown_report(report),
         "summary.json": json.dumps(report, indent=2, ensure_ascii=False) + "\n",
@@ -409,10 +412,14 @@ def main():
         "milestones.svg": milestone_chart(report),
         "growth.svg": history_chart(frames, report),
     }
-    target = root / "reports"
     target.mkdir(exist_ok=True)
     for name, content in files.items():
         (target / name).write_text(content, encoding="utf-8", newline="\n")
+
+
+def main():
+    root = Path(__file__).resolve().parents[1]
+    render_reports(root / "data", root / "reports")
 
 
 if __name__ == "__main__":

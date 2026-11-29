@@ -2,7 +2,7 @@
 
 Tracks public DayZ Workshop items published by **mtvmiles** (SteamID64 `76561198255759143`, app `221100`). The collector pages through the public, game-filtered [creator listing](https://steamcommunity.com/profiles/76561198255759143/myworkshopfiles/?appid=221100&browsefilter=myfiles), then validates each item's creator and game through Steam's `GetPublishedFileDetails` endpoint. Discovery needs no Steam key. Titles and release times come from Steam. The Workshop ID is the stable key.
 
-GitHub schedules a lookup hourly at **:15 Newfoundland time** (the :45 UTC slot in NST and NDT) and retries at **:27** within the same slot. The collector records the actual Steam observation time, saves unchanged observations once per hourly slot, and also supports manual dispatch.
+GitHub schedules a lookup hourly at **:15 Newfoundland time** (the :45 UTC slot in NST and NDT) and retries at **:27** within the same slot. The coordinated collector saves unchanged observations once per hourly slot. A new manual dispatch collects both datasets even if that slot already has a verified pair.
 
 ## Data
 
@@ -29,11 +29,19 @@ Earlier user-reported observations extend the growth charts and the comparison f
 
 [Repack report](reports/repacks.md) shows each original mod's direct subscriptions beside subscriptions to confirmed third-party Workshop packs containing it. The repack portfolio total counts each pack once. Subscribers can overlap across packs and original listings, and the totals do not measure individual players or server installations.
 
-The collector refreshes [confirmed packs](data/repack_registry.json) in the existing GitHub workflow. Add a confirmed pack's Workshop ID, title, and original mod IDs to the registry after verifying file evidence. [The November 29 audit baseline](data/repack_audit_baseline.json) has date-only precision. Subsequent Steam observations go to `data/repack_history.jsonl` with their actual timestamps. A failed Steam lookup leaves the last complete measurement in place and marks the report stale. Direct Workshop collection continues independently.
+Add a confirmed pack's Workshop ID, title, and original mod IDs to the [registry](data/repack_registry.json) after verifying file evidence. [The November 29 audit baseline](data/repack_audit_baseline.json) has date-only precision. Subsequent Steam observations go to `data/repack_history.jsonl` with their actual timestamps.
+
+## Coordinated collection
+
+[Combined report](reports/combined.md) and [combined summary JSON](reports/combined.json) are generated after the first successful coordinated run. The workflow uses a shared Steam request for original mods and confirmed repacks, with parallel batches when more than 50 listings are needed. The run ID and collection slot match in both datasets. Each dataset records when its last relevant API response arrived, so both timestamps are equal when all listings fit in one request.
+
+The combined counts sum unique Workshop listing IDs across both datasets. Pack counts are also shown per original mod and can overlap when one pack includes multiple mods. Steam gives listing-level statistics, so unique people and server installations cannot be deduced.
+
+Both histories and all reports publish in a single GitHub commit. If a fetch, validation, or report generation step fails, the run fails and the last verified set stays published with its original timestamps. The report includes a freshness cutoff.
 
 ## Checking scheduled collection
 
-[Collector runs](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-tracker.yml) record the schedule or manual dispatch. Match the run ID to `collection_run_id` in `data/latest.json` to verify a saved observation. GitHub may queue a scheduled run. Use the saved collection timestamp for the report.
+[Collector runs](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-tracker.yml) record the schedule or manual dispatch. Match the run ID and slot in `data/latest.json`, the last row of `data/repack_history.jsonl`, and the combined summary to verify a saved pair. GitHub may queue a scheduled run. Use the saved collection timestamp for the report.
 
 The :27 attempt queries Steam only if the current slot still needs a snapshot. The [wait timer](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-timer.yml) is an optional manual fallback. For a single collection, select **Run workflow** on the collector instead.
 

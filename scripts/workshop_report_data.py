@@ -7,7 +7,10 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from collect_workshop import APP_ID, COUNTS, CREATOR, count, difference, ratio, sums, timestamp, utc_stamp, valid_id
+if __package__:
+    from .collect_workshop import APP_ID, COUNTS, CREATOR, count, difference, ratio, sums, timestamp, utc_stamp, valid_id
+else:
+    from collect_workshop import APP_ID, COUNTS, CREATOR, count, difference, ratio, sums, timestamp, utc_stamp, valid_id
 
 LOCAL = ZoneInfo("America/St_Johns")
 REPORTED_SOURCE = "User-reported Workshop statistics"

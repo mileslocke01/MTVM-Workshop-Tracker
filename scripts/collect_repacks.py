@@ -36,11 +36,18 @@ def registry(data, originals):
 
 
 def get_packs(registered):
+    return validate_packs(fetch_details(sorted(registered)), registered)
+
+
+def validate_packs(details, registered):
+    if details.keys() != registered.keys():
+        raise ValueError("Missing or unexpected confirmed repack IDs")
     rows = []
-    for item_id, detail in fetch_details(sorted(registered)).items():
+    for item_id, detail in details.items():
         creator = str(detail.get("creator", ""))
         if (
-            detail.get("result") != 1 or not valid_id(creator) or creator == CREATOR
+            type(detail.get("result")) is not int or detail["result"] != 1
+            or not valid_id(creator) or creator == CREATOR
             or str(detail.get("consumer_app_id")) != str(APP_ID)
             or detail.get("visibility", 0) != 0 or detail.get("banned", False)
         ):
@@ -152,14 +159,31 @@ def render(snapshot, previous, direct, registered, failure):
     return "\n".join(lines)
 
 
+def history_rows(data):
+    path = data / "repack_history.jsonl"
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8") as source:
+        return [json.loads(line) for line in source if line.strip()]
+
+
+def repack_snapshot(packs, collected, slot, run_id):
+    return {
+        "collected_at": utc_stamp(collected),
+        "collected_at_local": collected.astimezone(ZoneInfo(TIMEZONE)).isoformat(),
+        "collection_slot": utc_stamp(slot),
+        "collection_run_id": run_id,
+        "source": "Steam Workshop API",
+        "packs": packs,
+    }
+
+
 def update(data, report, *, baseline_only=False):
     direct = read_json(data / "latest.json")
     registered = registry(data, {item["id"] for item in direct["items"]})
     baseline = read_json(data / "repack_audit_baseline.json")
     history_path = data / "repack_history.jsonl"
-    history = [
-        json.loads(line) for line in history_path.read_text(encoding="utf-8").splitlines() if line
-    ] if history_path.exists() else []
+    history = history_rows(data)
     snapshot = history[-1] if history else baseline
     previous = history[-2] if len(history) >= 2 else baseline if history else None
     failure = None
@@ -173,13 +197,9 @@ def update(data, report, *, baseline_only=False):
             print(f"::warning::Repack collection rejected. Last complete snapshot retained. {error}")
         else:
             collected = datetime.now(timezone.utc)
-            previous, snapshot = snapshot, {
-                "collected_at": utc_stamp(collected),
-                "collection_slot": utc_stamp(hourly_slot(collected)),
-                "collection_run_id": os.environ.get("GITHUB_RUN_ID"),
-                "source": "Steam Workshop API",
-                "packs": packs,
-            }
+            previous, snapshot = snapshot, repack_snapshot(
+                packs, collected, hourly_slot(collected), os.environ.get("GITHUB_RUN_ID")
+            )
             temp = history_path.with_suffix(".tmp")
             temp.write_text(
                 "".join(json.dumps(row, separators=(",", ":")) + "\n" for row in [*history, snapshot]),

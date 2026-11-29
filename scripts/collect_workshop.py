@@ -17,6 +17,7 @@ TIMEZONE = "America/St_Johns"
 DETAILS_URL = (
     "https://api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails/v1/"
 )
+DETAILS_BATCH_SIZE = 50
 PROFILE_URL = f"https://steamcommunity.com/profiles/{CREATOR}/myworkshopfiles/"
 VERIFIED_NAMES = {
     "3818579618": "BRP",
@@ -178,8 +179,8 @@ def discover_ids(page_size=30):
 
 def fetch_details(item_ids):
     all_details = {}
-    for start in range(0, len(item_ids), 50):
-        batch = item_ids[start:start + 50]
+    for start in range(0, len(item_ids), DETAILS_BATCH_SIZE):
+        batch = item_ids[start:start + DETAILS_BATCH_SIZE]
         payload = {"itemcount": len(batch)}
         for index, item_id in enumerate(batch):
             payload[f"publishedfileids[{index}]"] = item_id
@@ -406,17 +407,8 @@ def save_snapshot(data, snapshot):
     temp.replace(data / "latest.json")
 
 
-def collect(data, now, run_id=None, trigger="manual"):
+def collection_history(data, latest, now, run_id):
     baseline = json.loads((data / "baseline.json").read_text(encoding="utf-8"))
-    latest = json.loads((data / "latest.json").read_text(encoding="utf-8"))
-    slot = hourly_slot(now)
-    latest_time = timestamp(latest["collected_at"])
-    if latest_time > now:
-        raise ValueError("Latest snapshot is dated in the future")
-    if latest.get("source") == "Steam Workshop API" and hourly_slot(latest_time) == slot:
-        print(f"Collection already saved for slot {utc_stamp(slot)}")
-        return None
-
     history = load_history(data, baseline, now, run_id)
     if (
         history.previous["collected_at"] != latest["collected_at"]
@@ -424,10 +416,10 @@ def collect(data, now, run_id=None, trigger="manual"):
         or history.previous["items"] != [history_row(row) for row in latest["items"]]
     ):
         raise ValueError("Latest snapshot and history do not agree")
-    if history.run_already_saved:
-        print(f"Collection already saved for workflow run {run_id}")
-        return None
+    return history
 
+
+def discover_collection_ids(history):
     known_ids = VERIFIED_NAMES.keys() | history.last_items.keys()
     try:
         discovered_ids = discover_ids()
@@ -441,7 +433,10 @@ def collect(data, now, run_id=None, trigger="manual"):
             "unlisted_tracked_ids": sorted(known_ids - discovered_ids),
         }
 
-    details = fetch_details(sorted(known_ids | discovered_ids))
+    return known_ids, known_ids | discovered_ids, discovery
+
+
+def build_snapshot(details, history, known_ids, discovery, now, slot, run_id, trigger):
     collected_at = utc_stamp(now)
     items, excluded_ids, renamed_items = collect_items(
         details, history, known_ids, collected_at
@@ -456,7 +451,7 @@ def collect(data, now, run_id=None, trigger="manual"):
     combined["conversion_pct"] = ratio(combined["subscribers"], combined["visitors"])
     leader = max(items, key=lambda row: row["subscribers"])
 
-    snapshot = {
+    return {
         "collected_at": collected_at,
         "collected_at_local": now.astimezone(ZoneInfo(TIMEZONE)).isoformat(),
         "reporting_timezone": TIMEZONE,
@@ -481,14 +476,33 @@ def collect(data, now, run_id=None, trigger="manual"):
         "new_items": [row["id"] for row in items if row["is_new"]],
         "renamed_items": renamed_items,
     }
+
+def collect(data, now, run_id=None, trigger="manual"):
+    latest = json.loads((data / "latest.json").read_text(encoding="utf-8"))
+    slot = hourly_slot(now)
+    latest_time = timestamp(latest["collected_at"])
+    if latest_time > now:
+        raise ValueError("Latest snapshot is dated in the future")
+    if latest.get("source") == "Steam Workshop API" and hourly_slot(latest_time) == slot:
+        print(f"Collection already saved for slot {utc_stamp(slot)}")
+        return None
+
+    history = collection_history(data, latest, now, run_id)
+    if history.run_already_saved:
+        print(f"Collection already saved for workflow run {run_id}")
+        return None
+
+    known_ids, item_ids, discovery = discover_collection_ids(history)
+    details = fetch_details(sorted(item_ids))
+    snapshot = build_snapshot(details, history, known_ids, discovery, now, slot, run_id, trigger)
     save_snapshot(data, snapshot)
     print(json.dumps({
         "creator_steamid": CREATOR,
         "app_id": APP_ID,
-        "item_count": len(items),
+        "item_count": len(snapshot["items"]),
         "discovery": discovery,
         "new_items": snapshot["new_items"],
-        "totals": combined,
+        "totals": snapshot["totals"],
     }))
     return snapshot
 
