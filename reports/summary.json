@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-11-29T21:09:31.616675Z",
+  "collected_at": "2026-11-29T23:19:41.037523Z",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-11-29T23:09:31.616675Z",
+  "fresh_until": "2026-11-30T01:19:41.037523Z",
   "source": "Steam Workshop API",
-  "collection_run_id": "46310531814",
+  "collection_run_id": "46322695007",
   "count": 12,
   "discovery": {
     "status": "ok",
@@ -19,6 +19,20 @@
       "visitors": 207,
       "favorites": 6,
       "conversion_pct": 27.1,
+      "delta": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "newly_tracked": false
+    },
+    {
+      "id": "3842684301",
+      "name": "Attachments",
+      "subscribers": 48,
+      "visitors": 127,
+      "favorites": 5,
+      "conversion_pct": 37.8,
       "delta": {
         "subscribers": 0,
         "visitors": 1,
@@ -41,30 +55,16 @@
       "newly_tracked": false
     },
     {
-      "id": "3842684301",
-      "name": "Attachments",
-      "subscribers": 48,
-      "visitors": 126,
-      "favorites": 5,
-      "conversion_pct": 38.1,
-      "delta": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "newly_tracked": false
-    },
-    {
       "id": "3843587482",
       "name": "338",
-      "subscribers": 32,
-      "visitors": 96,
+      "subscribers": 33,
+      "visitors": 98,
       "favorites": 7,
-      "conversion_pct": 33.3,
+      "conversion_pct": 33.7,
       "delta": {
-        "subscribers": 0,
-        "visitors": 1,
-        "favorites": 1
+        "subscribers": 1,
+        "visitors": 2,
+        "favorites": 0
       },
       "newly_tracked": false
     },
@@ -86,11 +86,11 @@
       "id": "3842230025",
       "name": "50",
       "subscribers": 27,
-      "visitors": 89,
+      "visitors": 90,
       "favorites": 2,
-      "conversion_pct": 30.3,
+      "conversion_pct": 30.0,
       "delta": {
-        "subscribers": 1,
+        "subscribers": 0,
         "visitors": 1,
         "favorites": 0
       },
@@ -105,7 +105,7 @@
       "conversion_pct": 41.9,
       "delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -128,12 +128,12 @@
       "id": "3845419659",
       "name": "300WM",
       "subscribers": 10,
-      "visitors": 51,
+      "visitors": 53,
       "favorites": 3,
-      "conversion_pct": 19.6,
+      "conversion_pct": 18.9,
       "delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 2,
         "favorites": 0
       },
       "newly_tracked": false
@@ -142,9 +142,9 @@
       "id": "3845419090",
       "name": "3006",
       "subscribers": 7,
-      "visitors": 36,
+      "visitors": 37,
       "favorites": 2,
-      "conversion_pct": 19.4,
+      "conversion_pct": 18.9,
       "delta": {
         "subscribers": 0,
         "visitors": 1,
@@ -155,13 +155,13 @@
     {
       "id": "3847135921",
       "name": "ULR Scopes",
-      "subscribers": 5,
-      "visitors": 24,
+      "subscribers": 4,
+      "visitors": 25,
       "favorites": 2,
-      "conversion_pct": 20.8,
+      "conversion_pct": 16.0,
       "delta": {
-        "subscribers": 0,
-        "visitors": 0,
+        "subscribers": -1,
+        "visitors": 1,
         "favorites": 0
       },
       "newly_tracked": false
@@ -183,22 +183,22 @@
   ],
   "totals": {
     "subscribers": 310,
-    "visitors": 972,
+    "visitors": 980,
     "favorites": 46,
-    "conversion_pct": 31.9
+    "conversion_pct": 31.6
   },
   "changes": {
     "previous": {
-      "reference_at": "2026-11-29T18:20:38.216906Z",
+      "reference_at": "2026-11-29T21:09:31.616675Z",
       "net": {
-        "subscribers": 1,
-        "visitors": 6,
-        "favorites": 1
+        "subscribers": 0,
+        "visitors": 8,
+        "favorites": 0
       },
       "same_mods": {
-        "subscribers": 1,
-        "visitors": 6,
-        "favorites": 1
+        "subscribers": 0,
+        "visitors": 8,
+        "favorites": 0
       },
       "added_first_counts": {
         "subscribers": 0,
@@ -220,11 +220,11 @@
       "per_mod": {
         "3818579618": {
           "subscribers": 0,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "3842230025": {
-          "subscribers": 1,
+          "subscribers": 0,
           "visitors": 1,
           "favorites": 0
         },
@@ -240,18 +240,18 @@
         },
         "3842684301": {
           "subscribers": 0,
-          "visitors": 0,
+          "visitors": 1,
           "favorites": 0
         },
         "3843276988": {
           "subscribers": 0,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "3843587482": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 1
+          "subscribers": 1,
+          "visitors": 2,
+          "favorites": 0
         },
         "3843872999": {
           "subscribers": 0,
@@ -264,114 +264,23 @@
           "favorites": 0
         },
         "3845419659": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3846225397": {
-          "subscribers": 0,
-          "visitors": 0,
-          "favorites": 0
-        },
-        "3847135921": {
-          "subscribers": 0,
-          "visitors": 0,
-          "favorites": 0
-        }
-      }
-    },
-    "12h": {
-      "reference_at": "2026-11-29T07:57:02.057489Z",
-      "net": {
-        "subscribers": 3,
-        "visitors": 44,
-        "favorites": 3
-      },
-      "same_mods": {
-        "subscribers": 3,
-        "visitors": 44,
-        "favorites": 3
-      },
-      "added_first_counts": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "added_later_growth": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "added_ids": [],
-      "removed_ids": [],
-      "removed_last_counts": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "per_mod": {
-        "3818579618": {
-          "subscribers": 0,
-          "visitors": 3,
-          "favorites": 0
-        },
-        "3842230025": {
-          "subscribers": 1,
-          "visitors": 5,
-          "favorites": 0
-        },
-        "3842450523": {
-          "subscribers": 0,
-          "visitors": 3,
-          "favorites": 0
-        },
-        "3842661346": {
-          "subscribers": -1,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3842684301": {
-          "subscribers": 1,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3843276988": {
           "subscribers": 0,
           "visitors": 2,
           "favorites": 0
         },
-        "3843587482": {
-          "subscribers": 2,
-          "visitors": 8,
-          "favorites": 1
-        },
-        "3843872999": {
-          "subscribers": 0,
-          "visitors": 0,
-          "favorites": 0
-        },
-        "3845419090": {
-          "subscribers": 0,
-          "visitors": 6,
-          "favorites": 1
-        },
-        "3845419659": {
-          "subscribers": 0,
-          "visitors": 6,
-          "favorites": 1
-        },
         "3846225397": {
-          "subscribers": -1,
+          "subscribers": 0,
           "visitors": 0,
           "favorites": 0
         },
         "3847135921": {
-          "subscribers": 1,
-          "visitors": 9,
+          "subscribers": -1,
+          "visitors": 1,
           "favorites": 0
         }
       }
     },
+    "12h": null,
     "24h": null,
     "7d": null,
     "30d": null,
@@ -379,12 +288,12 @@
       "reference_at": "2026-11-27T14:01:00Z",
       "net": {
         "subscribers": 37,
-        "visitors": 128,
+        "visitors": 136,
         "favorites": 6
       },
       "same_mods": {
-        "subscribers": 32,
-        "visitors": 104,
+        "subscribers": 33,
+        "visitors": 111,
         "favorites": 4
       },
       "added_first_counts": {
@@ -393,8 +302,8 @@
         "favorites": 1
       },
       "added_later_growth": {
-        "subscribers": 4,
-        "visitors": 23,
+        "subscribers": 3,
+        "visitors": 24,
         "favorites": 1
       },
       "added_ids": [
@@ -414,7 +323,7 @@
         },
         "3842230025": {
           "subscribers": 5,
-          "visitors": 10,
+          "visitors": 11,
           "favorites": 0
         },
         "3842450523": {
@@ -429,7 +338,7 @@
         },
         "3842684301": {
           "subscribers": 4,
-          "visitors": 7,
+          "visitors": 8,
           "favorites": -1
         },
         "3843276988": {
@@ -438,8 +347,8 @@
           "favorites": 0
         },
         "3843587482": {
-          "subscribers": 6,
-          "visitors": 25,
+          "subscribers": 7,
+          "visitors": 27,
           "favorites": 1
         },
         "3843872999": {
@@ -449,12 +358,12 @@
         },
         "3845419090": {
           "subscribers": 1,
-          "visitors": 11,
+          "visitors": 12,
           "favorites": 1
         },
         "3845419659": {
           "subscribers": 3,
-          "visitors": 17,
+          "visitors": 19,
           "favorites": 2
         },
         "3846225397": {
@@ -569,34 +478,34 @@
       },
       "net": {
         "subscribers": 182,
-        "visitors": 443,
+        "visitors": 451,
         "favorites": 18
       },
       "percent_change": {
         "subscribers": 142.2,
-        "visitors": 83.7,
+        "visitors": 85.3,
         "favorites": 64.3
       },
       "mod_count_change": 4,
       "mod_count_percent_change": 50.0,
       "baseline_conversion_pct": 24.2,
-      "conversion_change_pp": 7.7,
+      "conversion_change_pp": 7.4,
       "per_mod_subscribers": {
         "3818579618": {
           "baseline": 52,
           "net": 4
         },
-        "3842450523": {
-          "baseline": 12,
-          "net": 15
-        },
         "3842684301": {
           "baseline": 20,
           "net": 28
         },
+        "3842450523": {
+          "baseline": 12,
+          "net": 15
+        },
         "3843587482": {
           "baseline": 5,
-          "net": 27
+          "net": 28
         },
         "3842661346": {
           "baseline": 16,
@@ -624,7 +533,7 @@
         },
         "3847135921": {
           "baseline": null,
-          "net": 5
+          "net": 4
         },
         "3846225397": {
           "baseline": null,
@@ -632,8 +541,8 @@
         }
       },
       "subscriber_growth": {
-        "existing_mods": 157,
-        "new_releases": 25
+        "existing_mods": 158,
+        "new_releases": 24
       }
     }
   },
@@ -678,29 +587,34 @@
   "highlights": {
     "subscriber_gains": [
       [
-        "50",
+        "338",
         1
       ]
     ],
     "visitor_gains": [
       [
-        "BRP",
-        1
+        "338",
+        2
+      ],
+      [
+        "300WM",
+        2
       ],
       [
         "50",
-        1
-      ],
-      [
-        "Ammo",
         1
       ]
     ],
-    "subscriber_losses": [],
+    "subscriber_losses": [
+      [
+        "ULR Scopes",
+        -1
+      ]
+    ],
     "peaks": [
       [
-        "50",
-        27
+        "338",
+        33
       ]
     ],
     "top_ratios": [
@@ -724,17 +638,17 @@
       ],
       [
         "300WM",
-        19.6
+        18.9
       ],
       [
         "3006",
-        19.4
+        18.9
       ]
     ],
     "small_samples": [
       [
         "ULR Scopes",
-        24
+        25
       ],
       [
         "Bevs",
@@ -849,7 +763,7 @@
       },
       "latest_delta": {
         "subscribers": 3,
-        "visitors": 17,
+        "visitors": 19,
         "favorites": 2
       },
       "windows": {
@@ -879,7 +793,7 @@
       },
       "latest_delta": {
         "subscribers": 1,
-        "visitors": 11,
+        "visitors": 12,
         "favorites": 1
       },
       "windows": {
@@ -939,7 +853,7 @@
       },
       "latest_delta": {
         "subscribers": 5,
-        "visitors": 10,
+        "visitors": 11,
         "favorites": 0
       },
       "windows": {
