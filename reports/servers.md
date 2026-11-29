@@ -2,15 +2,15 @@
 
 **Coverage** · Partial
 
-**Collected in Newfoundland** · 2026-11-29T14:50:41.071202-03:30
+**Collected in Newfoundland** · 2026-11-29T17:39:34.301529-03:30
 
-**Fresh until** · 2026-11-29T22:20:41.071202Z UTC
+**Fresh until** · 2026-11-30T01:09:34.301529Z UTC
 
 Counts cover servers with exact Workshop IDs in a public inventory. Last-known or offline matches can be included and are identified below. Provider coverage can be incomplete. Player totals describe advertised server population.
 
 | Direct | Indirect | Either | Both | Online verified | Players | Capacity |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4 | 4 | 8 | 0 | 0 | 20 | 318 |
+| 5 | 4 | 9 | 0 | 0 | 5 | 348 |
 
 ![Direct and indirect server adoption](server_adoption.svg)
 
@@ -29,7 +29,7 @@ Counts cover servers with exact Workshop IDs in a public inventory. Last-known o
 | MTVM Attachments | 0 | 2 | 2 |
 | MTVM338 | 0 | 0 | 0 |
 | MTVM308 | 1 | 2 | 3 |
-| MTVM50 | 1 | 3 | 4 |
+| MTVM50 | 2 | 3 | 5 |
 | MTVM Ammo | 0 | 1 | 1 |
 | MTVM300PRC | 1 | 0 | 1 |
 | MTVM300WM | 0 | 0 | 0 |
@@ -41,14 +41,15 @@ Counts cover servers with exact Workshop IDs in a public inventory. Last-known o
 
 | Server | Game endpoint | Country | Map | Status | Players | Capacity | 24h peak or reported peak | Rank | Password | Perspective | Originals | Repacks | First observed | Latest observed |
 |---|---|---|---|---|---:|---:|---:|---:|---|---|---|---|---|---|
-| [HLG](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.230.238.164:2320 | — | chernarusplus | Listed, status unknown | 6 | 100 | — | — | False | 1PP/3PP |  | 3832533759 | 2026-11-29T18:20:41.071202Z | 2026-11-29T18:20:41.071202Z |
-| [&#91;RU&#93; DayZ Lite PVE.&#91;Охота,Рыбалка,Мутанты&#93;](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.248.4.85:2302 | — | chernarusplus | Listed, status unknown | 12 | 40 | — | — | False | 1PP/3PP |  | 3760914787 | 2026-11-29T18:20:41.071202Z | 2026-11-29T18:20:41.071202Z |
-| [&#124;EU&#124;&#124;PL&#124; RAW INSTINCT PVP](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 194.50.234.107:2680 | — | nasdara | Listed, status unknown | 0 | 10 | — | — | False | 1PP/3PP | 3842661346 |  | 2026-11-29T18:20:41.071202Z | 2026-11-29T18:20:41.071202Z |
-| [cbcdayz](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 208.115.219.250:27120 | — | chernarusplus | Listed, status unknown | 2 | 64 | — | — | True | 1PP/3PP | 3843872999 |  | 2026-11-29T18:20:41.071202Z | 2026-11-29T18:20:41.071202Z |
-| [IRIS Namalsk](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 38.103.248.74:27593 | — | namalsk | Listed, status unknown | 0 | 64 | — | — | True | 1PP/3PP | 3818579618 |  | 2026-11-29T18:20:41.071202Z | 2026-11-29T18:20:41.071202Z |
-| [Lost Paradise ZA PVE // Discord: https://discord.gg/tF8vrK5d2s](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 41.76.213.221:2555 | — | enoch | Listed, status unknown | 0 | 30 | — | — | False | 1PP/3PP |  | 3827514401 | 2026-11-29T18:20:41.071202Z | 2026-11-29T18:20:41.071202Z |
+| [HLG](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.230.238.164:2320 | — | chernarusplus | Listed, status unknown | 4 | 100 | — | — | False | 1PP/3PP |  | 3832533759 | 2026-11-29T18:20:41.071202Z | 2026-11-29T21:09:34.301529Z |
+| [&#91;RU&#93; DayZ Lite PVE.&#91;Охота,Рыбалка,Мутанты&#93;](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.248.4.85:2302 | — | chernarusplus | Listed, status unknown | 0 | 40 | — | — | False | 1PP/3PP |  | 3760914787 | 2026-11-29T18:20:41.071202Z | 2026-11-29T21:09:34.301529Z |
+| [PVE-LosLagos](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 181.161.70.95:2302 | — | chernarusplus | Listed, status unknown | 0 | 30 | — | — | False | 1PP/3PP | 3842230025 |  | 2026-11-29T21:09:34.301529Z | 2026-11-29T21:09:34.301529Z |
+| [&#124;EU&#124;&#124;PL&#124; RAW INSTINCT PVP](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 194.50.234.107:2680 | — | nasdara | Listed, status unknown | 0 | 10 | — | — | False | 1PP/3PP | 3842661346 |  | 2026-11-29T18:20:41.071202Z | 2026-11-29T21:09:34.301529Z |
+| [cbcdayz](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 208.115.219.250:27120 | — | chernarusplus | Listed, status unknown | 0 | 64 | — | — | True | 1PP/3PP | 3843872999 |  | 2026-11-29T18:20:41.071202Z | 2026-11-29T21:09:34.301529Z |
+| [IRIS Namalsk](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 38.103.248.74:27593 | — | namalsk | Listed, status unknown | 0 | 64 | — | — | True | 1PP/3PP | 3818579618 |  | 2026-11-29T18:20:41.071202Z | 2026-11-29T21:09:34.301529Z |
+| [Lost Paradise ZA PVE // Discord: https://discord.gg/tF8vrK5d2s](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 41.76.213.221:2555 | — | enoch | Listed, status unknown | 0 | 30 | — | — | False | 1PP/3PP |  | 3827514401 | 2026-11-29T18:20:41.071202Z | 2026-11-29T21:09:34.301529Z |
 | [&#91;UA&#93; Your Nasdara Story](https://dayzbeanslauncher.com/metrics/server/ua-your-nasdara-story-97588) | 46.4.107.80:2491 | Germany | Nasdara | Last known | 0 | 20 | 0 | 6,136 | — | 1PP |  | 3833235363 | 2026-11-29T18:03:01.447Z | 2026-11-29T18:03:01.447Z |
-| [DayZ Hunters](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 54.37.197.50:27810 | — | chernarusplus | Listed, status unknown | 0 | 10 | — | — | True | 1PP/3PP | 3842230025 |  | 2026-11-29T18:20:41.071202Z | 2026-11-29T18:20:41.071202Z |
+| [DayZ Hunters](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 54.37.197.50:27810 | — | chernarusplus | Listed, status unknown | 1 | 10 | — | — | True | 1PP/3PP | 3842230025 |  | 2026-11-29T18:20:41.071202Z | 2026-11-29T21:09:34.301529Z |
 
 The [machine-readable report](servers_summary.json) contains complete visible inventories, source observations and reporting coverage.
 
@@ -56,15 +57,15 @@ The [machine-readable report](servers_summary.json) contains complete visible in
 
 | Window | Direct | Indirect | Either | Both | Population | Capacity |
 |---|---:|---:|---:|---:|---:|---:|
-| Previous | — | — | — | — | — | — |
+| Previous | +1 | +0 | +1 | +0 | -15 | +30 |
 | 24H | — | — | — | — | — | — |
 | 7D | — | — | — | — | — | — |
 | 30D | — | — | — | — | — | — |
-| All Time | — | — | — | — | — | — |
+| All Time | +1 | +0 | +1 | +0 | -15 | +30 |
 
-- **New servers** · 7
+- **New servers** · 1
 - **Returning servers** · 0
-- **New installations** · 7
+- **New installations** · 1
 - **Confirmed removals** · 0
 
 | Source | Status |
