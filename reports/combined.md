@@ -1,16 +1,16 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · November 30, 2026 at 11:35:46 NST
+**Originals retrieved** · November 30, 2026 at 12:41:40 NST
 
-**Repacks retrieved** · November 30, 2026 at 11:35:46 NST
+**Repacks retrieved** · November 30, 2026 at 12:41:40 NST
 
-Treat this report as stale after November 30, 2026 at 13:35:46 NST.
+Treat this report as stale after November 30, 2026 at 14:41:40 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 13 | 343 | 1,024 | 50 |
-| Confirmed repacks | 7 | 404 | 232 | 2 |
-| All unique listings | 20 | 747 | 1,256 | 52 |
+| Original listings | 13 | 343 | 1,026 | 50 |
+| Confirmed repacks | 7 | 403 | 232 | 2 |
+| All unique listings | 20 | 746 | 1,258 | 52 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -18,9 +18,9 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 |---|---:|---:|---:|
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 57 | 0 | 0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 50 | 4 | 59 |
-| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 30 | 5 | 362 |
+| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 30 | 5 | 361 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 38 | 2 | 15 |
-| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 31 | 5 | 391 |
+| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 31 | 5 | 390 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 43 | 4 | 59 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 27 | 3 | 51 |
 | [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 31 | 2 | 15 |
