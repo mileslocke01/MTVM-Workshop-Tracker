@@ -2,13 +2,13 @@
 
 **305 direct subscriptions** · **403 confirmed-pack subscriptions** · **7 measured packs**
 
-**Direct collection** · November 29, 2026 at 23:52:23 NST · Steam Workshop API
+**Direct collection** · November 30, 2026 at 01:00:34 NST · Steam Workshop API
 
-**Repack collection** · November 29, 2026 at 23:52:23 NST · Steam Workshop API
+**Repack collection** · November 30, 2026 at 01:00:34 NST · Steam Workshop API
 
-**Repack comparison** · November 29, 2026 at 22:38:00 NST · Steam Workshop API
+**Repack comparison** · November 29, 2026 at 23:52:23 NST · Steam Workshop API
 
-**Portfolio repack change** · -1 subscriptions
+**Portfolio repack change** · +0 subscriptions
 
 A repack subscription is a Steam subscription to a third-party pack containing the mod. A pack appears once in the portfolio total and contributes to each mod it contains. Subscribers can overlap across packs and original listings. Server installations are a separate metric.
 
@@ -18,9 +18,9 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 |---|---:|---:|---:|---:|
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 57 | 0 | 0 | +0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 47 | 4 | 58 | +0 |
-| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 26 | 5 | 363 | -1 |
+| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 26 | 5 | 363 | +0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 33 | 2 | 15 | +0 |
-| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 26 | 5 | 391 | -1 |
+| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 26 | 5 | 391 | +0 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 38 | 4 | 58 | +0 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 26 | 3 | 51 | +0 |
 | [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 30 | 2 | 15 | +0 |
@@ -33,7 +33,7 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 
 | Workshop pack | MTVM mods included | Subscribers | Change | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|
-| [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 307 | -1 | 107 | 0 |
+| [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 307 | +0 | 107 | 0 |
 | [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM Bevs | 36 | +0 | 29 | 1 |
 | [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | MTVM50 | 33 | +0 | 2 | 0 |
 | [E5](https://steamcommunity.com/sharedfiles/filedetails/?id=3838704760) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM338, MTVM300PRC, MTVM3006, MTVM300WM | 14 | +0 | 69 | 1 |
