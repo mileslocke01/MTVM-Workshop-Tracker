@@ -1,16 +1,16 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · November 30, 2026 at 14:13:57 NST
+**Originals retrieved** · November 30, 2026 at 17:01:35 NST
 
-**Repacks retrieved** · November 30, 2026 at 14:13:57 NST
+**Repacks retrieved** · November 30, 2026 at 17:01:35 NST
 
-Treat this report as stale after November 30, 2026 at 16:13:57 NST.
+Treat this report as stale after November 30, 2026 at 19:01:35 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 13 | 345 | 1,034 | 50 |
-| Confirmed repacks | 7 | 403 | 232 | 2 |
-| All unique listings | 20 | 748 | 1,266 | 52 |
+| Original listings | 13 | 344 | 1,045 | 50 |
+| Confirmed repacks | 7 | 402 | 233 | 2 |
+| All unique listings | 20 | 746 | 1,278 | 52 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -18,9 +18,9 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 |---|---:|---:|---:|
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 57 | 0 | 0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 50 | 4 | 59 |
-| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 30 | 5 | 361 |
+| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 30 | 5 | 360 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 38 | 2 | 15 |
-| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 32 | 5 | 390 |
+| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 31 | 5 | 389 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 43 | 4 | 59 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 27 | 3 | 51 |
 | [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 11 | 2 | 15 |
