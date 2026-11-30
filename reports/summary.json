@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-11-30T04:30:34.130744Z",
+  "collected_at": "2026-11-30T05:01:31.622894Z",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-11-30T06:30:34.130744Z",
+  "fresh_until": "2026-11-30T07:01:31.622894Z",
   "source": "Steam Workshop API",
-  "collection_run_id": "46353691089",
+  "collection_run_id": "46356861488",
   "count": 12,
   "discovery": {
     "status": "ok",
@@ -133,7 +133,7 @@
       "conversion_pct": 16.4,
       "delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -161,7 +161,7 @@
       "conversion_pct": 14.3,
       "delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -189,15 +189,15 @@
   },
   "changes": {
     "previous": {
-      "reference_at": "2026-11-30T03:22:23.834347Z",
+      "reference_at": "2026-11-30T04:30:34.130744Z",
       "net": {
         "subscribers": 0,
-        "visitors": 2,
+        "visitors": 0,
         "favorites": 0
       },
       "same_mods": {
         "subscribers": 0,
-        "visitors": 2,
+        "visitors": 0,
         "favorites": 0
       },
       "added_first_counts": {
@@ -265,7 +265,7 @@
         },
         "3845419659": {
           "subscribers": 0,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "3846225397": {
@@ -275,12 +275,103 @@
         },
         "3847135921": {
           "subscribers": 0,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         }
       }
     },
-    "12h": null,
+    "12h": {
+      "reference_at": "2026-11-29T16:41:56.178204Z",
+      "net": {
+        "subscribers": -4,
+        "visitors": 41,
+        "favorites": 4
+      },
+      "same_mods": {
+        "subscribers": -4,
+        "visitors": 41,
+        "favorites": 4
+      },
+      "added_first_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "added_later_growth": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "added_ids": [],
+      "removed_ids": [],
+      "removed_last_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "per_mod": {
+        "3818579618": {
+          "subscribers": 1,
+          "visitors": 2,
+          "favorites": 1
+        },
+        "3842230025": {
+          "subscribers": 0,
+          "visitors": 5,
+          "favorites": 0
+        },
+        "3842450523": {
+          "subscribers": -1,
+          "visitors": 3,
+          "favorites": 0
+        },
+        "3842661346": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3842684301": {
+          "subscribers": -1,
+          "visitors": 2,
+          "favorites": 0
+        },
+        "3843276988": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3843587482": {
+          "subscribers": 1,
+          "visitors": 7,
+          "favorites": 2
+        },
+        "3843872999": {
+          "subscribers": -1,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3845419090": {
+          "subscribers": -1,
+          "visitors": 6,
+          "favorites": 0
+        },
+        "3845419659": {
+          "subscribers": -1,
+          "visitors": 6,
+          "favorites": 0
+        },
+        "3846225397": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3847135921": {
+          "subscribers": -1,
+          "visitors": 6,
+          "favorites": 1
+        }
+      }
+    },
     "24h": null,
     "7d": null,
     "30d": null,
@@ -586,16 +677,7 @@
   },
   "highlights": {
     "subscriber_gains": [],
-    "visitor_gains": [
-      [
-        "300WM",
-        1
-      ],
-      [
-        "ULR Scopes",
-        1
-      ]
-    ],
+    "visitor_gains": [],
     "subscriber_losses": [],
     "peaks": [],
     "top_ratios": [
