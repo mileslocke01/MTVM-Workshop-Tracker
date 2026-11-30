@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "46338956150",
-  "collection_slot": "2026-11-30T01:45:00Z",
+  "collection_run_id": "46346643578",
+  "collection_slot": "2026-11-30T02:45:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-11-30T04:08:00.968060Z",
+  "fresh_until": "2026-11-30T05:22:23.834347Z",
   "direct": {
-    "collected_at": "2026-11-30T02:08:00.968060Z",
-    "collected_at_local": "2026-11-29T22:38:00.968060-03:30",
+    "collected_at": "2026-11-30T03:22:23.834347Z",
+    "collected_at_local": "2026-11-29T23:52:23.834347-03:30",
     "listing_count": 12,
     "totals": {
-      "subscribers": 311,
-      "visitors": 993,
+      "subscribers": 305,
+      "visitors": 994,
       "favorites": 49
     }
   },
   "indirect": {
-    "collected_at": "2026-11-30T02:08:00.968060Z",
-    "collected_at_local": "2026-11-29T22:38:00.968060-03:30",
+    "collected_at": "2026-11-30T03:22:23.834347Z",
+    "collected_at_local": "2026-11-29T23:52:23.834347-03:30",
     "listing_count": 7,
     "totals": {
-      "subscribers": 404,
+      "subscribers": 403,
       "visitors": 232,
       "favorites": 2
     }
@@ -28,8 +28,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 19,
     "totals": {
-      "subscribers": 715,
-      "visitors": 1225,
+      "subscribers": 708,
+      "visitors": 1226,
       "favorites": 51
     },
     "unique_people": null,
@@ -46,7 +46,7 @@
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 48,
+      "direct_subscribers": 47,
       "confirmed_pack_ids": [
         "3832533759",
         "3833235363",
@@ -58,7 +58,7 @@
     {
       "id": "3842450523",
       "name": "MTVM408",
-      "direct_subscribers": 27,
+      "direct_subscribers": 26,
       "confirmed_pack_ids": [
         "3760914787",
         "3832533759",
@@ -66,7 +66,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 364
+      "indirect_subscribers": 363
     },
     {
       "id": "3843587482",
@@ -79,6 +79,19 @@
       "indirect_subscribers": 15
     },
     {
+      "id": "3842230025",
+      "name": "MTVM50",
+      "direct_subscribers": 26,
+      "confirmed_pack_ids": [
+        "3760914787",
+        "3827514401",
+        "3832533759",
+        "3838704760",
+        "3839315696"
+      ],
+      "indirect_subscribers": 391
+    },
+    {
       "id": "3842661346",
       "name": "MTVM308",
       "direct_subscribers": 38,
@@ -89,19 +102,6 @@
         "3839315696"
       ],
       "indirect_subscribers": 58
-    },
-    {
-      "id": "3842230025",
-      "name": "MTVM50",
-      "direct_subscribers": 27,
-      "confirmed_pack_ids": [
-        "3760914787",
-        "3827514401",
-        "3832533759",
-        "3838704760",
-        "3839315696"
-      ],
-      "indirect_subscribers": 392
     },
     {
       "id": "3843276988",
@@ -117,7 +117,7 @@
     {
       "id": "3843872999",
       "name": "MTVM300PRC",
-      "direct_subscribers": 31,
+      "direct_subscribers": 30,
       "confirmed_pack_ids": [
         "3838704760",
         "3839315696"
@@ -127,7 +127,7 @@
     {
       "id": "3845419659",
       "name": "MTVM300WM",
-      "direct_subscribers": 10,
+      "direct_subscribers": 9,
       "confirmed_pack_ids": [
         "3838704760",
         "3839315696"
@@ -137,7 +137,7 @@
     {
       "id": "3845419090",
       "name": "MTVM3006",
-      "direct_subscribers": 7,
+      "direct_subscribers": 6,
       "confirmed_pack_ids": [
         "3838704760",
         "3839315696"
