@@ -187,7 +187,7 @@ def write_pair(root, direct, indirect, previous_repack, registered, summary):
             path.replace(root / path.relative_to(staged))
 
 
-def collect(root, started, run_id, trigger):
+def collect(root, started, run_id, trigger, *, fresh=False):
     data = root / "data"
     latest = repacks.read_json(data / "latest.json")
     pack_history = repacks.history_rows(data)
@@ -205,7 +205,7 @@ def collect(root, started, run_id, trigger):
         )
         if verified_pair and (
             saved["collection_run_id"] == run_id
-            or (trigger == "schedule" and saved["collection_slot"] == workshop.utc_stamp(slot))
+            or (not fresh and trigger == "schedule" and saved["collection_slot"] == workshop.utc_stamp(slot))
         ):
             print(f"Verified pair already saved for slot {saved['collection_slot']}")
             return None
@@ -251,6 +251,7 @@ if __name__ == "__main__":
             now_utc(),
             os.environ.get("GITHUB_RUN_ID") or str(uuid4()),
             os.environ.get("GITHUB_EVENT_NAME", "manual"),
+            fresh="--fresh" in sys.argv,
         )
     except (OSError, ValueError, KeyError, TypeError) as error:
         sys.exit(f"Coordinated collection rejected: {error}")

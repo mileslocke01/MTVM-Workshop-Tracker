@@ -2,7 +2,7 @@
 
 Tracks public DayZ Workshop items published by **mtvmiles** (SteamID64 `76561198255759143`, app `221100`). The collector pages through the public, game-filtered [creator listing](https://steamcommunity.com/profiles/76561198255759143/myworkshopfiles/?appid=221100&browsefilter=myfiles), then validates each item's creator and game through Steam's `GetPublishedFileDetails` endpoint. Discovery needs no Steam key. Titles and release times come from Steam. The Workshop ID is the stable key.
 
-GitHub schedules a lookup hourly at **:15 Newfoundland time** (the :45 UTC slot in NST and NDT) and retries at **:27** within the same slot. The coordinated collector saves unchanged observations once per hourly slot. A new manual dispatch collects both datasets even if that slot already has a verified pair.
+GitHub schedules fresh collections at **10 AM and 10 PM NST** (01:30 and 13:30 UTC). During daylight saving time these are **11 AM and 11 PM NDT**. Manual dispatch also collects fresh counts. Each successful collection writes [REPORT.md](REPORT.md) and the Actions job summary. Configure the optional `DISCORD_WEBHOOK_URL` Actions secret to deliver totals and top movers to Discord.
 
 ## Data
 
@@ -53,11 +53,11 @@ The server step runs separately from publishing the synchronized subscription da
 
 [Collector runs](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-tracker.yml) record the schedule or manual dispatch. Match the run ID and slot in `data/latest.json`, the last row of `data/repack_history.jsonl`, and the combined summary to verify a saved pair. GitHub may queue a scheduled run. Use the saved collection timestamp for the report.
 
-The :27 attempt queries Steam only if the current slot still needs a snapshot. The [wait timer](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-timer.yml) is an optional manual fallback. For a single collection, select **Run workflow** on the collector instead.
+The [wait timer](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/workflows/workshop-timer.yml) is an optional manual fallback. For a single collection, select **Run workflow** on the collector instead.
 
 ## MTVM Workshop Growth prompt
 
-The schedule is **8 a.m. and 8 p.m. Newfoundland time**.
+The reporting workflow runs **twice daily at 10 a.m. and 10 p.m. NST**.
 
 > Read the public GitHub repository mileslocke01/MTVM-Workshop-Tracker. Prefer its main commit SHA so that data/latest.json, reports/summary.json and report artwork are all from one commit. Verify that summary.collected_at and collection_run_id match data/latest.json, the snapshot is for Steam creator 76561198255759143 and DayZ app 221100, the item IDs are unique, and portfolio totals sum the verified rows. Include every newly discovered verified mod, including mods with zero subscribers. Never infer removal from a failed response. Always use the source collection timestamp in America/St_Johns, including seconds. A snapshot older than fresh_until (two hours) is stale. Suppress stale scheduled notifications and explicitly label stale statistics in any requested manual report.
 >

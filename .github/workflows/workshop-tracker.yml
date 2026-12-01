@@ -3,10 +3,8 @@ name: MTVM Workshop Tracker
 on:
   workflow_dispatch:
   schedule:
-    # :45 UTC is :15 Newfoundland time in both NST and NDT.
-    - cron: '45 * * * *'
-    # Retry only if this slot has no verified pair.
-    - cron: '57 * * * *'
+    # UTC schedule: 10 AM and 10 PM NST, 11 AM and 11 PM NDT.
+    - cron: "30 13,1 * * *"
 
 permissions:
   contents: write
@@ -31,24 +29,33 @@ jobs:
         run: python3 -m unittest discover -s scripts/tests
 
       - name: Collect, validate and render both datasets
-        run: python3 -m scripts.collect_portfolio
+        run: python3 -m scripts.collect_portfolio --fresh
+
+      - name: Write twice-daily Workshop report
+        run: python3 -m scripts.report_workshop
 
       - name: Publish both datasets and reports
         run: |
-          git config user.name "MTVM Workshop Tracker"
-          git config user.email "actions@users.noreply.github.com"
-          git add -- data/latest.json data/history.jsonl data/repack_history.jsonl reports
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data reports REPORT.md
           if ! git diff --cached --quiet; then
             git commit -m "Update synchronized Workshop statistics"
             git push origin "HEAD:${GITHUB_REF}"
           fi
 
+      - name: Send optional Discord summary
+        continue-on-error: true
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL || vars.DISCORD_WEBHOOK_URL }}
+        run: python3 -m scripts.report_workshop --notify-only
+
       - name: Collect and publish public server inventory observations
         timeout-minutes: 3
         run: |
           python3 -B -m scripts.collect_servers
-          git config user.name "MTVM Workshop Tracker"
-          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- data/servers reports
           if ! git diff --cached --quiet; then
             git commit -m "Update Workshop server adoption"
