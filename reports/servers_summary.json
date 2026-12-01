@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-11-30T20:31:38.607294Z",
-  "collected_at_local": "2026-11-30T17:01:38.607294-03:30",
-  "fresh_until": "2026-12-01T00:31:38.607294Z",
-  "collection_run_id": "46507005078",
-  "feed_attempt_at": "2026-11-30T20:31:36.957206Z",
+  "collected_at": "2026-12-01T01:05:19.907813Z",
+  "collected_at_local": "2026-11-30T21:35:19.907813-03:30",
+  "fresh_until": "2026-12-01T05:05:19.907813Z",
+  "collection_run_id": "46550474133",
+  "feed_attempt_at": "2026-12-01T01:05:18.499553Z",
   "tracked_ids": [
     "3760914787",
     "3818579618",
@@ -38,8 +38,8 @@
     },
     "DZSA Launcher": {
       "status": "partial",
-      "retrieved_at": "2026-11-30T20:31:38.607294Z",
-      "inventories_scanned": 9007,
+      "retrieved_at": "2026-12-01T01:05:19.907813Z",
+      "inventories_scanned": 8960,
       "incomplete_rows": 1,
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz"
     }
@@ -47,35 +47,30 @@
   "changes": {
     "new_servers": [],
     "returning_servers": [
-      "109.230.238.164:2320"
+      "208.115.219.250:27120"
     ],
     "added_installations": [],
     "removed_installations": [],
     "population_changes": [
       {
-        "server": "41.76.213.221:2555",
-        "before": 2,
+        "server": "109.248.4.85:2302",
+        "before": 8,
+        "after": 1
+      },
+      {
+        "server": "109.230.238.164:2320",
+        "before": 1,
         "after": 0
       },
       {
-        "server": "54.37.197.50:27810",
+        "server": "208.115.219.250:27120",
         "before": 0,
         "after": 1
       },
       {
         "server": "173.234.137.181:33001",
-        "before": 0,
-        "after": 1
-      },
-      {
-        "server": "109.230.238.164:2320",
-        "before": 0,
-        "after": 1
-      },
-      {
-        "server": "109.248.4.85:2302",
-        "before": 6,
-        "after": 8
+        "before": 1,
+        "after": 0
       }
     ],
     "capacity_changes": []
@@ -85,13 +80,13 @@
     "indirect": 6,
     "either": 11,
     "both": 0,
-    "matched_in_this_collection": 7,
-    "last_known_only": 4,
+    "matched_in_this_collection": 8,
+    "last_known_only": 3,
     "online_confirmed": 0,
-    "population": 11,
-    "population_reporting_servers": 7,
-    "capacity": 294,
-    "capacity_reporting_servers": 7,
+    "population": 3,
+    "population_reporting_servers": 8,
+    "capacity": 358,
+    "capacity_reporting_servers": 8,
     "countries": {
       "Unknown": 10,
       "Germany": 1
@@ -149,18 +144,18 @@
       "either": 4
     },
     {
-      "id": "3843276988",
-      "name": "MTVM Ammo",
-      "direct": 0,
-      "indirect": 2,
-      "either": 2
-    },
-    {
       "id": "3845419659",
       "name": "MTVM300WM",
       "direct": 0,
       "indirect": 1,
       "either": 1
+    },
+    {
+      "id": "3843276988",
+      "name": "MTVM Ammo",
+      "direct": 0,
+      "indirect": 2,
+      "either": 2
     },
     {
       "id": "3843872999",
@@ -203,7 +198,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "109.230.238.164:2320",
-      "retrieved_at": "2026-11-30T20:31:38.607294Z",
+      "retrieved_at": "2026-12-01T01:05:19.907813Z",
       "inventory_observed_at": null,
       "ip": "109.230.238.164",
       "game_port": 2320,
@@ -212,7 +207,7 @@
       "country": null,
       "map": "chernarusplus",
       "online": null,
-      "players": 1,
+      "players": 0,
       "max_players": 100,
       "peak_players": null,
       "peak_window": null,
@@ -285,7 +280,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "109.230.238.164:2320",
-          "retrieved_at": "2026-11-30T20:31:38.607294Z",
+          "retrieved_at": "2026-12-01T01:05:19.907813Z",
           "inventory_observed_at": null,
           "ip": "109.230.238.164",
           "game_port": 2320,
@@ -294,7 +289,7 @@
           "country": null,
           "map": "chernarusplus",
           "online": null,
-          "players": 1,
+          "players": 0,
           "max_players": 100,
           "peak_players": null,
           "peak_window": null,
@@ -364,7 +359,7 @@
         }
       ],
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-11-30T20:31:38.607294Z",
+      "latest_observed_at": "2026-12-01T01:05:19.907813Z",
       "observed_this_collection": true,
       "matched_this_collection": [
         "3832533759"
@@ -381,7 +376,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "109.248.4.85:2302",
-      "retrieved_at": "2026-11-30T20:31:38.607294Z",
+      "retrieved_at": "2026-12-01T01:05:19.907813Z",
       "inventory_observed_at": null,
       "ip": "109.248.4.85",
       "game_port": 2302,
@@ -390,7 +385,7 @@
       "country": null,
       "map": "chernarusplus",
       "online": null,
-      "players": 8,
+      "players": 1,
       "max_players": 40,
       "peak_players": null,
       "peak_window": null,
@@ -515,7 +510,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "109.248.4.85:2302",
-          "retrieved_at": "2026-11-30T20:31:38.607294Z",
+          "retrieved_at": "2026-12-01T01:05:19.907813Z",
           "inventory_observed_at": null,
           "ip": "109.248.4.85",
           "game_port": 2302,
@@ -524,7 +519,7 @@
           "country": null,
           "map": "chernarusplus",
           "online": null,
-          "players": 8,
+          "players": 1,
           "max_players": 40,
           "peak_players": null,
           "peak_window": null,
@@ -646,7 +641,7 @@
         }
       ],
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-11-30T20:31:38.607294Z",
+      "latest_observed_at": "2026-12-01T01:05:19.907813Z",
       "observed_this_collection": true,
       "matched_this_collection": [
         "3760914787"
@@ -1191,7 +1186,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "173.234.137.181:33001",
-      "retrieved_at": "2026-11-30T20:31:38.607294Z",
+      "retrieved_at": "2026-12-01T01:05:19.907813Z",
       "inventory_observed_at": null,
       "ip": "173.234.137.181",
       "game_port": 33001,
@@ -1200,7 +1195,7 @@
       "country": null,
       "map": "banov",
       "online": null,
-      "players": 1,
+      "players": 0,
       "max_players": 40,
       "peak_players": null,
       "peak_window": null,
@@ -1357,7 +1352,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "173.234.137.181:33001",
-          "retrieved_at": "2026-11-30T20:31:38.607294Z",
+          "retrieved_at": "2026-12-01T01:05:19.907813Z",
           "inventory_observed_at": null,
           "ip": "173.234.137.181",
           "game_port": 33001,
@@ -1366,7 +1361,7 @@
           "country": null,
           "map": "banov",
           "online": null,
-          "players": 1,
+          "players": 0,
           "max_players": 40,
           "peak_players": null,
           "peak_window": null,
@@ -1520,7 +1515,7 @@
         }
       ],
       "first_observed_at": "2026-11-29T23:19:43.617546Z",
-      "latest_observed_at": "2026-11-30T20:31:38.607294Z",
+      "latest_observed_at": "2026-12-01T01:05:19.907813Z",
       "observed_this_collection": true,
       "matched_this_collection": [
         "3843754734"
@@ -1761,7 +1756,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "194.50.234.107:2680",
-      "retrieved_at": "2026-11-30T20:31:38.607294Z",
+      "retrieved_at": "2026-12-01T01:05:19.907813Z",
       "inventory_observed_at": null,
       "ip": "194.50.234.107",
       "game_port": 2680,
@@ -1883,7 +1878,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "194.50.234.107:2680",
-          "retrieved_at": "2026-11-30T20:31:38.607294Z",
+          "retrieved_at": "2026-12-01T01:05:19.907813Z",
           "inventory_observed_at": null,
           "ip": "194.50.234.107",
           "game_port": 2680,
@@ -2002,7 +1997,7 @@
         }
       ],
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-11-30T20:31:38.607294Z",
+      "latest_observed_at": "2026-12-01T01:05:19.907813Z",
       "observed_this_collection": true,
       "matched_this_collection": [
         "3842661346"
@@ -2019,7 +2014,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "208.115.219.250:27120",
-      "retrieved_at": "2026-11-30T10:51:50.340134Z",
+      "retrieved_at": "2026-12-01T01:05:19.907813Z",
       "inventory_observed_at": null,
       "ip": "208.115.219.250",
       "game_port": 27120,
@@ -2028,22 +2023,18 @@
       "country": null,
       "map": "chernarusplus",
       "online": null,
-      "players": 0,
+      "players": 1,
       "max_players": 64,
       "peak_players": null,
       "peak_window": null,
       "rank": null,
       "password": true,
-      "perspective": "1PP/3PP",
+      "perspective": "1PP",
       "inventory_complete": true,
       "mods": [
         {
           "id": "1559212036",
           "title": "CF"
-        },
-        {
-          "id": "1710977250",
-          "title": "BaseBuildingPlus"
         },
         {
           "id": "1828439124",
@@ -2072,10 +2063,6 @@
         {
           "id": "2445422689",
           "title": "More Melee Weapons"
-        },
-        {
-          "id": "2458896948",
-          "title": "TraderPlus"
         },
         {
           "id": "2536780687",
@@ -2150,16 +2137,8 @@
           "title": "My Armor Pack 1"
         },
         {
-          "id": "3534507229",
-          "title": "MoreFood V2"
-        },
-        {
           "id": "3571068454",
           "title": "CZ Optics"
-        },
-        {
-          "id": "3683715468",
-          "title": "KeyCard Loot Rooms Fixed"
         },
         {
           "id": "3690289718",
@@ -2204,6 +2183,10 @@
         {
           "id": "3846331261",
           "title": "Convoy"
+        },
+        {
+          "id": "3848577911",
+          "title": "BaseBuildingPlus-Fix"
         }
       ],
       "key": "208.115.219.250:27120",
@@ -2213,7 +2196,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "208.115.219.250:27120",
-          "retrieved_at": "2026-11-30T10:51:50.340134Z",
+          "retrieved_at": "2026-12-01T01:05:19.907813Z",
           "inventory_observed_at": null,
           "ip": "208.115.219.250",
           "game_port": 27120,
@@ -2222,22 +2205,18 @@
           "country": null,
           "map": "chernarusplus",
           "online": null,
-          "players": 0,
+          "players": 1,
           "max_players": 64,
           "peak_players": null,
           "peak_window": null,
           "rank": null,
           "password": true,
-          "perspective": "1PP/3PP",
+          "perspective": "1PP",
           "inventory_complete": true,
           "mods": [
             {
               "id": "1559212036",
               "title": "CF"
-            },
-            {
-              "id": "1710977250",
-              "title": "BaseBuildingPlus"
             },
             {
               "id": "1828439124",
@@ -2266,10 +2245,6 @@
             {
               "id": "2445422689",
               "title": "More Melee Weapons"
-            },
-            {
-              "id": "2458896948",
-              "title": "TraderPlus"
             },
             {
               "id": "2536780687",
@@ -2344,16 +2319,8 @@
               "title": "My Armor Pack 1"
             },
             {
-              "id": "3534507229",
-              "title": "MoreFood V2"
-            },
-            {
               "id": "3571068454",
               "title": "CZ Optics"
-            },
-            {
-              "id": "3683715468",
-              "title": "KeyCard Loot Rooms Fixed"
             },
             {
               "id": "3690289718",
@@ -2398,15 +2365,21 @@
             {
               "id": "3846331261",
               "title": "Convoy"
+            },
+            {
+              "id": "3848577911",
+              "title": "BaseBuildingPlus-Fix"
             }
           ],
           "key": "208.115.219.250:27120"
         }
       ],
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-11-30T10:51:50.340134Z",
-      "observed_this_collection": false,
-      "matched_this_collection": [],
+      "latest_observed_at": "2026-12-01T01:05:19.907813Z",
+      "observed_this_collection": true,
+      "matched_this_collection": [
+        "3843872999"
+      ],
       "installed_ids": [
         "3843872999"
       ],
@@ -2419,7 +2392,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "38.103.248.74:27593",
-      "retrieved_at": "2026-11-30T20:31:38.607294Z",
+      "retrieved_at": "2026-12-01T01:05:19.907813Z",
       "inventory_observed_at": null,
       "ip": "38.103.248.74",
       "game_port": 27593,
@@ -2497,7 +2470,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "38.103.248.74:27593",
-          "retrieved_at": "2026-11-30T20:31:38.607294Z",
+          "retrieved_at": "2026-12-01T01:05:19.907813Z",
           "inventory_observed_at": null,
           "ip": "38.103.248.74",
           "game_port": 27593,
@@ -2572,7 +2545,7 @@
         }
       ],
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-11-30T20:31:38.607294Z",
+      "latest_observed_at": "2026-12-01T01:05:19.907813Z",
       "observed_this_collection": true,
       "matched_this_collection": [
         "3818579618"
@@ -2589,7 +2562,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "41.76.213.221:2555",
-      "retrieved_at": "2026-11-30T20:31:38.607294Z",
+      "retrieved_at": "2026-12-01T01:05:19.907813Z",
       "inventory_observed_at": null,
       "ip": "41.76.213.221",
       "game_port": 2555,
@@ -2795,7 +2768,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "41.76.213.221:2555",
-          "retrieved_at": "2026-11-30T20:31:38.607294Z",
+          "retrieved_at": "2026-12-01T01:05:19.907813Z",
           "inventory_observed_at": null,
           "ip": "41.76.213.221",
           "game_port": 2555,
@@ -2998,7 +2971,7 @@
         }
       ],
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-11-30T20:31:38.607294Z",
+      "latest_observed_at": "2026-12-01T01:05:19.907813Z",
       "observed_this_collection": true,
       "matched_this_collection": [
         "3827514401"
@@ -3187,7 +3160,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "54.37.197.50:27810",
-      "retrieved_at": "2026-11-30T20:31:38.607294Z",
+      "retrieved_at": "2026-12-01T01:05:19.907813Z",
       "inventory_observed_at": null,
       "ip": "54.37.197.50",
       "game_port": 27810,
@@ -3333,7 +3306,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "54.37.197.50:27810",
-          "retrieved_at": "2026-11-30T20:31:38.607294Z",
+          "retrieved_at": "2026-12-01T01:05:19.907813Z",
           "inventory_observed_at": null,
           "ip": "54.37.197.50",
           "game_port": 27810,
@@ -3476,7 +3449,7 @@
         }
       ],
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-11-30T20:31:38.607294Z",
+      "latest_observed_at": "2026-12-01T01:05:19.907813Z",
       "observed_this_collection": true,
       "matched_this_collection": [
         "3842230025"
@@ -3597,13 +3570,13 @@
   ],
   "growth": {
     "previous": {
-      "from": "2026-11-30T17:44:01.332727Z",
+      "from": "2026-11-30T20:31:38.607294Z",
       "direct": 0,
       "indirect": 0,
       "either": 0,
       "both": 0,
-      "population": 3,
-      "capacity": 100,
+      "population": -8,
+      "capacity": 64,
       "countries": {},
       "maps": {}
     },
@@ -3613,8 +3586,8 @@
       "indirect": 0,
       "either": 0,
       "both": 0,
-      "population": 2,
-      "capacity": -60,
+      "population": -6,
+      "capacity": 4,
       "countries": {},
       "maps": {}
     },
@@ -3634,8 +3607,8 @@
     },
     "DZSA Launcher": {
       "status": "partial",
-      "retrieved_at": "2026-11-30T20:31:38.607294Z",
-      "inventories_scanned": 9007,
+      "retrieved_at": "2026-12-01T01:05:19.907813Z",
+      "inventories_scanned": 8960,
       "incomplete_rows": 1,
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz"
     }
