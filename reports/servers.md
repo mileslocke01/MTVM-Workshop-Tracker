@@ -2,15 +2,15 @@
 
 **Coverage** · Partial
 
-**Collected in Newfoundland** · 2026-12-02T08:51:31.714884-03:30
+**Collected in Newfoundland** · 2026-12-02T13:39:21.323542-03:30
 
-**Fresh until** · 2026-12-02T16:21:31.714884Z UTC
+**Fresh until** · 2026-12-02T21:09:21.323542Z UTC
 
 Counts cover servers with exact Workshop IDs in a public inventory. Last-known or offline matches can be included and are identified below. Provider coverage can be incomplete. Player totals describe advertised server population.
 
 | Direct | Indirect | Either | Both | Online verified | Players | Capacity |
 |---:|---:|---:|---:|---:|---:|---:|
-| 7 | 6 | 13 | 0 | 0 | 4 | 388 |
+| 8 | 6 | 14 | 0 | 0 | 13 | 458 |
 
 ![Direct and indirect server adoption](server_adoption.svg)
 
@@ -24,7 +24,7 @@ Counts cover servers with exact Workshop IDs in a public inventory. Last-known o
 
 | Mod | Direct installations | Indirect installations | Deduplicated |
 |---|---:|---:|---:|
-| BRP | 1 | 0 | 1 |
+| BRP | 2 | 0 | 2 |
 | MTVM Attachments | 1 | 3 | 4 |
 | MTVM408 | 1 | 4 | 5 |
 | MTVM338 | 2 | 1 | 3 |
@@ -43,18 +43,19 @@ Counts cover servers with exact Workshop IDs in a public inventory. Last-known o
 | Server | Game endpoint | Country | Map | Status | Players | Capacity | 24h peak or reported peak | Rank | Password | Perspective | Originals | Repacks | First observed | Latest observed |
 |---|---|---|---|---|---:|---:|---:|---:|---|---|---|---|---|---|
 | [绿茵联邦车臣/极限生存PVE/QQ群1103486348](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 103.45.143.71:2302 | — | chernarusplus | Last known | 0 | 60 | — | — | False | 1PP | 3842230025, 3842450523, 3842661346, 3842684301, 3843587482, 3847135921 |  | 2026-12-01T07:17:39.899424Z | 2026-12-01T19:32:00.907314Z |
-| [HLG](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.230.238.164:2320 | — | chernarusplus | Listed, status unknown | 1 | 100 | — | — | False | 1PP |  | 3832533759 | 2026-11-29T18:20:41.071202Z | 2026-12-02T12:21:31.714884Z |
-| [&#91;RU&#93; DayZ Lite PVE.&#91;Охота,Рыбалка,Мутанты&#93;](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.248.4.85:2302 | — | chernarusplus | Listed, status unknown | 3 | 40 | — | — | False | 1PP |  | 3760914787 | 2026-11-29T18:20:41.071202Z | 2026-12-02T12:21:31.714884Z |
-| [Emerson5 Nasdara PvE / PVP](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 117.120.10.149:30748 | — | nasdara | Last known | 3 | 60 | — | — | True | 1PP |  | 3838704760 | 2026-11-29T23:19:43.617546Z | 2026-12-02T01:12:50.471248Z |
-| [WARCLAIM &#124; Banov &#124; Trader &#124; PvP &#124; 24/7 Raids &#124; Events &#124; KOTH &#124;](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 173.234.137.181:33001 | — | banov | Listed, status unknown | 0 | 40 | — | — | False | 1PP |  | 3843754734 | 2026-11-29T23:19:43.617546Z | 2026-12-02T12:21:31.714884Z |
+| [HLG](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.230.238.164:2320 | — | chernarusplus | Listed, status unknown | 1 | 100 | — | — | False | 1PP |  | 3832533759 | 2026-11-29T18:20:41.071202Z | 2026-12-02T17:09:21.323542Z |
+| [&#91;RU&#93; DayZ Lite PVE.&#91;Охота,Рыбалка,Мутанты&#93;](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.248.4.85:2302 | — | chernarusplus | Listed, status unknown | 11 | 40 | — | — | False | 1PP |  | 3760914787 | 2026-11-29T18:20:41.071202Z | 2026-12-02T17:09:21.323542Z |
+| [Emerson5 Nasdara PvE / PVP](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 117.120.10.149:30748 | — | nasdara | Listed, status unknown | 0 | 60 | — | — | True | 1PP |  | 3838704760 | 2026-11-29T23:19:43.617546Z | 2026-12-02T17:09:21.323542Z |
+| [WARCLAIM &#124; Banov &#124; Trader &#124; PvP &#124; 24/7 Raids &#124; Events &#124; KOTH &#124;](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 173.234.137.181:33001 | — | banov | Listed, status unknown | 0 | 40 | — | — | False | 1PP |  | 3843754734 | 2026-11-29T23:19:43.617546Z | 2026-12-02T17:09:21.323542Z |
 | [PVE-LosLagos](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 181.161.70.95:2302 | — | chernarusplus | Last known | 0 | 30 | — | — | False | 1PP/3PP | 3842230025 |  | 2026-11-29T21:09:34.301529Z | 2026-11-30T04:30:36.385071Z |
-| [&#124;EU&#124;&#124;PL&#124; RAW INSTINCT PVP](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 194.50.234.107:2680 | — | nasdara | Listed, status unknown | 0 | 10 | — | — | False | 1PP/3PP | 3842661346 |  | 2026-11-29T18:20:41.071202Z | 2026-12-02T12:21:31.714884Z |
-| [cbcdayz](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 208.115.219.250:27120 | — | chernarusplus | Listed, status unknown | 0 | 64 | — | — | True | 1PP | 3843872999 |  | 2026-11-29T18:20:41.071202Z | 2026-12-02T12:21:31.714884Z |
-| [AM TEST2](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 216.173.114.6:2302 | — | nyheim | Listed, status unknown | 0 | 10 | — | — | True | 1PP | 3843587482 |  | 2026-12-01T07:17:39.899424Z | 2026-12-02T12:21:31.714884Z |
-| [IRIS Namalsk](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 38.103.248.74:27593 | — | namalsk | Listed, status unknown | 0 | 64 | — | — | True | 1PP | 3818579618 |  | 2026-11-29T18:20:41.071202Z | 2026-12-02T12:21:31.714884Z |
-| [Lost Paradise ZA PVE // Discord: https://discord.gg/tF8vrK5d2s](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 41.76.213.221:2555 | — | enoch | Listed, status unknown | 0 | 30 | — | — | False | 1PP |  | 3827514401 | 2026-11-29T18:20:41.071202Z | 2026-12-02T12:21:31.714884Z |
-| [&#91;UA&#93; Your Nasdara Story](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 46.4.107.80:2491 | — | nasdara | Listed, status unknown | 0 | 20 | — | — | False | 1PP/3PP |  | 3833235363 | 2026-11-29T18:03:01.447Z | 2026-12-02T12:21:31.714884Z |
-| [DayZ Hunters](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 54.37.197.50:27810 | — | chernarusplus | Listed, status unknown | 0 | 10 | — | — | True | 1PP | 3842230025 |  | 2026-11-29T18:20:41.071202Z | 2026-12-02T12:21:31.714884Z |
+| [&#124;EU&#124;&#124;PL&#124; RAW INSTINCT PVP](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 194.50.234.107:2680 | — | nasdara | Listed, status unknown | 0 | 10 | — | — | False | 1PP/3PP | 3842661346 |  | 2026-11-29T18:20:41.071202Z | 2026-12-02T17:09:21.323542Z |
+| [THELUXE FOREVER](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 208.115.196.12:2680 | — | chernarusplus | Listed, status unknown | 0 | 10 | — | — | False | 1PP | 3818579618 |  | 2026-12-02T17:09:21.323542Z | 2026-12-02T17:09:21.323542Z |
+| [cbcdayz](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 208.115.219.250:27120 | — | chernarusplus | Listed, status unknown | 0 | 64 | — | — | True | 1PP | 3843872999 |  | 2026-11-29T18:20:41.071202Z | 2026-12-02T17:09:21.323542Z |
+| [AM TEST2](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 216.173.114.6:2302 | — | nyheim | Listed, status unknown | 0 | 10 | — | — | True | 1PP | 3843587482 |  | 2026-12-01T07:17:39.899424Z | 2026-12-02T17:09:21.323542Z |
+| [IRIS Namalsk](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 38.103.248.74:27593 | — | namalsk | Listed, status unknown | 0 | 64 | — | — | True | 1PP | 3818579618 |  | 2026-11-29T18:20:41.071202Z | 2026-12-02T17:09:21.323542Z |
+| [Lost Paradise ZA PVE // Discord: https://discord.gg/tF8vrK5d2s](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 41.76.213.221:2555 | — | enoch | Listed, status unknown | 1 | 30 | — | — | False | 1PP |  | 3827514401 | 2026-11-29T18:20:41.071202Z | 2026-12-02T17:09:21.323542Z |
+| [&#91;UA&#93; Your Nasdara Story](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 46.4.107.80:2491 | — | nasdara | Listed, status unknown | 0 | 20 | — | — | False | 1PP/3PP |  | 3833235363 | 2026-11-29T18:03:01.447Z | 2026-12-02T17:09:21.323542Z |
+| [DayZ Hunters](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 54.37.197.50:27810 | — | chernarusplus | Listed, status unknown | 0 | 10 | — | — | True | 1PP | 3842230025 |  | 2026-11-29T18:20:41.071202Z | 2026-12-02T17:09:21.323542Z |
 
 The [machine-readable report](servers_summary.json) contains complete visible inventories, source observations and reporting coverage.
 
@@ -62,15 +63,15 @@ The [machine-readable report](servers_summary.json) contains complete visible in
 
 | Window | Direct | Indirect | Either | Both | Population | Capacity |
 |---|---:|---:|---:|---:|---:|---:|
-| Previous | +0 | +0 | +0 | +0 | -3 | -60 |
-| 24H | +0 | +0 | +0 | +0 | -4 | -40 |
+| Previous | +1 | +0 | +1 | +0 | +9 | +70 |
+| 24H | — | — | — | — | — | — |
 | 7D | — | — | — | — | — | — |
 | 30D | — | — | — | — | — | — |
-| All Time | +2 | +0 | +2 | +0 | -5 | +34 |
+| All Time | +3 | +0 | +3 | +0 | +4 | +104 |
 
-- **New servers** · 0
-- **Returning servers** · 0
-- **New installations** · 0
+- **New servers** · 1
+- **Returning servers** · 1
+- **New installations** · 1
 - **Confirmed removals** · 0
 
 | Source | Status |
