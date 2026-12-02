@@ -169,11 +169,11 @@
     }
   ],
   "server_adoption": {
-    "status": "stale",
-    "collected_at": "2026-12-01T19:32:00.907314Z",
-    "collected_at_local": "2026-12-01T16:02:00.907314-03:30",
-    "fresh_until": "2026-12-01T23:32:00.907314Z",
-    "collection_run_id": "46727355896",
+    "status": "partial",
+    "collected_at": "2026-12-02T01:12:50.471248Z",
+    "collected_at_local": "2026-12-01T21:42:50.471248-03:30",
+    "fresh_until": "2026-12-02T05:12:50.471248Z",
+    "collection_run_id": "46785364490",
     "metrics": {
       "direct": 7,
       "indirect": 6,
@@ -182,22 +182,20 @@
       "matched_in_this_collection": 11,
       "last_known_only": 2,
       "online_confirmed": 0,
-      "population": 13,
+      "population": 7,
       "population_reporting_servers": 11,
-      "capacity": 488,
+      "capacity": 448,
       "capacity_reporting_servers": 11,
       "countries": {
-        "Unknown": 12,
-        "Germany": 1
+        "Unknown": 13
       },
       "maps": {
         "chernarusplus": 6,
-        "nasdara": 2,
+        "nasdara": 3,
         "banov": 1,
         "nyheim": 1,
         "namalsk": 1,
-        "enoch": 1,
-        "Nasdara": 1
+        "enoch": 1
       }
     },
     "report": "servers.md",
