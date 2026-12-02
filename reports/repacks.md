@@ -1,12 +1,12 @@
 # MTVM Workshop repack subscriptions
 
-**370 direct subscriptions** · **403 confirmed-pack subscriptions** · **7 measured packs**
+**378 direct subscriptions** · **403 confirmed-pack subscriptions** · **7 measured packs**
 
-**Direct collection** · December 01, 2026 at 16:01:57 NST · Steam Workshop API
+**Direct collection** · December 01, 2026 at 21:42:47 NST · Steam Workshop API
 
-**Repack collection** · December 01, 2026 at 16:01:57 NST · Steam Workshop API
+**Repack collection** · December 01, 2026 at 21:42:47 NST · Steam Workshop API
 
-**Repack comparison** · December 01, 2026 at 10:32:01 NST · Steam Workshop API
+**Repack comparison** · December 01, 2026 at 16:01:57 NST · Steam Workshop API
 
 **Portfolio repack change** · +0 subscriptions
 
@@ -19,15 +19,15 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 57 | 0 | 0 | +0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 53 | 4 | 58 | +0 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 32 | 5 | 360 | +0 |
-| [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 43 | 2 | 15 | +0 |
-| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 34 | 5 | 391 | +0 |
+| [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 45 | 2 | 15 | +0 |
+| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 35 | 5 | 391 | +0 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 45 | 4 | 58 | +0 |
-| [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 12 | 2 | 15 | +0 |
+| [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 13 | 2 | 15 | +0 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 28 | 3 | 51 | +0 |
 | [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 32 | 2 | 15 | +0 |
-| [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 10 | 2 | 15 | +0 |
-| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 12 | 0 | 0 | +0 |
-| [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 6 | 0 | 0 | +0 |
+| [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 11 | 2 | 15 | +0 |
+| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 13 | 0 | 0 | +0 |
+| [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 8 | 0 | 0 | +0 |
 | [MTVM Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 6 | 1 | 36 | +0 |
 
 ## Confirmed third-party packs
