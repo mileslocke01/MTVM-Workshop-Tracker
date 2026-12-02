@@ -24,9 +24,13 @@ on:
         required: false
         default: true
   schedule:
-    # Covers 10:00 AM / 10:00 PM America/St_Johns across NST (01:30, 13:30 UTC) and NDT (00:30, 12:30 UTC),
-    # plus 3-hourly background collection ticks and bounded catch-up windows for delayed runs.
-    - cron: "30 0,1,4,7,10,12,13,16,19,22 * * *"
+    # Target 10:00 AM & 10:00 PM America/St_Johns across NST (13:37, 01:37 UTC) and NDT (12:37, 00:37 UTC),
+    # staggered off :00/:30 global GitHub Actions congestion peaks.
+    - cron: "37 0,1,12,13 * * *"
+    # Backup catch-up 42m later ensures scheduled delivery if the primary cron is delayed or dropped.
+    - cron: "19 1,2,13,14 * * *"
+    # Periodic 3-hourly off-peak background collection & 4h watchdog ticks.
+    - cron: "52 3,6,9,15,18,21 * * *"
 
 permissions:
   contents: write
@@ -64,26 +68,26 @@ jobs:
           fi
 
       - name: Test collection, validation, and reporting safeguards
-        run: python3 -m unittest discover -s scripts/tests
+        run: python3 -B -m unittest discover -s scripts/tests
 
       - name: Collect, validate, and render direct and repack datasets
         if: steps.config.outputs.mode != 'report_only'
         run: |
           if [ "${{ steps.config.outputs.fresh }}" = "true" ]; then
-            python3 -m scripts.collect_portfolio --fresh
+            python3 -B -m scripts.collect_portfolio --fresh
           else
-            python3 -m scripts.collect_portfolio
+            python3 -B -m scripts.collect_portfolio
           fi
 
       - name: Update repack candidates queue (non-blocking)
         if: steps.config.outputs.mode != 'report_only'
         continue-on-error: true
-        run: python3 -m scripts.collect_candidates
+        run: python3 -B -m scripts.collect_candidates
 
       - name: Update third-party Workshop collection adoption (non-blocking)
         if: steps.config.outputs.mode != 'report_only'
         continue-on-error: true
-        run: python3 -m scripts.collect_collections
+        run: python3 -B -m scripts.collect_collections
 
       - name: Collect and publish public server inventory observations
         if: steps.config.outputs.mode != 'report_only'
@@ -93,7 +97,7 @@ jobs:
       - name: Verify alignment and build full 13-section Workshop report
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 -m scripts.report_workshop --render-only --mode "${{ steps.config.outputs.mode }}"
+        run: python3 -B -m scripts.report_workshop --render-only --mode "${{ steps.config.outputs.mode }}"
 
       - name: Commit and push verified datasets and reports
         id: publish
@@ -122,10 +126,10 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 -m scripts.report_workshop --notify-only --mode "${{ steps.config.outputs.mode }}" --commit-sha "${{ steps.publish.outputs.sha }}"
+        run: python3 -B -m scripts.report_workshop --notify-only --mode "${{ steps.config.outputs.mode }}" --commit-sha "${{ steps.publish.outputs.sha }}"
 
       - name: Persist delivery state and commit-pinned REPORT.md
-        if: always() && steps.config.outputs.mode != 'collect_only'
+        if: success() && steps.config.outputs.mode != 'collect_only'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"

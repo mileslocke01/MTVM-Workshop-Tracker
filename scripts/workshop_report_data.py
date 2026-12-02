@@ -558,7 +558,7 @@ def verify_snapshot_bundle(root, now_utc=None):
     }
 
 
-def classify_run_status(bundle, now_utc, *, workflow_runs=None, delivery_state=None):
+def classify_run_status(bundle, now_utc, *, workflow_runs=None, delivery_state=None, current_run_id=None):
     """Distinguish undispatched, queued, failed, no-new-snapshot, stale, and fresh/older-server states."""
     runs = sorted(workflow_runs or [], key=lambda row: row.get("created_at", ""), reverse=True)
     active_statuses = {"queued", "in_progress", "waiting", "pending", "requested"}
@@ -569,8 +569,12 @@ def classify_run_status(bundle, now_utc, *, workflow_runs=None, delivery_state=N
     latest_run = runs[0] if runs else None
     last_delivered = (delivery_state or {}).get("last_delivered") or {}
 
-    if active_run:
-        workflow_state = "queued"
+    reporting_run = next((row for row in runs if current_run_id and str(row.get("id")) == str(current_run_id)), None)
+    if reporting_run and reporting_run.get("status") in active_statuses:
+        workflow_state = "in_progress"
+        workflow_detail = f"Run {current_run_id} was generating this report. Its final conclusion was pending at render time"
+    elif active_run:
+        workflow_state = "in_progress" if active_run.get("status") == "in_progress" else "queued"
         workflow_detail = f"Workflow run {active_run.get('id')} is currently {active_run.get('status')}"
     elif latest_run and latest_run.get("conclusion") in {"failure", "timed_out", "cancelled"}:
         workflow_state = "failed"

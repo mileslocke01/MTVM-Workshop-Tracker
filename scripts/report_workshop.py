@@ -543,7 +543,10 @@ def run_pipeline(
 
     if workflow_runs is None:
         workflow_runs = fetch_workflow_runs(os.environ.get("GITHUB_TOKEN"))
-    pipeline_status = classify_run_status(bundle, now_utc, workflow_runs=workflow_runs, delivery_state=state)
+    pipeline_status = classify_run_status(
+        bundle, now_utc, workflow_runs=workflow_runs, delivery_state=state,
+        current_run_id=os.environ.get("GITHUB_RUN_ID"),
+    )
     decision = evaluate_notification(bundle, state, mode, now_utc)
 
     if not bundle["valid"]:

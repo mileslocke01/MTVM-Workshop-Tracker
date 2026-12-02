@@ -87,7 +87,10 @@ class TimerAndWorkflowTests(unittest.TestCase):
         self.assertNotIn("vars.DISCORD_WEBHOOK_URL", yml)
         self.assertIn("secrets.DISCORD_WEBHOOK_URL", yml)
         self.assertIn("cancel-in-progress: false", yml)
-        self.assertIn("30 0,1,4,7,10,12,13,16,19,22 * * *", yml)
+        self.assertIn("37 0,1,12,13 * * *", yml)
+        self.assertIn("19 1,2,13,14 * * *", yml)
+        self.assertIn("52 3,6,9,15,18,21 * * *", yml)
+        self.assertIn("if: success() && steps.config.outputs.mode != 'collect_only'", yml)
 
 
 if __name__ == "__main__":

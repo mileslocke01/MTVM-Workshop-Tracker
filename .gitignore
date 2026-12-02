@@ -1,0 +1,14 @@
+# Python cache & compiled bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & local caches
+.venv/
+venv/
+.pytest_cache/
+
+# Temporary staging directories from atomic writers
+.workshop-collection-*/
+.server-collection-*/
+*.tmp
