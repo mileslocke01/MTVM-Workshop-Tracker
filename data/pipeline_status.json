@@ -1,23 +1,23 @@
 {
   "primary_status": "queued",
-  "dataset_status": "fresh_direct_older_server",
-  "dataset_label": "Fresh direct/repack with older valid server snapshot (<4h)",
+  "dataset_status": "fresh_all",
+  "dataset_label": "Fresh direct, repack, and server snapshots",
   "workflow_status": "queued",
-  "workflow_detail": "Workflow run 46800454294 is currently in_progress",
+  "workflow_detail": "Workflow run 46880237668 is currently in_progress",
   "no_new_snapshot": false,
   "direct_stale": false,
   "server_stale": false,
-  "server_older_than_direct": true,
-  "checked_at": "2026-12-02T03:09:41.368012Z",
+  "server_older_than_direct": false,
+  "checked_at": "2026-12-02T12:21:32.265625Z",
   "decision": {
     "send": true,
     "render": true,
     "mode": "full_report",
-    "slot_id": "2026-12-01T22:00-NST",
+    "slot_id": null,
     "reason": "manual_dispatch_always_reports",
     "triggers": [
       "manual_dispatch"
     ],
-    "baseline_source": "verified_12h (2026-12-01T14:02:01.055906Z)"
+    "baseline_source": "nearest_earlier (2026-12-02T01:12:47.660903Z, ~11.1h)"
   }
 }
