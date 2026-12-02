@@ -8,6 +8,11 @@ on:
         type: string
         description: Set automatically by the timer. Leave blank to start it.
         required: false
+      retry_count:
+        type: string
+        description: Bounded retry counter managed automatically by the timer.
+        required: false
+        default: "0"
 
 permissions: {}
 
@@ -19,7 +24,7 @@ jobs:
   start:
     if: github.ref == 'refs/heads/main' && !inputs.due_at
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 5
     permissions:
       actions: write
       contents: read
@@ -30,13 +35,14 @@ jobs:
       - name: Start the timer and collect once
         env:
           TRACKER_ACTIONS_TOKEN: ${{ github.token }}
-        run: python3 scripts/workshop_timer.py
+          TRACKER_RETRY_COUNT: ${{ inputs.retry_count || '0' }}
+        run: python3 -m scripts.workshop_timer
 
   collect:
     if: github.ref == 'refs/heads/main' && inputs.due_at
     runs-on: ubuntu-latest
     environment: workshop-collection-clock
-    timeout-minutes: 12
+    timeout-minutes: 15
     permissions:
       actions: write
       contents: read
@@ -48,4 +54,5 @@ jobs:
         env:
           TRACKER_ACTIONS_TOKEN: ${{ github.token }}
           TRACKER_DUE_AT: ${{ inputs.due_at }}
-        run: python3 scripts/workshop_timer.py
+          TRACKER_RETRY_COUNT: ${{ inputs.retry_count || '0' }}
+        run: python3 -m scripts.workshop_timer

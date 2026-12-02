@@ -3,7 +3,7 @@ import json
 import re
 from dataclasses import dataclass
 from collections import Counter
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -18,7 +18,18 @@ PERIODS = {"12h": 12, "24h": 24, "7d": 168, "30d": 720}
 AFTER_UPDATE = {"24h": 24, "48h": 48, "72h": 72, "7d": 168, "30d": 720}
 REFERENCE_TOLERANCE = timedelta(hours=2)
 FRESH_FOR = timedelta(hours=2)
+SERVER_FRESH_FOR = timedelta(hours=4)
 MIN_VISITORS = 30
+TARGET_REPORT_HOURS = (10, 22)
+SCHEDULE_WINDOW_EARLY = timedelta(minutes=10)
+SCHEDULE_WINDOW_LATE = timedelta(hours=4)
+VISITOR_NOTIFY_THRESHOLD = 5
+CONVERSION_BANDS = (
+    ("Green", "≥ 40%", 40.0, None),
+    ("Blue", "30–39.9%", 30.0, 40.0),
+    ("Yellow", "25–29.9%", 25.0, 30.0),
+    ("Red", "< 25%", None, 25.0),
+)
 VERSION = re.compile(r"(?<![\w.])v?(\d+\.\d+(?:\.\d+){0,2})(?![\w.])", re.I)
 
 
@@ -357,7 +368,447 @@ def build_report(data):
         "fresh_until": utc_stamp(current.when + FRESH_FOR), "source": latest["source"],
         "collection_run_id": latest.get("collection_run_id"), "count": len(rows),
         "discovery": latest.get("discovery"), "rows": rows, "totals": totals,
+        "conversion_bands": summarize_conversion_bands(rows),
         "changes": changes, "reported_history": reported, "milestones": milestones(frames, names),
         "highlights": highlights(frames, rows, previous, names),
         "events": [{**event, "name": names[event["id"]]} for event in events if event["id"] in active_ids],
+    }
+
+
+def conversion_band(conversion_pct):
+    """Classify conversion ratio into Green (>=40%), Blue (30-39.9%), Yellow (25-29.9%), or Red (<25%)."""
+    if conversion_pct is None:
+        return "Unmeasured"
+    if conversion_pct >= 40.0:
+        return "Green"
+    if conversion_pct >= 30.0:
+        return "Blue"
+    if conversion_pct >= 25.0:
+        return "Yellow"
+    return "Red"
+
+
+def summarize_conversion_bands(rows):
+    """Group mods by conversion band, flagging samples below MIN_VISITORS."""
+    grouped = {name: {"label": band_label, "mods": []} for name, band_label, _, _ in CONVERSION_BANDS}
+    for row in rows:
+        band = conversion_band(row.get("conversion_pct"))
+        if band in grouped:
+            grouped[band]["mods"].append({
+                "id": row["id"],
+                "name": row["name"],
+                "conversion_pct": row["conversion_pct"],
+                "visitors": row["visitors"],
+                "small_sample": row["visitors"] < MIN_VISITORS,
+            })
+    return grouped
+
+
+def _read_optional_json(path):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+
+def scheduled_delivery_slot(now_utc):
+    """Return local slot ID for 10:00 AM / 10:00 PM America/St_Johns across NST & NDT within window."""
+    local_now = now_utc.astimezone(LOCAL)
+    for offset in (-1, 0, 1):
+        day = local_now.date() + timedelta(days=offset)
+        for hour in TARGET_REPORT_HOURS:
+            target = datetime(day.year, day.month, day.day, hour, 0, tzinfo=LOCAL)
+            delta = local_now - target
+            if -SCHEDULE_WINDOW_EARLY <= delta <= SCHEDULE_WINDOW_LATE:
+                return f"{target:%Y-%m-%dT%H:00}-{target.tzname()}", target
+    return None, None
+
+
+def verify_snapshot_bundle(root, now_utc=None):
+    """Enforce data/latest.json vs reports/summary.json, creator/app, unique IDs, row sums, and server timestamps."""
+    root = Path(root)
+    data = root / "data"
+    reports = root / "reports"
+    now_utc = now_utc or datetime.now(timezone.utc)
+    errors, warnings = [], []
+
+    latest_path = data / "latest.json"
+    summary_path = reports / "summary.json"
+    combined_path = reports / "combined.json"
+    if not latest_path.exists():
+        return {"valid": False, "errors": ["Missing data/latest.json"], "warnings": []}
+
+    latest = _read_optional_json(latest_path)
+    summary = _read_optional_json(summary_path)
+    combined = _read_optional_json(combined_path)
+    try:
+        frames, latest_verified = read_observations(data)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        return {"valid": False, "errors": [f"History validation failed: {exc}"], "warnings": []}
+
+    if latest_verified.get("creator_steamid") != CREATOR:
+        errors.append(f"Creator SteamID mismatch: expected {CREATOR}, got {latest_verified.get('creator_steamid')}")
+    if latest_verified.get("app_id") != APP_ID:
+        errors.append(f"AppID mismatch: expected {APP_ID}, got {latest_verified.get('app_id')}")
+
+    latest_ids = [row.get("id") for row in latest_verified.get("items", [])]
+    if len(latest_ids) != len(set(latest_ids)) or any(not valid_id(str(i)) for i in latest_ids):
+        errors.append("Duplicate or invalid Workshop IDs in data/latest.json")
+    item_sums = sums(latest_verified.get("items", []))
+    if any(item_sums[k] != latest_verified.get("totals", {}).get(k) for k in COUNTS):
+        errors.append("data/latest.json totals do not equal verified row sums")
+
+    if not summary:
+        errors.append("Missing reports/summary.json")
+    else:
+        if summary.get("collected_at") != latest_verified.get("collected_at"):
+            errors.append(
+                f"summary.json collected_at ({summary.get('collected_at')}) disagrees with data/latest.json ({latest_verified.get('collected_at')})"
+            )
+        if summary.get("collection_run_id") != latest_verified.get("collection_run_id"):
+            errors.append(
+                f"summary.json collection_run_id ({summary.get('collection_run_id')}) disagrees with data/latest.json ({latest_verified.get('collection_run_id')})"
+            )
+        summary_ids = [row.get("id") for row in summary.get("rows", [])]
+        if len(summary_ids) != len(set(summary_ids)) or set(summary_ids) != set(latest_ids):
+            errors.append("reports/summary.json rows have duplicate or mismatched Workshop IDs")
+        else:
+            sum_rows = sums(summary.get("rows", []))
+            if any(sum_rows[k] != summary.get("totals", {}).get(k) for k in COUNTS):
+                errors.append("reports/summary.json totals disagree with row sums")
+
+    repack_history_path = data / "repack_history.jsonl"
+    repack_latest = None
+    if repack_history_path.exists():
+        lines = [json.loads(line) for line in repack_history_path.read_text(encoding="utf-8").splitlines() if line.strip()]
+        repack_latest = lines[-1] if lines else None
+    else:
+        lines = []
+    if combined:
+        if combined.get("direct", {}).get("collected_at") != latest_verified.get("collected_at"):
+            errors.append("reports/combined.json direct timestamp disagrees with data/latest.json")
+        if combined.get("collection_run_id") != latest_verified.get("collection_run_id"):
+            errors.append("reports/combined.json collection_run_id disagrees with data/latest.json")
+        if repack_latest:
+            if combined.get("indirect", {}).get("collected_at") != repack_latest.get("collected_at"):
+                errors.append("reports/combined.json indirect timestamp disagrees with repack_history.jsonl")
+            pack_ids = [row.get("id") for row in repack_latest.get("packs", [])]
+            if len(pack_ids) != len(set(pack_ids)):
+                errors.append("Duplicate repack IDs in repack_history.jsonl")
+            if set(pack_ids) & set(latest_ids):
+                errors.append("Repack IDs overlap with original Workshop IDs")
+            pack_sums = sums(repack_latest.get("packs", []))
+            if any(pack_sums[k] != combined.get("indirect", {}).get("totals", {}).get(k) for k in COUNTS):
+                errors.append("reports/combined.json indirect totals disagree with repack row sums")
+
+    # Independent server validation (must NOT require direct timestamp == server timestamp).
+    server_latest = _read_optional_json(data / "servers" / "latest.json")
+    server_summary = _read_optional_json(reports / "servers_summary.json")
+    server_attempt = _read_optional_json(data / "servers" / "attempt.json")
+    server_history = (
+        [json.loads(line) for line in (data / "servers" / "history.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
+        if (data / "servers" / "history.jsonl").exists() else []
+    )
+    server_stale = True
+    server_older_than_direct = False
+    server_fresh_until = None
+    if server_latest:
+        try:
+            srv_when = timestamp(server_latest["collected_at"])
+            srv_until = timestamp(server_latest.get("fresh_until") or utc_stamp(srv_when + SERVER_FRESH_FOR))
+            server_fresh_until = utc_stamp(srv_until)
+            server_stale = now_utc > srv_until
+            server_older_than_direct = srv_when < frames[-1].when
+            if server_summary and server_summary.get("collected_at") != server_latest.get("collected_at"):
+                warnings.append("servers_summary.json timestamp differs from data/servers/latest.json")
+            if server_summary and server_summary.get("collection_run_id") != server_latest.get("collection_run_id"):
+                warnings.append("servers_summary.json run ID differs from data/servers/latest.json")
+        except (KeyError, ValueError, TypeError) as exc:
+            errors.append(f"Invalid server snapshot timestamp: {exc}")
+    else:
+        warnings.append("Server inventory snapshot unavailable")
+
+    direct_until = timestamp(summary["fresh_until"]) if summary and summary.get("fresh_until") else frames[-1].when + FRESH_FOR
+    direct_stale = now_utc > direct_until
+
+    candidates = _read_optional_json(data / "repack_candidates.json")
+    collections = _read_optional_json(data / "collections.json")
+    repack_registry = _read_optional_json(data / "repack_registry.json")
+
+    return {
+        "valid": not errors,
+        "errors": errors,
+        "warnings": warnings,
+        "now_utc": utc_stamp(now_utc),
+        "frames": frames,
+        "latest": latest_verified,
+        "summary": summary,
+        "combined": combined,
+        "repack_latest": repack_latest,
+        "repack_history": lines,
+        "repack_registry": repack_registry,
+        "server_latest": server_latest,
+        "server_summary": server_summary,
+        "server_attempt": server_attempt,
+        "server_history": server_history,
+        "candidates": candidates,
+        "collections": collections,
+        "direct_fresh_until": utc_stamp(direct_until),
+        "direct_stale": direct_stale,
+        "server_fresh_until": server_fresh_until,
+        "server_stale": server_stale,
+        "server_older_than_direct": server_older_than_direct,
+    }
+
+
+def classify_run_status(bundle, now_utc, *, workflow_runs=None, delivery_state=None):
+    """Distinguish undispatched, queued, failed, no-new-snapshot, stale, and fresh/older-server states."""
+    runs = sorted(workflow_runs or [], key=lambda row: row.get("created_at", ""), reverse=True)
+    active_statuses = {"queued", "in_progress", "waiting", "pending", "requested"}
+    workflow_state = "healthy"
+    workflow_detail = "Recent workflow history nominal"
+
+    active_run = next((row for row in runs if row.get("status") in active_statuses), None)
+    latest_run = runs[0] if runs else None
+    last_delivered = (delivery_state or {}).get("last_delivered") or {}
+
+    if active_run:
+        workflow_state = "queued"
+        workflow_detail = f"Workflow run {active_run.get('id')} is currently {active_run.get('status')}"
+    elif latest_run and latest_run.get("conclusion") in {"failure", "timed_out", "cancelled"}:
+        workflow_state = "failed"
+        workflow_detail = f"Latest workflow run {latest_run.get('id')} ended with {latest_run.get('conclusion')}"
+    else:
+        slot_id, target_local = scheduled_delivery_slot(now_utc)
+        if slot_id and target_local:
+            target_utc = target_local.astimezone(timezone.utc)
+            if now_utc - target_utc > timedelta(minutes=20) and runs:
+                dispatched_for_slot = any(
+                    timestamp(row["created_at"].replace("Z", "+00:00")) >= target_utc - timedelta(minutes=10)
+                    for row in runs if row.get("created_at")
+                )
+                if not dispatched_for_slot:
+                    workflow_state = "undispatched"
+                    workflow_detail = f"No workflow run dispatched for scheduled slot {slot_id}"
+
+    no_new_snapshot = False
+    latest = bundle.get("latest") or {}
+    if latest and last_delivered:
+        same_snapshot = (
+            latest.get("collected_at") == last_delivered.get("collected_at")
+            and latest.get("collection_run_id") == last_delivered.get("collection_run_id")
+        )
+        if workflow_state == "healthy" and latest_run and latest_run.get("conclusion") == "success" and same_snapshot:
+            no_new_snapshot = True
+            workflow_state = "succeeded_no_new_snapshot"
+            workflow_detail = "Latest run succeeded without writing a newer Workshop snapshot"
+
+    if not bundle.get("valid"):
+        data_state = "invalid"
+        data_label = "Validation failed"
+    elif bundle.get("direct_stale"):
+        data_state = "stale"
+        data_label = "Stale Workshop/repack collection (>2h)"
+    elif bundle.get("server_stale"):
+        data_state = "stale_server"
+        data_label = "Fresh direct/repack; server snapshot stale or unavailable (>4h)"
+    elif bundle.get("server_older_than_direct"):
+        data_state = "fresh_direct_older_server"
+        data_label = "Fresh direct/repack with older valid server snapshot (<4h)"
+    else:
+        data_state = "fresh_all"
+        data_label = "Fresh direct, repack, and server snapshots"
+
+    primary = workflow_state if workflow_state in {"queued", "failed", "undispatched", "succeeded_no_new_snapshot"} else data_state
+    return {
+        "primary_status": primary,
+        "dataset_status": data_state,
+        "dataset_label": data_label,
+        "workflow_status": workflow_state,
+        "workflow_detail": workflow_detail,
+        "no_new_snapshot": no_new_snapshot,
+        "direct_stale": bundle.get("direct_stale"),
+        "server_stale": bundle.get("server_stale"),
+        "server_older_than_direct": bundle.get("server_older_than_direct"),
+    }
+
+
+def load_delivery_state(path):
+    state = _read_optional_json(Path(path))
+    if not state:
+        return {"schema_version": 1, "last_delivered": None, "history": []}
+    return state
+
+
+def save_delivery_state(path, state):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    scratch = path.with_suffix(".tmp")
+    scratch.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    scratch.replace(path)
+
+
+def _baseline_for_gating(bundle, delivery_state):
+    """Select comparison baseline: last_delivered first, else 12h summary window, else nearest earlier frame."""
+    frames = bundle["frames"]
+    current = frames[-1]
+    last_delivered = (delivery_state or {}).get("last_delivered")
+    if last_delivered and last_delivered.get("collected_at"):
+        ref_stamp = last_delivered["collected_at"]
+        ref_when = timestamp(ref_stamp)
+        match = next((f for f in frames if utc_stamp(f.when) == ref_stamp), None)
+        if match is None and last_delivered.get("items_by_id") and last_delivered.get("totals"):
+            match = Observation(ref_when, last_delivered["items_by_id"], last_delivered["totals"])
+        if match is not None:
+            return {
+                "source": f"last_delivered ({ref_stamp})",
+                "reference_at": ref_stamp,
+                "frame": match,
+                "last_delivered": last_delivered,
+            }
+
+    changes = (bundle.get("summary") or {}).get("changes") or {}
+    twelve_hour = changes.get("12h")
+    if twelve_hour and twelve_hour.get("reference_at"):
+        ref_stamp = twelve_hour["reference_at"]
+        match = next((f for f in frames if utc_stamp(f.when) == ref_stamp), None)
+        if match is not None:
+            return {"source": f"verified_12h ({ref_stamp})", "reference_at": ref_stamp, "frame": match, "last_delivered": None}
+
+    if len(frames) > 1:
+        target = current.when - timedelta(hours=12)
+        earlier = [f for f in frames[:-1]]
+        nearest = min(earlier, key=lambda f: abs((f.when - target).total_seconds()))
+        hours = round((current.when - nearest.when).total_seconds() / 3600, 1)
+        ref_stamp = utc_stamp(nearest.when)
+        return {
+            "source": f"nearest_earlier ({ref_stamp}, ~{hours}h)",
+            "reference_at": ref_stamp,
+            "frame": nearest,
+            "last_delivered": None,
+        }
+    return {"source": "first_snapshot", "reference_at": None, "frame": None, "last_delivered": None}
+
+
+def evaluate_notification(bundle, delivery_state, mode, now_utc):
+    """Decide whether to notify based on scheduled 10AM/10PM gating vs manual dispatch and change rules."""
+    slot_id, _ = scheduled_delivery_slot(now_utc)
+    if not bundle.get("valid"):
+        return {
+            "send": False,
+            "render": mode != "scheduled",
+            "mode": mode,
+            "slot_id": slot_id,
+            "reason": "invalid_or_incomplete_totals",
+            "triggers": [],
+            "baseline_source": None,
+        }
+
+    baseline = _baseline_for_gating(bundle, delivery_state)
+    frames = bundle["frames"]
+    current = frames[-1]
+    latest = bundle["latest"]
+    summary = bundle["summary"]
+    last_delivered = (delivery_state or {}).get("last_delivered") or {}
+
+    if mode in {"manual", "full_report", "report_only"}:
+        return {
+            "send": True,
+            "render": True,
+            "mode": mode,
+            "slot_id": slot_id,
+            "reason": "manual_dispatch_always_reports",
+            "triggers": ["manual_dispatch"],
+            "baseline_source": baseline["source"],
+            "comparison": compare(current, baseline["frame"], first_seen(frames)) if baseline["frame"] else None,
+        }
+
+    # Scheduled / auto rules
+    if mode == "collect_only":
+        return {"send": False, "render": True, "mode": mode, "slot_id": slot_id, "reason": "collect_only_mode", "triggers": [], "baseline_source": baseline["source"]}
+    if bundle.get("direct_stale"):
+        return {"send": False, "render": True, "mode": mode, "slot_id": slot_id, "reason": "stale_workshop_snapshot", "triggers": [], "baseline_source": baseline["source"]}
+    if not slot_id:
+        return {"send": False, "render": True, "mode": mode, "slot_id": None, "reason": "outside_scheduled_window", "triggers": [], "baseline_source": baseline["source"]}
+    if last_delivered.get("scheduled_slot_id") == slot_id:
+        return {"send": False, "render": True, "mode": mode, "slot_id": slot_id, "reason": "duplicate_scheduled_slot", "triggers": [], "baseline_source": baseline["source"]}
+    if (last_delivered.get("collected_at") == latest.get("collected_at")
+            and last_delivered.get("collection_run_id") == latest.get("collection_run_id")):
+        return {"send": False, "render": True, "mode": mode, "slot_id": slot_id, "reason": "duplicate_snapshot", "triggers": [], "baseline_source": baseline["source"]}
+
+    ref_frame = baseline["frame"]
+    if ref_frame is None:
+        return {
+            "send": True, "render": True, "mode": mode, "slot_id": slot_id,
+            "reason": "initial_verified_snapshot", "triggers": ["initial_verified_snapshot"],
+            "baseline_source": baseline["source"], "comparison": None,
+        }
+
+    comp = compare(current, ref_frame, first_seen(frames))
+    triggers = []
+    if comp["net"]["subscribers"] != 0 or any(d["subscribers"] != 0 for d in comp["per_mod"].values()):
+        triggers.append("subscriber_delta")
+    if comp["net"]["favorites"] != 0 or any(d["favorites"] != 0 for d in comp["per_mod"].values()):
+        triggers.append("favorite_delta")
+    if comp["net"]["visitors"] >= VISITOR_NOTIFY_THRESHOLD or any(d["visitors"] >= VISITOR_NOTIFY_THRESHOLD for d in comp["per_mod"].values()):
+        triggers.append("visitor_threshold_ge_5")
+    if comp["added_ids"]:
+        triggers.append("new_original_listing")
+
+    ref_when = timestamp(baseline["reference_at"])
+    # Version update or peak or milestone strictly after baseline timestamp
+    for event in summary.get("events", []):
+        if event.get("type") == "Version update" and event.get("at") and timestamp(event["at"]) > ref_when:
+            triggers.append("version_update")
+            break
+    for item_id, row in current.items.items():
+        old_row = ref_frame.items.get(item_id)
+        old_peak = old_row.get("subscriber_peak", old_row.get("subscribers", 0)) if old_row else 0
+        if row["subscribers"] > old_peak and row["subscribers"] >= row.get("subscriber_peak", row["subscribers"]):
+            if old_row is not None and row["subscribers"] > old_row["subscribers"]:
+                triggers.append("new_subscriber_peak")
+                break
+    goals = summary.get("milestones", {})
+    for goal in [goals.get("individual"), *(goals.get("portfolio") or [])]:
+        if goal and goal.get("first_observed_at") and timestamp(goal["first_observed_at"]) > ref_when:
+            triggers.append("new_milestone")
+            break
+
+    current_repack_ids = sorted(row["id"] for row in (bundle.get("repack_latest") or {}).get("packs", []))
+    if last_delivered and "confirmed_repack_ids" in last_delivered:
+        prev_repack_ids = sorted(last_delivered.get("confirmed_repack_ids") or [])
+        if set(current_repack_ids) - set(prev_repack_ids):
+            triggers.append("new_confirmed_repack")
+
+    srv = bundle.get("server_latest")
+    if srv and last_delivered and srv.get("collected_at") != last_delivered.get("server_collected_at"):
+        srv_metrics = srv.get("metrics") or {}
+        if srv_metrics.get("either") != last_delivered.get("server_either") or (srv.get("changes", {}).get("added_installations") or []):
+            triggers.append("server_adoption_change")
+
+    cols = bundle.get("collections")
+    if cols and last_delivered and cols.get("collected_at") and "collection_adoption_ids" in last_delivered:
+        curr_col_ids = sorted(row["id"] for row in cols.get("collections", []) if row.get("matched_original_ids"))
+        prev_col_ids = sorted(last_delivered.get("collection_adoption_ids") or [])
+        if curr_col_ids != prev_col_ids:
+            triggers.append("collection_adoption_change")
+
+    if not triggers:
+        return {
+            "send": False,
+            "render": True,
+            "mode": mode,
+            "slot_id": slot_id,
+            "reason": "unchanged_or_trivial_visitor_delta",
+            "triggers": [],
+            "baseline_source": baseline["source"],
+            "comparison": comp,
+        }
+
+    return {
+        "send": True,
+        "render": True,
+        "mode": mode,
+        "slot_id": slot_id,
+        "reason": "verified_trigger_matched",
+        "triggers": list(dict.fromkeys(triggers)),
+        "baseline_source": baseline["source"],
+        "comparison": comp,
     }

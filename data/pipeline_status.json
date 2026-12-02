@@ -1,0 +1,23 @@
+{
+  "primary_status": "fresh_all",
+  "dataset_status": "fresh_all",
+  "dataset_label": "Fresh direct, repack, and server snapshots",
+  "workflow_status": "healthy",
+  "workflow_detail": "Recent workflow history nominal",
+  "no_new_snapshot": false,
+  "direct_stale": false,
+  "server_stale": false,
+  "server_older_than_direct": false,
+  "checked_at": "2026-12-02T02:58:57.589855Z",
+  "decision": {
+    "send": true,
+    "render": true,
+    "mode": "full_report",
+    "slot_id": "2026-12-01T22:00-NST",
+    "reason": "manual_dispatch_always_reports",
+    "triggers": [
+      "manual_dispatch"
+    ],
+    "baseline_source": "verified_12h (2026-12-01T12:16:19.923412Z)"
+  }
+}

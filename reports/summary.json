@@ -201,6 +201,119 @@
     "favorites": 54,
     "conversion_pct": 34.0
   },
+  "conversion_bands": {
+    "Green": {
+      "label": "≥ 40%",
+      "mods": [
+        {
+          "id": "3842661346",
+          "name": "308",
+          "conversion_pct": 47.4,
+          "visitors": 95,
+          "small_sample": false
+        },
+        {
+          "id": "3843276988",
+          "name": "Ammo",
+          "conversion_pct": 42.4,
+          "visitors": 66,
+          "small_sample": false
+        },
+        {
+          "id": "3843872999",
+          "name": "300PRC",
+          "conversion_pct": 54.2,
+          "visitors": 59,
+          "small_sample": false
+        },
+        {
+          "id": "3848417110",
+          "name": "7.82 Warbird",
+          "conversion_pct": 40.0,
+          "visitors": 20,
+          "small_sample": true
+        }
+      ]
+    },
+    "Blue": {
+      "label": "30–39.9%",
+      "mods": [
+        {
+          "id": "3842684301",
+          "name": "Attachments",
+          "conversion_pct": 39.6,
+          "visitors": 134,
+          "small_sample": false
+        },
+        {
+          "id": "3843587482",
+          "name": "338",
+          "conversion_pct": 37.5,
+          "visitors": 120,
+          "small_sample": false
+        },
+        {
+          "id": "3842230025",
+          "name": "50",
+          "conversion_pct": 35.7,
+          "visitors": 98,
+          "small_sample": false
+        },
+        {
+          "id": "3846225397",
+          "name": "Bevs",
+          "conversion_pct": 37.5,
+          "visitors": 16,
+          "small_sample": true
+        }
+      ]
+    },
+    "Yellow": {
+      "label": "25–29.9%",
+      "mods": [
+        {
+          "id": "3818579618",
+          "name": "BRP",
+          "conversion_pct": 27.0,
+          "visitors": 211,
+          "small_sample": false
+        },
+        {
+          "id": "3847135921",
+          "name": "ULR Scopes",
+          "conversion_pct": 29.5,
+          "visitors": 44,
+          "small_sample": false
+        }
+      ]
+    },
+    "Red": {
+      "label": "< 25%",
+      "mods": [
+        {
+          "id": "3842450523",
+          "name": "408",
+          "conversion_pct": 24.4,
+          "visitors": 131,
+          "small_sample": false
+        },
+        {
+          "id": "3845419659",
+          "name": "300WM",
+          "conversion_pct": 18.3,
+          "visitors": 71,
+          "small_sample": false
+        },
+        {
+          "id": "3845419090",
+          "name": "3006",
+          "conversion_pct": 23.4,
+          "visitors": 47,
+          "small_sample": false
+        }
+      ]
+    }
+  },
   "changes": {
     "previous": {
       "reference_at": "2026-12-01T19:31:57.446149Z",

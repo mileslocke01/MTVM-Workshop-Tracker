@@ -15,7 +15,7 @@ else:
 
 WIDTH = 976
 BG, PANEL, GRID, TEXT, MUTED, ACCENT = "#101721", "#192432", "#35465a", "#edf3f9", "#aebdcd", "#79bfff"
-DARK_GREEN, GREEN, YELLOW, RED = "#24875a", "#81db9e", "#f4cf70", "#f37c86"
+DARK_GREEN, GREEN, BLUE, YELLOW, RED = "#24875a", "#81db9e", "#4da6ff", "#f4cf70", "#f37c86"
 METRICS = (("subscribers", "Subscriptions"), ("visitors", "Item visitors"), ("favorites", "Favorites"))
 SHORT_PERIODS = (("previous", "Previous collection"), ("24h", "Last 24 hours"), ("7d", "Last 7 days"),
                  ("30d", "Last 30 days"), ("all_time", "Since first tracker snapshot"))
@@ -41,7 +41,7 @@ def ratio_color(value):
     if value >= 40:
         return DARK_GREEN
     if value >= 30:
-        return GREEN
+        return BLUE
     if value >= 25:
         return YELLOW
     return RED
@@ -85,7 +85,7 @@ def conversion(report):
     rows = report["rows"]
     upper = max(100, ceil(max((row["conversion_pct"] or 0 for row in rows), default=0) / 25) * 25)
     body = [label(26, 33, "Conversion by mod", 22, bold=True)]
-    legend = [(DARK_GREEN, "≥ 40%"), (GREEN, "30–39.9%"), (YELLOW, "25–29.9%"), (RED, "< 25%")]
+    legend = [(DARK_GREEN, "Green ≥ 40%"), (BLUE, "Blue 30–39.9%"), (YELLOW, "Yellow 25–29.9%"), (RED, "Red < 25%")]
     for index, (color, title) in enumerate(legend):
         x = 28 + index * 128
         body.extend([rect(x, 55, 11, 11, color, 2), label(x + 17, 65, title, 12, MUTED)])

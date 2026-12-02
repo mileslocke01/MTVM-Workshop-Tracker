@@ -2,62 +2,145 @@ name: MTVM Workshop Tracker
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        description: Execution mode for collection and report delivery.
+        required: false
+        default: full_report
+        options:
+          - full_report
+          - auto
+          - collect_only
+          - report_only
+      fresh:
+        type: boolean
+        description: Collect fresh counts even if the current hourly slot already ran.
+        required: false
+        default: true
+      notify:
+        type: boolean
+        description: Send Discord summary if DISCORD_WEBHOOK_URL is configured and rules pass.
+        required: false
+        default: true
   schedule:
-    # UTC schedule: 10 AM and 10 PM NST, 11 AM and 11 PM NDT.
-    - cron: "30 13,1 * * *"
+    # Covers 10:00 AM / 10:00 PM America/St_Johns across NST (01:30, 13:30 UTC) and NDT (00:30, 12:30 UTC),
+    # plus 3-hourly background collection ticks and bounded catch-up windows for delayed runs.
+    - cron: "30 0,1,4,7,10,12,13,16,19,22 * * *"
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
-  group: workshop-tracker
+  group: workshop-tracker-main
   cancel-in-progress: false
 
 jobs:
   collect:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
 
     steps:
       - name: Checkout current data on the default branch
         uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 20
 
-      - name: Test collection and history safeguards
+      - name: Resolve run mode and target trigger
+        id: config
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode || 'full_report' }}" >> "$GITHUB_OUTPUT"
+            echo "fresh=${{ inputs.fresh }}" >> "$GITHUB_OUTPUT"
+            echo "notify=${{ inputs.notify }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=auto" >> "$GITHUB_OUTPUT"
+            echo "fresh=false" >> "$GITHUB_OUTPUT"
+            echo "notify=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Test collection, validation, and reporting safeguards
         run: python3 -m unittest discover -s scripts/tests
 
-      - name: Collect, validate and render both datasets
-        run: python3 -m scripts.collect_portfolio --fresh
+      - name: Collect, validate, and render direct and repack datasets
+        if: steps.config.outputs.mode != 'report_only'
+        run: |
+          if [ "${{ steps.config.outputs.fresh }}" = "true" ]; then
+            python3 -m scripts.collect_portfolio --fresh
+          else
+            python3 -m scripts.collect_portfolio
+          fi
 
-      - name: Write twice-daily Workshop report
-        run: python3 -m scripts.report_workshop
+      - name: Update repack candidates queue (non-blocking)
+        if: steps.config.outputs.mode != 'report_only'
+        continue-on-error: true
+        run: python3 -m scripts.collect_candidates
 
-      - name: Publish both datasets and reports
+      - name: Update third-party Workshop collection adoption (non-blocking)
+        if: steps.config.outputs.mode != 'report_only'
+        continue-on-error: true
+        run: python3 -m scripts.collect_collections
+
+      - name: Collect and publish public server inventory observations
+        if: steps.config.outputs.mode != 'report_only'
+        timeout-minutes: 4
+        run: python3 -B -m scripts.collect_servers
+
+      - name: Verify alignment and build full 13-section Workshop report
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -m scripts.report_workshop --render-only --mode "${{ steps.config.outputs.mode }}"
+
+      - name: Commit and push verified datasets and reports
+        id: publish
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- data reports REPORT.md
           if ! git diff --cached --quiet; then
-            git commit -m "Update synchronized Workshop statistics"
-            git push origin "HEAD:${GITHUB_REF}"
+            git commit -m "Update synchronized Workshop statistics and reports"
+            for attempt in 1 2 3; do
+              if git push origin "HEAD:${GITHUB_REF}"; then
+                break
+              fi
+              if [ "$attempt" -eq 3 ]; then
+                exit 1
+              fi
+              git pull --rebase --autostash origin "${{ github.event.repository.default_branch }}"
+              sleep $((attempt * 2))
+            done
           fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
-      - name: Send optional Discord summary
-        continue-on-error: true
+      - name: Evaluate notification rules and deliver Discord summary
+        if: steps.config.outputs.mode != 'collect_only' && steps.config.outputs.notify == 'true'
         env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL || vars.DISCORD_WEBHOOK_URL }}
-        run: python3 -m scripts.report_workshop --notify-only
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -m scripts.report_workshop --notify-only --mode "${{ steps.config.outputs.mode }}" --commit-sha "${{ steps.publish.outputs.sha }}"
 
-      - name: Collect and publish public server inventory observations
-        timeout-minutes: 3
+      - name: Persist delivery state and commit-pinned REPORT.md
+        if: always() && steps.config.outputs.mode != 'collect_only'
+        shell: bash
         run: |
-          python3 -B -m scripts.collect_servers
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/servers reports
+          git add -- data/delivery_state.json data/pipeline_status.json REPORT.md
           if ! git diff --cached --quiet; then
-            git commit -m "Update Workshop server adoption"
-            git push origin "HEAD:${GITHUB_REF}"
+            git commit -m "Record Workshop report delivery state [skip ci]"
+            for attempt in 1 2 3; do
+              if git push origin "HEAD:${GITHUB_REF}"; then
+                break
+              fi
+              if [ "$attempt" -eq 3 ]; then
+                exit 1
+              fi
+              git pull --rebase --autostash origin "${{ github.event.repository.default_branch }}"
+              sleep $((attempt * 2))
+            done
           fi

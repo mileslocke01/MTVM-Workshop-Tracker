@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-02T02:58:57.009218Z",
+  "provider_status": {
+    "status": "ok",
+    "checked_ids": 6,
+    "requested_ids": 6,
+    "checked_at": "2026-12-02T02:58:57.009218Z",
+    "errors": []
+  },
+  "allowed_statuses": [
+    "Unverified candidate",
+    "Awaiting index coverage",
+    "Shared asset match",
+    "Probable partial repack",
+    "Confirmed partial repack",
+    "Confirmed original content",
+    "Historical match",
+    "Rejected false positive"
+  ],
+  "candidates": [
+    {
+      "id": "3843169967",
+      "title": "COB_ServerPack",
+      "source_identifier": "COB_ServerPack",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [
+        "3842450523"
+      ],
+      "overlap": null,
+      "evidence": [
+        {
+          "kind": "manual_seed",
+          "note": "Seeded candidate server pack for non-destructive verification; excluded from confirmed repack counts."
+        }
+      ],
+      "last_checked_at": "2026-12-02T02:58:57.009218Z",
+      "steam_status": {
+        "result": 1,
+        "title": "COB_ServerPack",
+        "creator": "76561199889558584",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 3
+      }
+    },
+    {
+      "id": "3843751597",
+      "title": "COB_VehiclePack",
+      "source_identifier": "COB_VehiclePack",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "evidence": [
+        {
+          "kind": "manual_seed",
+          "note": "Seeded COB vehicle pack candidate awaiting verification."
+        }
+      ],
+      "last_checked_at": "2026-12-02T02:58:57.009218Z",
+      "steam_status": {
+        "result": 1,
+        "title": "COB_VehiclePack",
+        "creator": "76561199889558584",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 4
+      }
+    },
+    {
+      "id": "3585422263",
+      "title": "M_Pak1",
+      "source_identifier": "M_Pak1",
+      "status": "Awaiting index coverage",
+      "suspected_original_ids": [
+        "3842450523",
+        "3842230025"
+      ],
+      "overlap": null,
+      "evidence": [
+        {
+          "kind": "manual_seed",
+          "note": "Seeded M_Pak series candidate awaiting index coverage and asset verification."
+        }
+      ],
+      "last_checked_at": "2026-12-02T02:58:57.009218Z",
+      "steam_status": {
+        "result": 1,
+        "title": "M_Pak1",
+        "creator": "76561198034568352",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 482
+      }
+    },
+    {
+      "id": "3615825777",
+      "title": "M_Pak1_1",
+      "source_identifier": "M_Pak1_1",
+      "status": "Awaiting index coverage",
+      "suspected_original_ids": [
+        "3842450523",
+        "3842230025"
+      ],
+      "overlap": null,
+      "evidence": [
+        {
+          "kind": "manual_seed",
+          "note": "Seeded M_Pak series candidate awaiting index coverage and asset verification."
+        }
+      ],
+      "last_checked_at": "2026-12-02T02:58:57.009218Z",
+      "steam_status": {
+        "result": 1,
+        "title": "M_Pak1_1",
+        "creator": "76561198034568352",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 460
+      }
+    },
+    {
+      "id": "3693133519",
+      "title": "M_Pak1_2",
+      "source_identifier": "M_Pak1_2",
+      "status": "Awaiting index coverage",
+      "suspected_original_ids": [
+        "3842450523",
+        "3842230025"
+      ],
+      "overlap": null,
+      "evidence": [
+        {
+          "kind": "manual_seed",
+          "note": "Seeded M_Pak series candidate awaiting index coverage and asset verification."
+        }
+      ],
+      "last_checked_at": "2026-12-02T02:58:57.009218Z",
+      "steam_status": {
+        "result": 1,
+        "title": "M_Pak1_2",
+        "creator": "76561198034568352",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 379
+      }
+    },
+    {
+      "id": "3703009990",
+      "title": "M_Pak1_3",
+      "source_identifier": "M_Pak1_3",
+      "status": "Awaiting index coverage",
+      "suspected_original_ids": [
+        "3842450523",
+        "3842230025"
+      ],
+      "overlap": null,
+      "evidence": [
+        {
+          "kind": "manual_seed",
+          "note": "Seeded M_Pak series candidate awaiting index coverage and asset verification."
+        }
+      ],
+      "last_checked_at": "2026-12-02T02:58:57.009218Z",
+      "steam_status": {
+        "result": 1,
+        "title": "M_Pak1_3",
+        "creator": "76561198034568352",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 369
+      }
+    },
+    {
+      "id": null,
+      "title": "Top Shelf Development",
+      "source_identifier": "AwakeningProcedure",
+      "status": "Shared asset match",
+      "suspected_original_ids": [
+        "3842230025"
+      ],
+      "overlap": {
+        "matched_assets": 1,
+        "total_assets": 64,
+        "percent": 1.6,
+        "target_original_ids": [
+          "3842230025"
+        ],
+        "note": "AwakeningProcedure 1/64 (~1.6%) MTVM50 asset overlap candidate only."
+      },
+      "evidence": [
+        {
+          "kind": "manual_seed",
+          "source": "AwakeningProcedure",
+          "note": "1/64 (~1.6%) MTVM50 overlap observed; kept strictly as candidate pending independent confirmation."
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null
+    }
+  ]
+}
