@@ -27,6 +27,19 @@
       ],
       "outcome": "webhook_missing",
       "detail": "DISCORD_WEBHOOK_URL secret is not configured"
+    },
+    {
+      "evaluated_at": "2026-12-02T17:09:23.922822Z",
+      "mode": "full_report",
+      "scheduled_slot_id": "2026-12-02T10:00-NST",
+      "snapshot_collected_at": "2026-12-02T17:09:15.304661Z",
+      "collection_run_id": "46931941860",
+      "reason": "manual_dispatch_always_reports",
+      "triggers": [
+        "manual_dispatch"
+      ],
+      "outcome": "webhook_missing",
+      "detail": "DISCORD_WEBHOOK_URL secret is not configured"
     }
   ]
 }
