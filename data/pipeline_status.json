@@ -1,14 +1,14 @@
 {
-  "primary_status": "fresh_direct_older_server",
-  "dataset_status": "fresh_direct_older_server",
-  "dataset_label": "Fresh direct/repack with older valid server snapshot (<4h)",
+  "primary_status": "fresh_all",
+  "dataset_status": "fresh_all",
+  "dataset_label": "Fresh direct, repack, and server snapshots",
   "workflow_status": "in_progress",
-  "workflow_detail": "Run 47116980070 was generating this report. Its final conclusion was pending at render time",
+  "workflow_detail": "Run 47152619418 was generating this report. Its final conclusion was pending at render time",
   "no_new_snapshot": false,
   "direct_stale": false,
   "server_stale": false,
-  "server_older_than_direct": true,
-  "checked_at": "2026-12-03T13:33:52.349579Z",
+  "server_older_than_direct": false,
+  "checked_at": "2026-12-03T16:36:55.723956Z",
   "decision": {
     "send": true,
     "render": true,
@@ -18,6 +18,6 @@
     "triggers": [
       "manual_dispatch"
     ],
-    "baseline_source": "nearest_earlier (2026-12-03T01:43:19.144241Z, ~11.8h)"
+    "baseline_source": "nearest_earlier (2026-12-03T01:43:19.144241Z, ~14.9h)"
   }
 }

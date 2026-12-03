@@ -1,14 +1,14 @@
 # MTVM Workshop repack subscriptions
 
-**398 direct subscriptions** · **395 confirmed-pack subscriptions** · **7 measured packs**
+**399 direct subscriptions** · **394 confirmed-pack subscriptions** · **7 measured packs**
 
-**Direct collection** · December 03, 2026 at 10:03:47 NST · Steam Workshop API
+**Direct collection** · December 03, 2026 at 13:06:47 NST · Steam Workshop API
 
-**Repack collection** · December 03, 2026 at 10:03:47 NST · Steam Workshop API
+**Repack collection** · December 03, 2026 at 13:06:47 NST · Steam Workshop API
 
-**Repack comparison** · December 03, 2026 at 09:10:10 NST · Steam Workshop API
+**Repack comparison** · December 03, 2026 at 10:03:47 NST · Steam Workshop API
 
-**Portfolio repack change** · +0 subscriptions
+**Portfolio repack change** · -1 subscriptions
 
 A repack subscription is a Steam subscription to a third-party pack containing the mod. A pack appears once in the portfolio total and contributes to each mod it contains. Subscribers can overlap across packs and original listings. Server installations are a separate metric.
 
@@ -18,24 +18,24 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 |---|---:|---:|---:|---:|
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 63 | 0 | 0 | +0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 54 | 4 | 56 | +0 |
-| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 33 | 5 | 356 | +0 |
+| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 33 | 5 | 355 | -1 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 45 | 2 | 15 | +0 |
-| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 37 | 5 | 385 | +0 |
-| [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 47 | 4 | 56 | +0 |
-| [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 15 | 2 | 15 | +0 |
+| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 37 | 5 | 384 | -1 |
+| [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 48 | 4 | 56 | +0 |
+| [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 14 | 2 | 15 | +0 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 30 | 3 | 51 | +0 |
 | [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 33 | 2 | 15 | +0 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 14 | 0 | 0 | +0 |
 | [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 11 | 2 | 15 | +0 |
 | [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 10 | 0 | 0 | +0 |
 | [MTVM Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 6 | 1 | 36 | +0 |
-| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 0 | 0 | 0 | +0 |
+| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 1 | 0 | 0 | +0 |
 
 ## Confirmed third-party packs
 
 | Workshop pack | MTVM mods included | Subscribers | Change | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|
-| [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 300 | +0 | 107 | 0 |
+| [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 299 | -1 | 107 | 0 |
 | [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM Bevs | 36 | +0 | 30 | 1 |
 | [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | MTVM50 | 34 | +0 | 2 | 0 |
 | [E5](https://steamcommunity.com/sharedfiles/filedetails/?id=3838704760) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM338, MTVM300PRC, MTVM3006, MTVM300WM | 14 | +0 | 76 | 1 |

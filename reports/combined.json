@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "47116980070",
-  "collection_slot": "2026-12-03T12:45:00Z",
+  "collection_run_id": "47152619418",
+  "collection_slot": "2026-12-03T15:45:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-03T15:33:47.720356Z",
+  "fresh_until": "2026-12-03T18:36:47.477422Z",
   "direct": {
-    "collected_at": "2026-12-03T13:33:47.720356Z",
-    "collected_at_local": "2026-12-03T10:03:47.720356-03:30",
+    "collected_at": "2026-12-03T16:36:47.477422Z",
+    "collected_at_local": "2026-12-03T13:06:47.477422-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 398,
-      "visitors": 1176,
-      "favorites": 57
+      "subscribers": 399,
+      "visitors": 1187,
+      "favorites": 59
     }
   },
   "indirect": {
-    "collected_at": "2026-12-03T13:33:47.720356Z",
-    "collected_at_local": "2026-12-03T10:03:47.720356-03:30",
+    "collected_at": "2026-12-03T16:36:47.477422Z",
+    "collected_at_local": "2026-12-03T13:06:47.477422-03:30",
     "listing_count": 7,
     "totals": {
-      "subscribers": 395,
+      "subscribers": 394,
       "visitors": 243,
       "favorites": 2
     }
@@ -29,8 +29,8 @@
     "listing_count": 21,
     "totals": {
       "subscribers": 793,
-      "visitors": 1419,
-      "favorites": 59
+      "visitors": 1430,
+      "favorites": 61
     },
     "unique_people": null,
     "server_installations": null
@@ -66,7 +66,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 356
+      "indirect_subscribers": 355
     },
     {
       "id": "3843587482",
@@ -89,12 +89,12 @@
         "3838704760",
         "3839315696"
       ],
-      "indirect_subscribers": 385
+      "indirect_subscribers": 384
     },
     {
       "id": "3842661346",
       "name": "MTVM308",
-      "direct_subscribers": 47,
+      "direct_subscribers": 48,
       "confirmed_pack_ids": [
         "3832533759",
         "3833235363",
@@ -106,7 +106,7 @@
     {
       "id": "3845419659",
       "name": "MTVM300WM",
-      "direct_subscribers": 15,
+      "direct_subscribers": 14,
       "confirmed_pack_ids": [
         "3838704760",
         "3839315696"
@@ -170,17 +170,17 @@
     {
       "id": "3850086943",
       "name": "MTVM - Scaled Ragdolls",
-      "direct_subscribers": 0,
+      "direct_subscribers": 1,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     }
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-03T12:40:15.246965Z",
-    "collected_at_local": "2026-12-03T09:10:15.246965-03:30",
-    "fresh_until": "2026-12-03T16:40:15.246965Z",
-    "collection_run_id": "47107841409",
+    "collected_at": "2026-12-03T16:36:55.068138Z",
+    "collected_at_local": "2026-12-03T13:06:55.068138-03:30",
+    "fresh_until": "2026-12-03T20:36:55.068138Z",
+    "collection_run_id": "47152619418",
     "metrics": {
       "direct": 8,
       "indirect": 6,
@@ -189,7 +189,7 @@
       "matched_in_this_collection": 10,
       "last_known_only": 4,
       "online_confirmed": 0,
-      "population": 6,
+      "population": 14,
       "population_reporting_servers": 10,
       "capacity": 428,
       "capacity_reporting_servers": 10,
