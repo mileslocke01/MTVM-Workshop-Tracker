@@ -1,27 +1,27 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · December 02, 2026 at 22:13:19 NST
+**Originals retrieved** · December 03, 2026 at 06:11:26 NST
 
-**Repacks retrieved** · December 02, 2026 at 22:13:19 NST
+**Repacks retrieved** · December 03, 2026 at 06:11:26 NST
 
-Treat this report as stale after December 03, 2026 at 00:13:19 NST.
+Treat this report as stale after December 03, 2026 at 08:11:26 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 13 | 398 | 1,159 | 55 |
-| Confirmed repacks | 7 | 397 | 243 | 2 |
-| All unique listings | 20 | 795 | 1,402 | 57 |
+| Original listings | 13 | 396 | 1,167 | 57 |
+| Confirmed repacks | 7 | 396 | 243 | 2 |
+| All unique listings | 20 | 792 | 1,410 | 59 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
 | Original mod | Direct subscriptions | Confirmed packs | Pack subscriptions |
 |---|---:|---:|---:|
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 62 | 0 | 0 |
-| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 55 | 4 | 57 |
+| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 54 | 4 | 56 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 33 | 5 | 356 |
-| [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 46 | 2 | 15 |
+| [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 45 | 2 | 15 |
 | [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 37 | 5 | 386 |
-| [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 47 | 4 | 57 |
+| [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 47 | 4 | 56 |
 | [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 14 | 2 | 15 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 30 | 3 | 51 |
 | [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 33 | 2 | 15 |
@@ -36,6 +36,6 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 **14 servers with inventory evidence** · 8 direct · 6 indirect · 0 both · 0 confirmed online.
 
-**Server data** · partial · 2026-12-02T22:13:24.469904-03:30
+**Server data** · partial · 2026-12-03T06:11:30.997477-03:30
 
 [Server inventory, coverage and charts](servers.md)
