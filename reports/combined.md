@@ -1,16 +1,16 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · December 03, 2026 at 13:06:47 NST
+**Originals retrieved** · December 03, 2026 at 16:30:11 NST
 
-**Repacks retrieved** · December 03, 2026 at 13:06:47 NST
+**Repacks retrieved** · December 03, 2026 at 16:30:11 NST
 
-Treat this report as stale after December 03, 2026 at 15:06:47 NST.
+Treat this report as stale after December 03, 2026 at 18:30:11 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 14 | 399 | 1,187 | 59 |
+| Original listings | 14 | 399 | 1,199 | 59 |
 | Confirmed repacks | 7 | 394 | 243 | 2 |
-| All unique listings | 21 | 793 | 1,430 | 61 |
+| All unique listings | 21 | 793 | 1,442 | 61 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -37,6 +37,6 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 **14 servers with inventory evidence** · 8 direct · 6 indirect · 0 both · 0 confirmed online.
 
-**Server data** · partial · 2026-12-03T13:06:55.068138-03:30
+**Server data** · partial · 2026-12-03T16:30:17.535329-03:30
 
 [Server inventory, coverage and charts](servers.md)

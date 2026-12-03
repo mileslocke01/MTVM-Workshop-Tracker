@@ -1,22 +1,22 @@
 {
-  "collection_run_id": "47152619418",
-  "collection_slot": "2026-12-03T15:45:00Z",
-  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "47191129741",
+  "collection_slot": "2026-12-03T19:45:00Z",
+  "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-03T18:36:47.477422Z",
+  "fresh_until": "2026-12-03T22:00:11.459601Z",
   "direct": {
-    "collected_at": "2026-12-03T16:36:47.477422Z",
-    "collected_at_local": "2026-12-03T13:06:47.477422-03:30",
+    "collected_at": "2026-12-03T20:00:11.459601Z",
+    "collected_at_local": "2026-12-03T16:30:11.459601-03:30",
     "listing_count": 14,
     "totals": {
       "subscribers": 399,
-      "visitors": 1187,
+      "visitors": 1199,
       "favorites": 59
     }
   },
   "indirect": {
-    "collected_at": "2026-12-03T16:36:47.477422Z",
-    "collected_at_local": "2026-12-03T13:06:47.477422-03:30",
+    "collected_at": "2026-12-03T20:00:11.459601Z",
+    "collected_at_local": "2026-12-03T16:30:11.459601-03:30",
     "listing_count": 7,
     "totals": {
       "subscribers": 394,
@@ -29,7 +29,7 @@
     "listing_count": 21,
     "totals": {
       "subscribers": 793,
-      "visitors": 1430,
+      "visitors": 1442,
       "favorites": 61
     },
     "unique_people": null,
@@ -177,10 +177,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-03T16:36:55.068138Z",
-    "collected_at_local": "2026-12-03T13:06:55.068138-03:30",
-    "fresh_until": "2026-12-03T20:36:55.068138Z",
-    "collection_run_id": "47152619418",
+    "collected_at": "2026-12-03T20:00:17.535329Z",
+    "collected_at_local": "2026-12-03T16:30:17.535329-03:30",
+    "fresh_until": "2026-12-04T00:00:17.535329Z",
+    "collection_run_id": "47191129741",
     "metrics": {
       "direct": 8,
       "indirect": 6,
@@ -189,7 +189,7 @@
       "matched_in_this_collection": 10,
       "last_known_only": 4,
       "online_confirmed": 0,
-      "population": 14,
+      "population": 10,
       "population_reporting_servers": 10,
       "capacity": 428,
       "capacity_reporting_servers": 10,
