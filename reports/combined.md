@@ -1,16 +1,16 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · December 02, 2026 at 17:22:27 NST
+**Originals retrieved** · December 02, 2026 at 22:13:19 NST
 
-**Repacks retrieved** · December 02, 2026 at 17:22:27 NST
+**Repacks retrieved** · December 02, 2026 at 22:13:19 NST
 
-Treat this report as stale after December 02, 2026 at 19:22:27 NST.
+Treat this report as stale after December 03, 2026 at 00:13:19 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 13 | 398 | 1,153 | 54 |
-| Confirmed repacks | 7 | 397 | 242 | 2 |
-| All unique listings | 20 | 795 | 1,395 | 56 |
+| Original listings | 13 | 398 | 1,159 | 55 |
+| Confirmed repacks | 7 | 397 | 243 | 2 |
+| All unique listings | 20 | 795 | 1,402 | 57 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -18,7 +18,7 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 |---|---:|---:|---:|
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 62 | 0 | 0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 55 | 4 | 57 |
-| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 33 | 5 | 357 |
+| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 33 | 5 | 356 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 46 | 2 | 15 |
 | [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 37 | 5 | 386 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 47 | 4 | 57 |
@@ -36,6 +36,6 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 **14 servers with inventory evidence** · 8 direct · 6 indirect · 0 both · 0 confirmed online.
 
-**Server data** · partial · 2026-12-02T17:22:33.067876-03:30
+**Server data** · partial · 2026-12-02T22:13:24.469904-03:30
 
 [Server inventory, coverage and charts](servers.md)

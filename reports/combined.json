@@ -1,26 +1,26 @@
 {
-  "collection_run_id": "46968119415",
-  "collection_slot": "2026-12-02T20:45:00Z",
+  "collection_run_id": "47013884755",
+  "collection_slot": "2026-12-03T00:45:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-02T22:52:27.937522Z",
+  "fresh_until": "2026-12-03T03:43:19.144241Z",
   "direct": {
-    "collected_at": "2026-12-02T20:52:27.937522Z",
-    "collected_at_local": "2026-12-02T17:22:27.937522-03:30",
+    "collected_at": "2026-12-03T01:43:19.144241Z",
+    "collected_at_local": "2026-12-02T22:13:19.144241-03:30",
     "listing_count": 13,
     "totals": {
       "subscribers": 398,
-      "visitors": 1153,
-      "favorites": 54
+      "visitors": 1159,
+      "favorites": 55
     }
   },
   "indirect": {
-    "collected_at": "2026-12-02T20:52:27.937522Z",
-    "collected_at_local": "2026-12-02T17:22:27.937522-03:30",
+    "collected_at": "2026-12-03T01:43:19.144241Z",
+    "collected_at_local": "2026-12-02T22:13:19.144241-03:30",
     "listing_count": 7,
     "totals": {
       "subscribers": 397,
-      "visitors": 242,
+      "visitors": 243,
       "favorites": 2
     }
   },
@@ -29,8 +29,8 @@
     "listing_count": 20,
     "totals": {
       "subscribers": 795,
-      "visitors": 1395,
-      "favorites": 56
+      "visitors": 1402,
+      "favorites": 57
     },
     "unique_people": null,
     "server_installations": null
@@ -66,7 +66,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 357
+      "indirect_subscribers": 356
     },
     {
       "id": "3843587482",
@@ -170,22 +170,22 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-02T20:52:33.067876Z",
-    "collected_at_local": "2026-12-02T17:22:33.067876-03:30",
-    "fresh_until": "2026-12-03T00:52:33.067876Z",
-    "collection_run_id": "46968119415",
+    "collected_at": "2026-12-03T01:43:24.469904Z",
+    "collected_at_local": "2026-12-02T22:13:24.469904-03:30",
+    "fresh_until": "2026-12-03T05:43:24.469904Z",
+    "collection_run_id": "47013884755",
     "metrics": {
       "direct": 8,
       "indirect": 6,
       "either": 14,
       "both": 0,
-      "matched_in_this_collection": 11,
-      "last_known_only": 3,
+      "matched_in_this_collection": 10,
+      "last_known_only": 4,
       "online_confirmed": 0,
-      "population": 14,
-      "population_reporting_servers": 11,
-      "capacity": 438,
-      "capacity_reporting_servers": 11,
+      "population": 4,
+      "population_reporting_servers": 10,
+      "capacity": 428,
+      "capacity_reporting_servers": 10,
       "countries": {
         "Unknown": 14
       },
