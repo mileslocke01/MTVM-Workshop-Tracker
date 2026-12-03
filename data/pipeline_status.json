@@ -1,23 +1,23 @@
 {
-  "primary_status": "fresh_all",
-  "dataset_status": "fresh_all",
-  "dataset_label": "Fresh direct, repack, and server snapshots",
+  "primary_status": "fresh_direct_older_server",
+  "dataset_status": "fresh_direct_older_server",
+  "dataset_label": "Fresh direct/repack with older valid server snapshot (<4h)",
   "workflow_status": "in_progress",
-  "workflow_detail": "Run 47107841409 was generating this report. Its final conclusion was pending at render time",
+  "workflow_detail": "Run 47116980070 was generating this report. Its final conclusion was pending at render time",
   "no_new_snapshot": false,
   "direct_stale": false,
   "server_stale": false,
-  "server_older_than_direct": false,
-  "checked_at": "2026-12-03T12:40:15.668557Z",
+  "server_older_than_direct": true,
+  "checked_at": "2026-12-03T13:33:52.349579Z",
   "decision": {
     "send": true,
     "render": true,
     "mode": "full_report",
-    "slot_id": null,
+    "slot_id": "2026-12-03T10:00-NST",
     "reason": "manual_dispatch_always_reports",
     "triggers": [
       "manual_dispatch"
     ],
-    "baseline_source": "nearest_earlier (2026-12-03T01:43:19.144241Z, ~10.9h)"
+    "baseline_source": "nearest_earlier (2026-12-03T01:43:19.144241Z, ~11.8h)"
   }
 }

@@ -1,22 +1,22 @@
 {
-  "collection_run_id": "47107841409",
-  "collection_slot": "2026-12-03T11:45:00Z",
+  "collection_run_id": "47116980070",
+  "collection_slot": "2026-12-03T12:45:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-03T14:40:10.747778Z",
+  "fresh_until": "2026-12-03T15:33:47.720356Z",
   "direct": {
-    "collected_at": "2026-12-03T12:40:10.747778Z",
-    "collected_at_local": "2026-12-03T09:10:10.747778-03:30",
-    "listing_count": 13,
+    "collected_at": "2026-12-03T13:33:47.720356Z",
+    "collected_at_local": "2026-12-03T10:03:47.720356-03:30",
+    "listing_count": 14,
     "totals": {
-      "subscribers": 397,
-      "visitors": 1170,
+      "subscribers": 398,
+      "visitors": 1176,
       "favorites": 57
     }
   },
   "indirect": {
-    "collected_at": "2026-12-03T12:40:10.747778Z",
-    "collected_at_local": "2026-12-03T09:10:10.747778-03:30",
+    "collected_at": "2026-12-03T13:33:47.720356Z",
+    "collected_at_local": "2026-12-03T10:03:47.720356-03:30",
     "listing_count": 7,
     "totals": {
       "subscribers": 395,
@@ -26,10 +26,10 @@
   },
   "deduplicated_combined": {
     "deduplication_key": "workshop_listing_id",
-    "listing_count": 20,
+    "listing_count": 21,
     "totals": {
-      "subscribers": 792,
-      "visitors": 1413,
+      "subscribers": 793,
+      "visitors": 1419,
       "favorites": 59
     },
     "unique_people": null,
@@ -106,7 +106,7 @@
     {
       "id": "3845419659",
       "name": "MTVM300WM",
-      "direct_subscribers": 14,
+      "direct_subscribers": 15,
       "confirmed_pack_ids": [
         "3838704760",
         "3839315696"
@@ -166,6 +166,13 @@
         "3832533759"
       ],
       "indirect_subscribers": 36
+    },
+    {
+      "id": "3850086943",
+      "name": "MTVM - Scaled Ragdolls",
+      "direct_subscribers": 0,
+      "confirmed_pack_ids": [],
+      "indirect_subscribers": 0
     }
   ],
   "server_adoption": {
