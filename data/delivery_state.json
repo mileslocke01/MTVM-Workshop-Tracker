@@ -150,6 +150,22 @@
       ],
       "outcome": "webhook_missing",
       "detail": "DISCORD_WEBHOOK_URL secret is not configured"
+    },
+    {
+      "evaluated_at": "2026-12-04T13:43:14.737739Z",
+      "mode": "scheduled",
+      "scheduled_slot_id": "2026-12-04T10:00-NST",
+      "snapshot_collected_at": "2026-12-04T13:36:53.033011Z",
+      "collection_run_id": "47345473244",
+      "reason": "verified_trigger_matched",
+      "triggers": [
+        "subscriber_delta",
+        "favorite_delta",
+        "visitor_threshold_ge_5",
+        "new_subscriber_peak"
+      ],
+      "outcome": "webhook_missing",
+      "detail": "DISCORD_WEBHOOK_URL secret is not configured"
     }
   ]
 }
