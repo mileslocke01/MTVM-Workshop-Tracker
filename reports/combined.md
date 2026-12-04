@@ -1,16 +1,16 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · December 04, 2026 at 18:31:58 NST
+**Originals retrieved** · December 04, 2026 at 19:18:48 NST
 
-**Repacks retrieved** · December 04, 2026 at 18:31:58 NST
+**Repacks retrieved** · December 04, 2026 at 19:18:48 NST
 
-Treat this report as stale after December 04, 2026 at 20:31:58 NST.
+Treat this report as stale after December 04, 2026 at 21:18:48 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 14 | 395 | 1,255 | 64 |
+| Original listings | 14 | 395 | 1,257 | 64 |
 | Confirmed repacks | 7 | 395 | 246 | 2 |
-| All unique listings | 21 | 790 | 1,501 | 66 |
+| All unique listings | 21 | 790 | 1,503 | 66 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
