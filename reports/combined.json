@@ -1,26 +1,26 @@
 {
-  "collection_run_id": "47195416284",
-  "collection_slot": "2026-12-03T19:45:00Z",
-  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "47243538064",
+  "collection_slot": "2026-12-04T00:45:00Z",
+  "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-03T22:23:35.760674Z",
+  "fresh_until": "2026-12-04T03:26:56.713673Z",
   "direct": {
-    "collected_at": "2026-12-03T20:23:35.760674Z",
-    "collected_at_local": "2026-12-03T16:53:35.760674-03:30",
+    "collected_at": "2026-12-04T01:26:56.713673Z",
+    "collected_at_local": "2026-12-03T21:56:56.713673-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 399,
-      "visitors": 1199,
+      "subscribers": 398,
+      "visitors": 1213,
       "favorites": 59
     }
   },
   "indirect": {
-    "collected_at": "2026-12-03T20:23:35.760674Z",
-    "collected_at_local": "2026-12-03T16:53:35.760674-03:30",
+    "collected_at": "2026-12-04T01:26:56.713673Z",
+    "collected_at_local": "2026-12-03T21:56:56.713673-03:30",
     "listing_count": 7,
     "totals": {
       "subscribers": 394,
-      "visitors": 243,
+      "visitors": 245,
       "favorites": 2
     }
   },
@@ -28,8 +28,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 21,
     "totals": {
-      "subscribers": 793,
-      "visitors": 1442,
+      "subscribers": 792,
+      "visitors": 1458,
       "favorites": 61
     },
     "unique_people": null,
@@ -46,7 +46,7 @@
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 54,
+      "direct_subscribers": 53,
       "confirmed_pack_ids": [
         "3832533759",
         "3833235363",
@@ -127,7 +127,7 @@
     {
       "id": "3843872999",
       "name": "MTVM300PRC",
-      "direct_subscribers": 33,
+      "direct_subscribers": 32,
       "confirmed_pack_ids": [
         "3838704760",
         "3839315696"
@@ -137,7 +137,7 @@
     {
       "id": "3847135921",
       "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 14,
+      "direct_subscribers": 15,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -177,22 +177,22 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-03T20:00:17.535329Z",
-    "collected_at_local": "2026-12-03T16:30:17.535329-03:30",
-    "fresh_until": "2026-12-04T00:00:17.535329Z",
-    "collection_run_id": "47191129741",
+    "collected_at": "2026-12-04T01:27:05.061443Z",
+    "collected_at_local": "2026-12-03T21:57:05.061443-03:30",
+    "fresh_until": "2026-12-04T05:27:05.061443Z",
+    "collection_run_id": "47243538064",
     "metrics": {
       "direct": 8,
       "indirect": 6,
       "either": 14,
       "both": 0,
-      "matched_in_this_collection": 10,
-      "last_known_only": 4,
+      "matched_in_this_collection": 9,
+      "last_known_only": 5,
       "online_confirmed": 0,
-      "population": 10,
-      "population_reporting_servers": 10,
-      "capacity": 428,
-      "capacity_reporting_servers": 10,
+      "population": 5,
+      "population_reporting_servers": 9,
+      "capacity": 418,
+      "capacity_reporting_servers": 9,
       "countries": {
         "Unknown": 14
       },
