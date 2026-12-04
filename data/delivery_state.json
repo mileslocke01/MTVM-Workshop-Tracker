@@ -201,6 +201,17 @@
       "triggers": [],
       "outcome": "suppressed",
       "detail": "outside_scheduled_window"
+    },
+    {
+      "evaluated_at": "2026-12-04T22:48:55.199305Z",
+      "mode": "scheduled",
+      "scheduled_slot_id": null,
+      "snapshot_collected_at": "2026-12-04T22:48:48.966840Z",
+      "collection_run_id": "47441452975",
+      "reason": "outside_scheduled_window",
+      "triggers": [],
+      "outcome": "suppressed",
+      "detail": "outside_scheduled_window"
     }
   ]
 }
