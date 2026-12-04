@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "47248430636",
-  "collection_slot": "2026-12-04T01:45:00Z",
+  "collection_run_id": "47319732276",
+  "collection_slot": "2026-12-04T10:45:00Z",
   "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-04T04:02:15.938198Z",
+  "fresh_until": "2026-12-04T12:51:01.690449Z",
   "direct": {
-    "collected_at": "2026-12-04T02:02:15.938198Z",
-    "collected_at_local": "2026-12-03T22:32:15.938198-03:30",
+    "collected_at": "2026-12-04T10:51:01.690449Z",
+    "collected_at_local": "2026-12-04T07:21:01.690449-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 389,
-      "visitors": 1213,
-      "favorites": 59
+      "subscribers": 384,
+      "visitors": 1217,
+      "favorites": 60
     }
   },
   "indirect": {
-    "collected_at": "2026-12-04T02:02:15.938198Z",
-    "collected_at_local": "2026-12-03T22:32:15.938198-03:30",
+    "collected_at": "2026-12-04T10:51:01.690449Z",
+    "collected_at_local": "2026-12-04T07:21:01.690449-03:30",
     "listing_count": 7,
     "totals": {
-      "subscribers": 393,
+      "subscribers": 391,
       "visitors": 245,
       "favorites": 2
     }
@@ -28,9 +28,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 21,
     "totals": {
-      "subscribers": 782,
-      "visitors": 1458,
-      "favorites": 61
+      "subscribers": 775,
+      "visitors": 1462,
+      "favorites": 62
     },
     "unique_people": null,
     "server_installations": null
@@ -39,14 +39,14 @@
     {
       "id": "3818579618",
       "name": "BRP",
-      "direct_subscribers": 63,
+      "direct_subscribers": 64,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 52,
+      "direct_subscribers": 51,
       "confirmed_pack_ids": [
         "3832533759",
         "3833235363",
@@ -58,7 +58,7 @@
     {
       "id": "3842450523",
       "name": "MTVM408",
-      "direct_subscribers": 32,
+      "direct_subscribers": 31,
       "confirmed_pack_ids": [
         "3760914787",
         "3832533759",
@@ -66,12 +66,12 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 354
+      "indirect_subscribers": 352
     },
     {
       "id": "3843587482",
       "name": "MTVM338",
-      "direct_subscribers": 44,
+      "direct_subscribers": 43,
       "confirmed_pack_ids": [
         "3838704760",
         "3839315696"
@@ -81,7 +81,7 @@
     {
       "id": "3842230025",
       "name": "MTVM50",
-      "direct_subscribers": 36,
+      "direct_subscribers": 35,
       "confirmed_pack_ids": [
         "3760914787",
         "3827514401",
@@ -89,12 +89,12 @@
         "3838704760",
         "3839315696"
       ],
-      "indirect_subscribers": 383
+      "indirect_subscribers": 381
     },
     {
       "id": "3842661346",
       "name": "MTVM308",
-      "direct_subscribers": 47,
+      "direct_subscribers": 46,
       "confirmed_pack_ids": [
         "3832533759",
         "3833235363",
@@ -137,7 +137,7 @@
     {
       "id": "3847135921",
       "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 15,
+      "direct_subscribers": 14,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -177,10 +177,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-04T01:27:05.061443Z",
-    "collected_at_local": "2026-12-03T21:57:05.061443-03:30",
-    "fresh_until": "2026-12-04T05:27:05.061443Z",
-    "collection_run_id": "47243538064",
+    "collected_at": "2026-12-04T10:51:07.989480Z",
+    "collected_at_local": "2026-12-04T07:21:07.989480-03:30",
+    "fresh_until": "2026-12-04T14:51:07.989480Z",
+    "collection_run_id": "47319732276",
     "metrics": {
       "direct": 8,
       "indirect": 6,
@@ -189,7 +189,7 @@
       "matched_in_this_collection": 9,
       "last_known_only": 5,
       "online_confirmed": 0,
-      "population": 5,
+      "population": 4,
       "population_reporting_servers": 9,
       "capacity": 418,
       "capacity_reporting_servers": 9,
