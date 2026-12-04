@@ -1,16 +1,16 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · December 04, 2026 at 16:13:06 NST
+**Originals retrieved** · December 04, 2026 at 18:09:51 NST
 
-**Repacks retrieved** · December 04, 2026 at 16:13:06 NST
+**Repacks retrieved** · December 04, 2026 at 18:09:51 NST
 
-Treat this report as stale after December 04, 2026 at 18:13:06 NST.
+Treat this report as stale after December 04, 2026 at 20:09:51 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 14 | 394 | 1,245 | 62 |
+| Original listings | 14 | 394 | 1,254 | 64 |
 | Confirmed repacks | 7 | 395 | 246 | 2 |
-| All unique listings | 21 | 789 | 1,491 | 64 |
+| All unique listings | 21 | 789 | 1,500 | 66 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -24,8 +24,8 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 46 | 4 | 56 |
 | [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 16 | 2 | 14 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 29 | 3 | 51 |
-| [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 31 | 2 | 14 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 16 | 0 | 0 |
+| [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 31 | 2 | 14 |
 | [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 10 | 2 | 14 |
 | [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 12 | 0 | 0 |
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 1 | 0 | 0 |
