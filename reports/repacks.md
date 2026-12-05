@@ -1,14 +1,14 @@
 # MTVM Workshop repack subscriptions
 
-**395 direct subscriptions** · **395 confirmed-pack subscriptions** · **7 measured packs**
+**397 direct subscriptions** · **395 confirmed-pack subscriptions** · **7 measured packs**
 
-**Direct collection** · December 05, 2026 at 07:43:44 NST · Steam Workshop API
+**Direct collection** · December 05, 2026 at 09:12:36 NST · Steam Workshop API
 
-**Repack collection** · December 05, 2026 at 07:43:44 NST · Steam Workshop API
+**Repack collection** · December 05, 2026 at 09:12:36 NST · Steam Workshop API
 
-**Repack comparison** · December 05, 2026 at 05:39:56 NST · Steam Workshop API
+**Repack comparison** · December 05, 2026 at 07:43:44 NST · Steam Workshop API
 
-**Portfolio repack change** · -3 subscriptions
+**Portfolio repack change** · +0 subscriptions
 
 A repack subscription is a Steam subscription to a third-party pack containing the mod. A pack appears once in the portfolio total and contributes to each mod it contains. Subscribers can overlap across packs and original listings. Server installations are a separate metric.
 
@@ -19,8 +19,8 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 66 | 0 | 0 | +0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 45 | 2 | 14 | +0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 51 | 4 | 56 | +0 |
-| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 31 | 5 | 354 | -2 |
-| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 34 | 5 | 384 | -3 |
+| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 31 | 5 | 354 | +0 |
+| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 34 | 5 | 384 | +0 |
 | [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 16 | 2 | 14 | +0 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 46 | 4 | 56 | +0 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 29 | 3 | 51 | +0 |
@@ -28,16 +28,16 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 | [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 32 | 2 | 14 | +0 |
 | [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 10 | 2 | 14 | +0 |
 | [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 13 | 0 | 0 | +0 |
-| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 1 | 0 | 0 | +0 |
+| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 3 | 0 | 0 | +0 |
 | [MTVM Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 5 | 1 | 37 | +0 |
 
 ## Confirmed third-party packs
 
 | Workshop pack | MTVM mods included | Subscribers | Change | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|
-| [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 297 | -2 | 107 | 0 |
+| [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 297 | +0 | 107 | 0 |
 | [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM Bevs | 37 | +0 | 32 | 1 |
-| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | MTVM50 | 36 | -1 | 2 | 0 |
+| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | MTVM50 | 36 | +0 | 2 | 0 |
 | [E5](https://steamcommunity.com/sharedfiles/filedetails/?id=3838704760) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM338, MTVM300PRC, MTVM3006, MTVM300WM | 14 | +0 | 77 | 1 |
 | [COB_WeaponPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3843754734) | MTVM408 | 6 | +0 | 20 | 0 |
 | [YNS_Nasdara_v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3833235363) | MTVM308, MTVM Attachments | 5 | +0 | 8 | 0 |
