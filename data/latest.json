@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-05T01:59:59.555495Z",
-  "collected_at_local": "2026-12-04T22:29:59.555495-03:30",
+  "collected_at": "2026-12-05T08:23:03.104520Z",
+  "collected_at_local": "2026-12-05T04:53:03.104520-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
-  "collection_slot": "2026-12-05T01:45:00Z",
-  "collection_trigger": "workflow_dispatch",
-  "collection_run_id": "47464804088",
+  "collection_slot": "2026-12-05T07:45:00Z",
+  "collection_trigger": "schedule",
+  "collection_run_id": "47498800186",
   "discovery": {
     "status": "ok",
     "listed_items": 14,
@@ -32,22 +32,41 @@
       "published_at": "2026-10-12T15:47:29Z",
       "steam_updated_at": "2026-11-28T01:59:37Z",
       "changes": {
-        "24h": {
-          "subscribers": 3,
-          "visitors": 3,
-          "favorites": 1
-        },
-        "7d": {
-          "subscribers": 11,
-          "visitors": 16,
-          "favorites": 3
-        },
+        "24h": null,
+        "7d": null,
         "30d": null
       },
       "initial_counts": {
         "subscribers": 55,
         "visitors": 199,
         "favorites": 5
+      }
+    },
+    {
+      "name": "MTVM338",
+      "id": "3843587482",
+      "title": "MTVM - 338",
+      "subscribers": 45,
+      "visitors": 141,
+      "favorites": 13,
+      "conversion_pct": 31.9,
+      "subscriber_peak": 46,
+      "delta_subscribers": 0,
+      "delta_visitors": 2,
+      "delta_favorites": 0,
+      "first_seen_at": "2026-11-27T14:01:00Z",
+      "is_new": false,
+      "published_at": "2026-11-21T16:20:47Z",
+      "steam_updated_at": "2026-11-23T14:42:58Z",
+      "changes": {
+        "24h": null,
+        "7d": null,
+        "30d": null
+      },
+      "initial_counts": {
+        "subscribers": 26,
+        "visitors": 71,
+        "favorites": 6
       }
     },
     {
@@ -61,62 +80,19 @@
       "subscriber_peak": 55,
       "delta_subscribers": 0,
       "delta_visitors": 0,
-      "delta_favorites": 1,
+      "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-20T00:01:27Z",
       "steam_updated_at": "2026-11-20T00:01:27Z",
       "changes": {
-        "24h": {
-          "subscribers": -2,
-          "visitors": 1,
-          "favorites": 1
-        },
-        "7d": {
-          "subscribers": 8,
-          "visitors": 19,
-          "favorites": 0
-        },
+        "24h": null,
+        "7d": null,
         "30d": null
       },
       "initial_counts": {
         "subscribers": 44,
         "visitors": 119,
-        "favorites": 6
-      }
-    },
-    {
-      "name": "MTVM338",
-      "id": "3843587482",
-      "title": "MTVM - 338",
-      "subscribers": 45,
-      "visitors": 139,
-      "favorites": 13,
-      "conversion_pct": 32.4,
-      "subscriber_peak": 46,
-      "delta_subscribers": 0,
-      "delta_visitors": 0,
-      "delta_favorites": 0,
-      "first_seen_at": "2026-11-27T14:01:00Z",
-      "is_new": false,
-      "published_at": "2026-11-21T16:20:47Z",
-      "steam_updated_at": "2026-11-23T14:42:58Z",
-      "changes": {
-        "24h": {
-          "subscribers": 0,
-          "visitors": 5,
-          "favorites": 2
-        },
-        "7d": {
-          "subscribers": 16,
-          "visitors": 62,
-          "favorites": 7
-        },
-        "30d": null
-      },
-      "initial_counts": {
-        "subscribers": 26,
-        "visitors": 71,
         "favorites": 6
       }
     },
@@ -137,16 +113,8 @@
       "published_at": "2026-11-19T14:33:48Z",
       "steam_updated_at": "2026-12-04T23:07:45Z",
       "changes": {
-        "24h": {
-          "subscribers": -2,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "7d": {
-          "subscribers": 7,
-          "visitors": 15,
-          "favorites": -1
-        },
+        "24h": null,
+        "7d": null,
         "30d": null
       },
       "initial_counts": {
@@ -159,12 +127,12 @@
       "name": "MTVM50",
       "id": "3842230025",
       "title": "MTVM - 50",
-      "subscribers": 35,
+      "subscribers": 34,
       "visitors": 106,
       "favorites": 2,
-      "conversion_pct": 33.0,
+      "conversion_pct": 32.1,
       "subscriber_peak": 37,
-      "delta_subscribers": 0,
+      "delta_subscribers": -1,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
@@ -172,16 +140,8 @@
       "published_at": "2026-11-19T01:31:32Z",
       "steam_updated_at": "2026-12-04T23:05:32Z",
       "changes": {
-        "24h": {
-          "subscribers": -2,
-          "visitors": 2,
-          "favorites": 0
-        },
-        "7d": {
-          "subscribers": 12,
-          "visitors": 26,
-          "favorites": 0
-        },
+        "24h": null,
+        "7d": null,
         "30d": null
       },
       "initial_counts": {
@@ -207,16 +167,8 @@
       "published_at": "2026-11-19T22:53:31Z",
       "steam_updated_at": "2026-11-23T14:44:18Z",
       "changes": {
-        "24h": {
-          "subscribers": -2,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "7d": {
-          "subscribers": 9,
-          "visitors": 12,
-          "favorites": 1
-        },
+        "24h": null,
+        "7d": null,
         "30d": null
       },
       "initial_counts": {
@@ -230,28 +182,20 @@
       "id": "3845419659",
       "title": "MTVM - 300WM",
       "subscribers": 16,
-      "visitors": 93,
+      "visitors": 95,
       "favorites": 4,
-      "conversion_pct": 17.2,
+      "conversion_pct": 16.8,
       "subscriber_peak": 17,
-      "delta_subscribers": -1,
-      "delta_visitors": 1,
+      "delta_subscribers": 0,
+      "delta_visitors": 2,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-24T20:06:52Z",
       "steam_updated_at": "2026-11-27T14:48:40Z",
       "changes": {
-        "24h": {
-          "subscribers": 2,
-          "visitors": 8,
-          "favorites": 1
-        },
-        "7d": {
-          "subscribers": 10,
-          "visitors": 57,
-          "favorites": 3
-        },
+        "24h": null,
+        "7d": null,
         "30d": null
       },
       "initial_counts": {
@@ -277,16 +221,8 @@
       "published_at": "2026-11-21T03:41:04Z",
       "steam_updated_at": "2026-11-25T02:58:26Z",
       "changes": {
-        "24h": {
-          "subscribers": -1,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "7d": {
-          "subscribers": 3,
-          "visitors": 10,
-          "favorites": 1
-        },
+        "24h": null,
+        "7d": null,
         "30d": null
       },
       "initial_counts": {
@@ -300,23 +236,19 @@
       "id": "3847135921",
       "title": "MTVM - ULR Scopes",
       "subscribers": 16,
-      "visitors": 63,
+      "visitors": 64,
       "favorites": 5,
-      "conversion_pct": 25.4,
+      "conversion_pct": 25.0,
       "subscriber_peak": 16,
       "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-28T05:45:06.978203Z",
       "is_new": false,
       "published_at": "2026-11-28T05:13:21Z",
       "steam_updated_at": "2026-11-28T05:13:21Z",
       "changes": {
-        "24h": {
-          "subscribers": 1,
-          "visitors": 7,
-          "favorites": 0
-        },
+        "24h": null,
         "7d": null,
         "30d": null
       },
@@ -331,28 +263,20 @@
       "id": "3843872999",
       "title": "MTVM - 300PRC",
       "subscribers": 32,
-      "visitors": 62,
+      "visitors": 63,
       "favorites": 5,
-      "conversion_pct": 51.6,
+      "conversion_pct": 50.8,
       "subscriber_peak": 33,
       "delta_subscribers": 0,
-      "delta_visitors": 0,
-      "delta_favorites": 1,
+      "delta_visitors": 1,
+      "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-22T01:50:33Z",
       "steam_updated_at": "2026-11-23T14:46:04Z",
       "changes": {
-        "24h": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 1
-        },
-        "7d": {
-          "subscribers": 9,
-          "visitors": 12,
-          "favorites": 2
-        },
+        "24h": null,
+        "7d": null,
         "30d": null
       },
       "initial_counts": {
@@ -366,28 +290,20 @@
       "id": "3845419090",
       "title": "MTVM - 3006",
       "subscribers": 10,
-      "visitors": 54,
+      "visitors": 55,
       "favorites": 3,
-      "conversion_pct": 18.5,
+      "conversion_pct": 18.2,
       "subscriber_peak": 11,
       "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-24T20:05:16Z",
       "steam_updated_at": "2026-11-27T14:47:40Z",
       "changes": {
-        "24h": {
-          "subscribers": -1,
-          "visitors": 2,
-          "favorites": 1
-        },
-        "7d": {
-          "subscribers": 4,
-          "visitors": 29,
-          "favorites": 2
-        },
+        "24h": null,
+        "7d": null,
         "30d": null
       },
       "initial_counts": {
@@ -401,23 +317,19 @@
       "id": "3848417110",
       "title": "MTVM - 7.82 Warbird",
       "subscribers": 13,
-      "visitors": 39,
-      "favorites": 4,
-      "conversion_pct": 33.3,
+      "visitors": 42,
+      "favorites": 5,
+      "conversion_pct": 31.0,
       "subscriber_peak": 13,
-      "delta_subscribers": 1,
-      "delta_visitors": 1,
-      "delta_favorites": 0,
+      "delta_subscribers": 0,
+      "delta_visitors": 3,
+      "delta_favorites": 1,
       "first_seen_at": "2026-11-30T15:05:46.327700Z",
       "is_new": false,
       "published_at": "2026-11-30T03:05:00Z",
       "steam_updated_at": "2026-11-30T10:58:13Z",
       "changes": {
-        "24h": {
-          "subscribers": 3,
-          "visitors": 6,
-          "favorites": 3
-        },
+        "24h": null,
         "7d": null,
         "30d": null
       },
@@ -432,23 +344,19 @@
       "id": "3850086943",
       "title": "MTVM - Scaled Ragdolls",
       "subscribers": 1,
-      "visitors": 28,
+      "visitors": 31,
       "favorites": 2,
-      "conversion_pct": 3.6,
+      "conversion_pct": 3.2,
       "subscriber_peak": 2,
-      "delta_subscribers": -1,
-      "delta_visitors": 0,
+      "delta_subscribers": 0,
+      "delta_visitors": 3,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
       "is_new": false,
       "published_at": "2026-12-03T13:29:11Z",
       "steam_updated_at": "2026-12-03T13:32:28Z",
       "changes": {
-        "24h": {
-          "subscribers": 0,
-          "visitors": 11,
-          "favorites": 0
-        },
+        "24h": null,
         "7d": null,
         "30d": null
       },
@@ -462,12 +370,12 @@
       "name": "MTVM Bevs",
       "id": "3846225397",
       "title": "MTVM - Beverages",
-      "subscribers": 6,
+      "subscribers": 5,
       "visitors": 20,
       "favorites": 1,
-      "conversion_pct": 30.0,
+      "conversion_pct": 25.0,
       "subscriber_peak": 6,
-      "delta_subscribers": 0,
+      "delta_subscribers": -1,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
@@ -475,16 +383,8 @@
       "published_at": "2026-11-26T13:44:14Z",
       "steam_updated_at": "2026-11-26T13:44:14Z",
       "changes": {
-        "24h": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "7d": {
-          "subscribers": 2,
-          "visitors": 12,
-          "favorites": 0
-        },
+        "24h": null,
+        "7d": null,
         "30d": null
       },
       "initial_counts": {
@@ -495,26 +395,26 @@
     }
   ],
   "totals": {
-    "subscribers": 397,
-    "visitors": 1263,
-    "favorites": 69,
-    "conversion_pct": 31.4
+    "subscribers": 395,
+    "visitors": 1276,
+    "favorites": 70,
+    "conversion_pct": 31.0
   },
   "goals": {
     "individual_target": 100,
     "leading_mod": "BRP",
     "individual_current": 66,
     "combined_target": 1000,
-    "combined_current": 397
+    "combined_current": 395
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-05T00:20:40.977467Z",
+      "reference_collected_at": "2026-12-05T01:59:59.555495Z",
       "comparable_items": 14,
       "comparable_delta": {
-        "subscribers": -1,
-        "visitors": 2,
-        "favorites": 2
+        "subscribers": -2,
+        "visitors": 13,
+        "favorites": 1
       },
       "new_item_ids": [],
       "new_item_initial_counts": {
@@ -528,65 +428,13 @@
         "favorites": 0
       },
       "total_delta": {
-        "subscribers": -1,
-        "visitors": 2,
-        "favorites": 2
+        "subscribers": -2,
+        "visitors": 13,
+        "favorites": 1
       }
     },
-    "24h": {
-      "reference_collected_at": "2026-12-04T01:26:56.713673Z",
-      "comparable_items": 14,
-      "comparable_delta": {
-        "subscribers": -1,
-        "visitors": 50,
-        "favorites": 10
-      },
-      "new_item_ids": [],
-      "new_item_initial_counts": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "new_item_change_since_first_seen": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "total_delta": {
-        "subscribers": -1,
-        "visitors": 50,
-        "favorites": 10
-      }
-    },
-    "7d": {
-      "reference_collected_at": "2026-11-28T00:24:43.222907+00:00",
-      "comparable_items": 11,
-      "comparable_delta": {
-        "subscribers": 91,
-        "visitors": 270,
-        "favorites": 18
-      },
-      "new_item_ids": [
-        "3847135921",
-        "3848417110",
-        "3850086943"
-      ],
-      "new_item_initial_counts": {
-        "subscribers": 5,
-        "visitors": 8,
-        "favorites": 2
-      },
-      "new_item_change_since_first_seen": {
-        "subscribers": 25,
-        "visitors": 122,
-        "favorites": 9
-      },
-      "total_delta": {
-        "subscribers": 121,
-        "visitors": 400,
-        "favorites": 29
-      }
-    },
+    "24h": null,
+    "7d": null,
     "30d": null
   },
   "milestones": {
@@ -637,7 +485,7 @@
     "portfolio": {
       "300": {
         "target": 300,
-        "current": 397,
+        "current": 395,
         "remaining": 0,
         "completion_pct": 100.0,
         "peak": 399,
@@ -645,17 +493,17 @@
       },
       "500": {
         "target": 500,
-        "current": 397,
-        "remaining": 103,
-        "completion_pct": 79.4,
+        "current": 395,
+        "remaining": 105,
+        "completion_pct": 79.0,
         "peak": 399,
         "ever_reached": false
       },
       "1000": {
         "target": 1000,
-        "current": 397,
-        "remaining": 603,
-        "completion_pct": 39.7,
+        "current": 395,
+        "remaining": 605,
+        "completion_pct": 39.5,
         "peak": 399,
         "ever_reached": false
       }
