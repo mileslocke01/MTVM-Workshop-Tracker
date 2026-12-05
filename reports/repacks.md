@@ -1,12 +1,12 @@
 # MTVM Workshop repack subscriptions
 
-**398 direct subscriptions** · **395 confirmed-pack subscriptions** · **7 measured packs**
+**397 direct subscriptions** · **395 confirmed-pack subscriptions** · **7 measured packs**
 
-**Direct collection** · December 04, 2026 at 20:50:40 NST · Steam Workshop API
+**Direct collection** · December 04, 2026 at 22:29:59 NST · Steam Workshop API
 
-**Repack collection** · December 04, 2026 at 20:50:40 NST · Steam Workshop API
+**Repack collection** · December 04, 2026 at 22:29:59 NST · Steam Workshop API
 
-**Repack comparison** · December 04, 2026 at 19:18:48 NST · Steam Workshop API
+**Repack comparison** · December 04, 2026 at 20:50:40 NST · Steam Workshop API
 
 **Portfolio repack change** · +0 subscriptions
 
@@ -22,13 +22,13 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 31 | 5 | 355 | +0 |
 | [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 35 | 5 | 384 | +0 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 46 | 4 | 56 | +0 |
-| [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 17 | 2 | 14 | +0 |
+| [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 16 | 2 | 14 | +0 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 29 | 3 | 51 | +0 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 16 | 0 | 0 | +0 |
 | [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 32 | 2 | 14 | +0 |
 | [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 10 | 2 | 14 | +0 |
-| [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 12 | 0 | 0 | +0 |
-| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 2 | 0 | 0 | +0 |
+| [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 13 | 0 | 0 | +0 |
+| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 1 | 0 | 0 | +0 |
 | [MTVM Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 6 | 1 | 37 | +0 |
 
 ## Confirmed third-party packs
