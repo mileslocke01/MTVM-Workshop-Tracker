@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "47502795485",
-  "collection_slot": "2026-12-05T08:45:00Z",
-  "collection_trigger": "schedule",
+  "collection_run_id": "47513375627",
+  "collection_slot": "2026-12-05T10:45:00Z",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-05T11:09:56.357346Z",
+  "fresh_until": "2026-12-05T13:13:44.134097Z",
   "direct": {
-    "collected_at": "2026-12-05T09:09:56.357346Z",
-    "collected_at_local": "2026-12-05T05:39:56.357346-03:30",
+    "collected_at": "2026-12-05T11:13:44.134097Z",
+    "collected_at_local": "2026-12-05T07:43:44.134097-03:30",
     "listing_count": 14,
     "totals": {
       "subscribers": 395,
-      "visitors": 1277,
+      "visitors": 1281,
       "favorites": 70
     }
   },
   "indirect": {
-    "collected_at": "2026-12-05T09:09:56.357346Z",
-    "collected_at_local": "2026-12-05T05:39:56.357346-03:30",
+    "collected_at": "2026-12-05T11:13:44.134097Z",
+    "collected_at_local": "2026-12-05T07:43:44.134097-03:30",
     "listing_count": 7,
     "totals": {
-      "subscribers": 398,
+      "subscribers": 395,
       "visitors": 247,
       "favorites": 2
     }
@@ -28,8 +28,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 21,
     "totals": {
-      "subscribers": 793,
-      "visitors": 1524,
+      "subscribers": 790,
+      "visitors": 1528,
       "favorites": 72
     },
     "unique_people": null,
@@ -76,7 +76,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 356
+      "indirect_subscribers": 354
     },
     {
       "id": "3842230025",
@@ -89,7 +89,17 @@
         "3838704760",
         "3839315696"
       ],
-      "indirect_subscribers": 387
+      "indirect_subscribers": 384
+    },
+    {
+      "id": "3845419659",
+      "name": "MTVM300WM",
+      "direct_subscribers": 16,
+      "confirmed_pack_ids": [
+        "3838704760",
+        "3839315696"
+      ],
+      "indirect_subscribers": 14
     },
     {
       "id": "3842661346",
@@ -102,16 +112,6 @@
         "3839315696"
       ],
       "indirect_subscribers": 56
-    },
-    {
-      "id": "3845419659",
-      "name": "MTVM300WM",
-      "direct_subscribers": 16,
-      "confirmed_pack_ids": [
-        "3838704760",
-        "3839315696"
-      ],
-      "indirect_subscribers": 14
     },
     {
       "id": "3843276988",
@@ -177,10 +177,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-05T08:23:10.084305Z",
-    "collected_at_local": "2026-12-05T04:53:10.084305-03:30",
-    "fresh_until": "2026-12-05T12:23:10.084305Z",
-    "collection_run_id": "47498800186",
+    "collected_at": "2026-12-05T11:13:49.816075Z",
+    "collected_at_local": "2026-12-05T07:43:49.816075-03:30",
+    "fresh_until": "2026-12-05T15:13:49.816075Z",
+    "collection_run_id": "47513375627",
     "metrics": {
       "direct": 8,
       "indirect": 6,
@@ -189,7 +189,7 @@
       "matched_in_this_collection": 9,
       "last_known_only": 5,
       "online_confirmed": 0,
-      "population": 11,
+      "population": 17,
       "population_reporting_servers": 9,
       "capacity": 418,
       "capacity_reporting_servers": 9,

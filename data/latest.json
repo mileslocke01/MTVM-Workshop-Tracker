@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-05T09:09:56.357346Z",
-  "collected_at_local": "2026-12-05T05:39:56.357346-03:30",
+  "collected_at": "2026-12-05T11:13:44.134097Z",
+  "collected_at_local": "2026-12-05T07:43:44.134097-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
-  "collection_slot": "2026-12-05T08:45:00Z",
-  "collection_trigger": "schedule",
-  "collection_run_id": "47502795485",
+  "collection_slot": "2026-12-05T10:45:00Z",
+  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "47513375627",
   "discovery": {
     "status": "ok",
     "listed_items": 14,
@@ -32,7 +32,11 @@
       "published_at": "2026-10-12T15:47:29Z",
       "steam_updated_at": "2026-11-28T01:59:37Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 2,
+          "visitors": 1,
+          "favorites": 0
+        },
         "7d": null,
         "30d": null
       },
@@ -59,7 +63,11 @@
       "published_at": "2026-11-21T16:20:47Z",
       "steam_updated_at": "2026-11-23T14:42:58Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 2,
+          "visitors": 7,
+          "favorites": 2
+        },
         "7d": null,
         "30d": null
       },
@@ -86,7 +94,11 @@
       "published_at": "2026-11-20T00:01:27Z",
       "steam_updated_at": "2026-11-20T00:01:27Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -113,7 +125,11 @@
       "published_at": "2026-11-19T14:33:48Z",
       "steam_updated_at": "2026-12-04T23:07:45Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
         "7d": null,
         "30d": null
       },
@@ -140,7 +156,11 @@
       "published_at": "2026-11-19T01:31:32Z",
       "steam_updated_at": "2026-12-04T23:05:32Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": -1,
+          "visitors": 2,
+          "favorites": 0
+        },
         "7d": null,
         "30d": null
       },
@@ -148,6 +168,37 @@
         "subscribers": 22,
         "visitors": 79,
         "favorites": 2
+      }
+    },
+    {
+      "name": "MTVM300WM",
+      "id": "3845419659",
+      "title": "MTVM - 300WM",
+      "subscribers": 16,
+      "visitors": 99,
+      "favorites": 4,
+      "conversion_pct": 16.2,
+      "subscriber_peak": 17,
+      "delta_subscribers": 0,
+      "delta_visitors": 3,
+      "delta_favorites": 0,
+      "first_seen_at": "2026-11-27T14:01:00Z",
+      "is_new": false,
+      "published_at": "2026-11-24T20:06:52Z",
+      "steam_updated_at": "2026-11-27T14:48:40Z",
+      "changes": {
+        "24h": {
+          "subscribers": 3,
+          "visitors": 14,
+          "favorites": 1
+        },
+        "7d": null,
+        "30d": null
+      },
+      "initial_counts": {
+        "subscribers": 7,
+        "visitors": 34,
+        "favorites": 1
       }
     },
     {
@@ -167,7 +218,11 @@
       "published_at": "2026-11-19T22:53:31Z",
       "steam_updated_at": "2026-11-23T14:44:18Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
         "7d": null,
         "30d": null
       },
@@ -175,33 +230,6 @@
         "subscribers": 36,
         "visitors": 85,
         "favorites": 4
-      }
-    },
-    {
-      "name": "MTVM300WM",
-      "id": "3845419659",
-      "title": "MTVM - 300WM",
-      "subscribers": 16,
-      "visitors": 96,
-      "favorites": 4,
-      "conversion_pct": 16.7,
-      "subscriber_peak": 17,
-      "delta_subscribers": 0,
-      "delta_visitors": 1,
-      "delta_favorites": 0,
-      "first_seen_at": "2026-11-27T14:01:00Z",
-      "is_new": false,
-      "published_at": "2026-11-24T20:06:52Z",
-      "steam_updated_at": "2026-11-27T14:48:40Z",
-      "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": null
-      },
-      "initial_counts": {
-        "subscribers": 7,
-        "visitors": 34,
-        "favorites": 1
       }
     },
     {
@@ -221,7 +249,11 @@
       "published_at": "2026-11-21T03:41:04Z",
       "steam_updated_at": "2026-11-25T02:58:26Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
         "7d": null,
         "30d": null
       },
@@ -248,7 +280,11 @@
       "published_at": "2026-11-28T05:13:21Z",
       "steam_updated_at": "2026-11-28T05:13:21Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 2,
+          "visitors": 8,
+          "favorites": 0
+        },
         "7d": null,
         "30d": null
       },
@@ -275,7 +311,11 @@
       "published_at": "2026-11-22T01:50:33Z",
       "steam_updated_at": "2026-11-23T14:46:04Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 1,
+          "visitors": 2,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -302,7 +342,11 @@
       "published_at": "2026-11-24T20:05:16Z",
       "steam_updated_at": "2026-11-27T14:47:40Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 0,
+          "visitors": 3,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -329,7 +373,11 @@
       "published_at": "2026-11-30T03:05:00Z",
       "steam_updated_at": "2026-11-30T10:58:13Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 3,
+          "visitors": 9,
+          "favorites": 4
+        },
         "7d": null,
         "30d": null
       },
@@ -344,19 +392,23 @@
       "id": "3850086943",
       "title": "MTVM - Scaled Ragdolls",
       "subscribers": 1,
-      "visitors": 31,
+      "visitors": 32,
       "favorites": 2,
-      "conversion_pct": 3.2,
+      "conversion_pct": 3.1,
       "subscriber_peak": 2,
       "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
       "is_new": false,
       "published_at": "2026-12-03T13:29:11Z",
       "steam_updated_at": "2026-12-03T13:32:28Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 0,
+          "visitors": 14,
+          "favorites": 0
+        },
         "7d": null,
         "30d": null
       },
@@ -383,7 +435,11 @@
       "published_at": "2026-11-26T13:44:14Z",
       "steam_updated_at": "2026-11-26T13:44:14Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": -1,
+          "visitors": 1,
+          "favorites": 0
+        },
         "7d": null,
         "30d": null
       },
@@ -396,9 +452,9 @@
   ],
   "totals": {
     "subscribers": 395,
-    "visitors": 1277,
+    "visitors": 1281,
     "favorites": 70,
-    "conversion_pct": 30.9
+    "conversion_pct": 30.8
   },
   "goals": {
     "individual_target": 100,
@@ -409,11 +465,11 @@
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-05T08:23:03.104520Z",
+      "reference_collected_at": "2026-12-05T09:09:56.357346Z",
       "comparable_items": 14,
       "comparable_delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 4,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -429,11 +485,35 @@
       },
       "total_delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 4,
         "favorites": 0
       }
     },
-    "24h": null,
+    "24h": {
+      "reference_collected_at": "2026-12-04T10:51:01.690449Z",
+      "comparable_items": 14,
+      "comparable_delta": {
+        "subscribers": 11,
+        "visitors": 64,
+        "favorites": 10
+      },
+      "new_item_ids": [],
+      "new_item_initial_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "new_item_change_since_first_seen": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "total_delta": {
+        "subscribers": 11,
+        "visitors": 64,
+        "favorites": 10
+      }
+    },
     "7d": null,
     "30d": null
   },

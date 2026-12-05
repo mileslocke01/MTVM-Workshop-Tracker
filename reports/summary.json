@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-05T09:09:56.357346Z",
+  "collected_at": "2026-12-05T11:13:44.134097Z",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-05T11:09:56.357346Z",
+  "fresh_until": "2026-12-05T13:13:44.134097Z",
   "source": "Steam Workshop API",
-  "collection_run_id": "47502795485",
+  "collection_run_id": "47513375627",
   "count": 14,
   "discovery": {
     "status": "ok",
@@ -83,6 +83,20 @@
       "newly_tracked": false
     },
     {
+      "id": "3845419659",
+      "name": "300WM",
+      "subscribers": 16,
+      "visitors": 99,
+      "favorites": 4,
+      "conversion_pct": 16.2,
+      "delta": {
+        "subscribers": 0,
+        "visitors": 3,
+        "favorites": 0
+      },
+      "newly_tracked": false
+    },
+    {
       "id": "3842661346",
       "name": "308",
       "subscribers": 46,
@@ -92,20 +106,6 @@
       "delta": {
         "subscribers": 0,
         "visitors": 0,
-        "favorites": 0
-      },
-      "newly_tracked": false
-    },
-    {
-      "id": "3845419659",
-      "name": "300WM",
-      "subscribers": 16,
-      "visitors": 96,
-      "favorites": 4,
-      "conversion_pct": 16.7,
-      "delta": {
-        "subscribers": 0,
-        "visitors": 1,
         "favorites": 0
       },
       "newly_tracked": false
@@ -184,12 +184,12 @@
       "id": "3850086943",
       "name": "Scaled Ragdolls",
       "subscribers": 1,
-      "visitors": 31,
+      "visitors": 32,
       "favorites": 2,
-      "conversion_pct": 3.2,
+      "conversion_pct": 3.1,
       "delta": {
         "subscribers": 0,
-        "visitors": 0,
+        "visitors": 1,
         "favorites": 0
       },
       "newly_tracked": false
@@ -211,9 +211,9 @@
   ],
   "totals": {
     "subscribers": 395,
-    "visitors": 1277,
+    "visitors": 1281,
     "favorites": 70,
-    "conversion_pct": 30.9
+    "conversion_pct": 30.8
   },
   "conversion_bands": {
     "Green": {
@@ -314,8 +314,8 @@
         {
           "id": "3845419659",
           "name": "300WM",
-          "conversion_pct": 16.7,
-          "visitors": 96,
+          "conversion_pct": 16.2,
+          "visitors": 99,
           "small_sample": false
         },
         {
@@ -328,8 +328,8 @@
         {
           "id": "3850086943",
           "name": "Scaled Ragdolls",
-          "conversion_pct": 3.2,
-          "visitors": 31,
+          "conversion_pct": 3.1,
+          "visitors": 32,
           "small_sample": false
         }
       ]
@@ -337,15 +337,15 @@
   },
   "changes": {
     "previous": {
-      "reference_at": "2026-12-05T08:23:03.104520Z",
+      "reference_at": "2026-12-05T09:09:56.357346Z",
       "net": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 4,
         "favorites": 0
       },
       "same_mods": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 4,
         "favorites": 0
       },
       "added_first_counts": {
@@ -413,7 +413,7 @@
         },
         "3845419659": {
           "subscribers": 0,
-          "visitors": 1,
+          "visitors": 3,
           "favorites": 0
         },
         "3846225397": {
@@ -433,22 +433,22 @@
         },
         "3850086943": {
           "subscribers": 0,
-          "visitors": 0,
+          "visitors": 1,
           "favorites": 0
         }
       }
     },
     "12h": {
-      "reference_at": "2026-12-04T19:43:06.409664Z",
+      "reference_at": "2026-12-04T22:48:48.966840Z",
       "net": {
-        "subscribers": 1,
-        "visitors": 32,
-        "favorites": 8
+        "subscribers": 0,
+        "visitors": 24,
+        "favorites": 6
       },
       "same_mods": {
-        "subscribers": 1,
-        "visitors": 32,
-        "favorites": 8
+        "subscribers": 0,
+        "visitors": 24,
+        "favorites": 6
       },
       "added_first_counts": {
         "subscribers": 0,
@@ -475,7 +475,7 @@
         },
         "3842230025": {
           "subscribers": -1,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "3842450523": {
@@ -500,11 +500,11 @@
         },
         "3843587482": {
           "subscribers": 0,
-          "visitors": 4,
+          "visitors": 3,
           "favorites": 1
         },
         "3843872999": {
-          "subscribers": 1,
+          "subscribers": 0,
           "visitors": 1,
           "favorites": 1
         },
@@ -516,7 +516,7 @@
         "3845419659": {
           "subscribers": 0,
           "visitors": 7,
-          "favorites": 1
+          "favorites": 0
         },
         "3846225397": {
           "subscribers": -1,
@@ -525,34 +525,135 @@
         },
         "3847135921": {
           "subscribers": 0,
-          "visitors": 5,
+          "visitors": 1,
           "favorites": 0
         },
         "3848417110": {
           "subscribers": 1,
-          "visitors": 6,
-          "favorites": 3
+          "visitors": 5,
+          "favorites": 2
         },
         "3850086943": {
           "subscribers": 0,
-          "visitors": 5,
+          "visitors": 4,
           "favorites": 0
         }
       }
     },
-    "24h": null,
+    "24h": {
+      "reference_at": "2026-12-04T10:51:01.690449Z",
+      "net": {
+        "subscribers": 11,
+        "visitors": 64,
+        "favorites": 10
+      },
+      "same_mods": {
+        "subscribers": 11,
+        "visitors": 64,
+        "favorites": 10
+      },
+      "added_first_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "added_later_growth": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "added_ids": [],
+      "removed_ids": [],
+      "removed_last_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "per_mod": {
+        "3818579618": {
+          "subscribers": 2,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3842230025": {
+          "subscribers": -1,
+          "visitors": 2,
+          "favorites": 0
+        },
+        "3842450523": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3842661346": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3842684301": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 1
+        },
+        "3843276988": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3843587482": {
+          "subscribers": 2,
+          "visitors": 7,
+          "favorites": 2
+        },
+        "3843872999": {
+          "subscribers": 1,
+          "visitors": 2,
+          "favorites": 1
+        },
+        "3845419090": {
+          "subscribers": 0,
+          "visitors": 3,
+          "favorites": 1
+        },
+        "3845419659": {
+          "subscribers": 3,
+          "visitors": 14,
+          "favorites": 1
+        },
+        "3846225397": {
+          "subscribers": -1,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3847135921": {
+          "subscribers": 2,
+          "visitors": 8,
+          "favorites": 0
+        },
+        "3848417110": {
+          "subscribers": 3,
+          "visitors": 9,
+          "favorites": 4
+        },
+        "3850086943": {
+          "subscribers": 0,
+          "visitors": 14,
+          "favorites": 0
+        }
+      }
+    },
     "7d": null,
     "30d": null,
     "all_time": {
       "reference_at": "2026-11-27T14:01:00Z",
       "net": {
         "subscribers": 122,
-        "visitors": 433,
+        "visitors": 437,
         "favorites": 30
       },
       "same_mods": {
         "subscribers": 92,
-        "visitors": 296,
+        "visitors": 299,
         "favorites": 18
       },
       "added_first_counts": {
@@ -562,7 +663,7 @@
       },
       "added_later_growth": {
         "subscribers": 25,
-        "visitors": 129,
+        "visitors": 130,
         "favorites": 10
       },
       "added_ids": [
@@ -624,7 +725,7 @@
         },
         "3845419659": {
           "subscribers": 9,
-          "visitors": 62,
+          "visitors": 65,
           "favorites": 3
         },
         "3846225397": {
@@ -739,18 +840,18 @@
       },
       "net": {
         "subscribers": 267,
-        "visitors": 748,
+        "visitors": 752,
         "favorites": 42
       },
       "percent_change": {
         "subscribers": 208.6,
-        "visitors": 141.4,
+        "visitors": 142.2,
         "favorites": 150.0
       },
       "mod_count_change": 6,
       "mod_count_percent_change": 75.0,
       "baseline_conversion_pct": 24.2,
-      "conversion_change_pp": 6.7,
+      "conversion_change_pp": 6.6,
       "per_mod_subscribers": {
         "3818579618": {
           "baseline": 52,
@@ -772,13 +873,13 @@
           "baseline": 11,
           "net": 23
         },
-        "3842661346": {
-          "baseline": 16,
-          "net": 30
-        },
         "3845419659": {
           "baseline": null,
           "net": 16
+        },
+        "3842661346": {
+          "baseline": 16,
+          "net": 30
         },
         "3843276988": {
           "baseline": 5,
@@ -858,6 +959,10 @@
     "visitor_gains": [
       [
         "300WM",
+        3
+      ],
+      [
+        "Scaled Ragdolls",
         1
       ]
     ],
@@ -884,7 +989,7 @@
       ],
       [
         "300WM",
-        16.7
+        16.2
       ],
       [
         "3006",
@@ -892,7 +997,7 @@
       ],
       [
         "Scaled Ragdolls",
-        3.2
+        3.1
       ]
     ],
     "small_samples": [
@@ -1259,7 +1364,7 @@
       },
       "latest_delta": {
         "subscribers": 9,
-        "visitors": 62,
+        "visitors": 65,
         "favorites": 3
       },
       "windows": {
