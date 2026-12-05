@@ -1,22 +1,22 @@
 {
-  "collection_run_id": "47441452975",
-  "collection_slot": "2026-12-04T22:45:00Z",
-  "collection_trigger": "schedule",
+  "collection_run_id": "47453650035",
+  "collection_slot": "2026-12-04T23:45:00Z",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-05T00:48:48.966840Z",
+  "fresh_until": "2026-12-05T02:20:40.977467Z",
   "direct": {
-    "collected_at": "2026-12-04T22:48:48.966840Z",
-    "collected_at_local": "2026-12-04T19:18:48.966840-03:30",
+    "collected_at": "2026-12-05T00:20:40.977467Z",
+    "collected_at_local": "2026-12-04T20:50:40.977467-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 395,
-      "visitors": 1257,
-      "favorites": 64
+      "subscribers": 398,
+      "visitors": 1261,
+      "favorites": 67
     }
   },
   "indirect": {
-    "collected_at": "2026-12-04T22:48:48.966840Z",
-    "collected_at_local": "2026-12-04T19:18:48.966840-03:30",
+    "collected_at": "2026-12-05T00:20:40.977467Z",
+    "collected_at_local": "2026-12-04T20:50:40.977467-03:30",
     "listing_count": 7,
     "totals": {
       "subscribers": 395,
@@ -28,9 +28,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 21,
     "totals": {
-      "subscribers": 790,
-      "visitors": 1503,
-      "favorites": 66
+      "subscribers": 793,
+      "visitors": 1507,
+      "favorites": 69
     },
     "unique_people": null,
     "server_installations": null
@@ -39,7 +39,7 @@
     {
       "id": "3818579618",
       "name": "BRP",
-      "direct_subscribers": 65,
+      "direct_subscribers": 66,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -106,7 +106,7 @@
     {
       "id": "3845419659",
       "name": "MTVM300WM",
-      "direct_subscribers": 16,
+      "direct_subscribers": 17,
       "confirmed_pack_ids": [
         "3838704760",
         "3839315696"
@@ -161,7 +161,7 @@
     {
       "id": "3850086943",
       "name": "MTVM - Scaled Ragdolls",
-      "direct_subscribers": 1,
+      "direct_subscribers": 2,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -177,10 +177,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-04T22:02:07.882087Z",
-    "collected_at_local": "2026-12-04T18:32:07.882087-03:30",
-    "fresh_until": "2026-12-05T02:02:07.882087Z",
-    "collection_run_id": "47434264804",
+    "collected_at": "2026-12-05T00:20:47.813281Z",
+    "collected_at_local": "2026-12-04T20:50:47.813281-03:30",
+    "fresh_until": "2026-12-05T04:20:47.813281Z",
+    "collection_run_id": "47453650035",
     "metrics": {
       "direct": 8,
       "indirect": 6,
@@ -189,7 +189,7 @@
       "matched_in_this_collection": 9,
       "last_known_only": 5,
       "online_confirmed": 0,
-      "population": 6,
+      "population": 9,
       "population_reporting_servers": 9,
       "capacity": 418,
       "capacity_reporting_servers": 9,
