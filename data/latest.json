@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-06T20:41:11.355185Z",
-  "collected_at_local": "2026-12-06T17:11:11.355185-03:30",
+  "collected_at": "2026-12-06T20:53:26.144494Z",
+  "collected_at_local": "2026-12-06T17:23:26.144494-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
-  "collection_slot": "2026-12-06T19:45:00Z",
-  "collection_trigger": "workflow_dispatch",
-  "collection_run_id": "47699151159",
+  "collection_slot": "2026-12-06T20:45:00Z",
+  "collection_trigger": "schedule",
+  "collection_run_id": "47700412853",
   "discovery": {
     "status": "ok",
     "listed_items": 14,
@@ -42,7 +42,11 @@
       "published_at": "2026-10-12T15:47:29Z",
       "steam_updated_at": "2026-11-28T01:59:37Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 1,
+          "visitors": 3,
+          "favorites": 0
+        },
         "7d": null,
         "30d": null
       },
@@ -76,7 +80,11 @@
       "published_at": "2026-11-21T16:20:47Z",
       "steam_updated_at": "2026-11-23T14:42:58Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 3,
+          "visitors": 6,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -108,7 +116,11 @@
       "published_at": "2026-11-20T00:01:27Z",
       "steam_updated_at": "2026-11-20T00:01:27Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 2,
+          "visitors": 3,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -141,7 +153,11 @@
       "published_at": "2026-11-19T14:33:48Z",
       "steam_updated_at": "2026-12-04T23:07:45Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 2,
+          "visitors": 4,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -173,7 +189,11 @@
       "published_at": "2026-11-24T20:06:52Z",
       "steam_updated_at": "2026-11-27T14:48:40Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 4,
+          "visitors": 7,
+          "favorites": 0
+        },
         "7d": null,
         "30d": null
       },
@@ -205,7 +225,11 @@
       "published_at": "2026-11-19T01:31:32Z",
       "steam_updated_at": "2026-12-04T23:05:32Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 2,
+          "visitors": 4,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -237,7 +261,11 @@
       "published_at": "2026-11-19T22:53:31Z",
       "steam_updated_at": "2026-11-23T14:44:18Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 2,
+          "visitors": 5,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -262,14 +290,18 @@
       "conversion_pct": 43.2,
       "subscriber_peak": 32,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-21T03:41:04Z",
       "steam_updated_at": "2026-11-25T02:58:26Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 3,
+          "visitors": 5,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -294,7 +326,7 @@
       "favorites": 6,
       "conversion_pct": 23.5,
       "subscriber_peak": 18,
-      "delta_subscribers": -1,
+      "delta_subscribers": 0,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-28T05:45:06.978203Z",
@@ -302,7 +334,11 @@
       "published_at": "2026-11-28T05:13:21Z",
       "steam_updated_at": "2026-11-28T05:13:21Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": -1,
+          "visitors": 3,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -335,7 +371,11 @@
       "published_at": "2026-11-22T01:50:33Z",
       "steam_updated_at": "2026-11-23T14:46:04Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 3,
+          "visitors": 3,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -360,15 +400,19 @@
       "favorites": 7,
       "conversion_pct": 25.8,
       "subscriber_peak": 17,
-      "delta_subscribers": -1,
-      "delta_visitors": 3,
+      "delta_subscribers": 0,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-30T15:05:46.327700Z",
       "is_new": false,
       "published_at": "2026-11-30T03:05:00Z",
       "steam_updated_at": "2026-11-30T10:58:13Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 2,
+          "visitors": 16,
+          "favorites": 2
+        },
         "7d": null,
         "30d": null
       },
@@ -400,7 +444,11 @@
       "published_at": "2026-11-24T20:05:16Z",
       "steam_updated_at": "2026-11-27T14:47:40Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 2,
+          "visitors": 4,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -425,15 +473,19 @@
       "favorites": 4,
       "conversion_pct": 13.1,
       "subscriber_peak": 8,
-      "delta_subscribers": 2,
-      "delta_visitors": 2,
+      "delta_subscribers": 0,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
       "is_new": false,
       "published_at": "2026-12-03T13:29:11Z",
       "steam_updated_at": "2026-12-03T13:32:28Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 4,
+          "visitors": 23,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -465,7 +517,11 @@
       "published_at": "2026-11-26T13:44:14Z",
       "steam_updated_at": "2026-11-26T13:44:14Z",
       "changes": {
-        "24h": null,
+        "24h": {
+          "subscribers": 1,
+          "visitors": 3,
+          "favorites": 1
+        },
         "7d": null,
         "30d": null
       },
@@ -491,11 +547,11 @@
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-06T18:50:57.055850Z",
+      "reference_collected_at": "2026-12-06T20:41:11.355185Z",
       "comparable_items": 14,
       "comparable_delta": {
         "subscribers": 0,
-        "visitors": 6,
+        "visitors": 0,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -511,11 +567,35 @@
       },
       "total_delta": {
         "subscribers": 0,
-        "visitors": 6,
+        "visitors": 0,
         "favorites": 0
       }
     },
-    "24h": null,
+    "24h": {
+      "reference_collected_at": "2026-12-05T20:51:52.661219Z",
+      "comparable_items": 14,
+      "comparable_delta": {
+        "subscribers": 30,
+        "visitors": 89,
+        "favorites": 13
+      },
+      "new_item_ids": [],
+      "new_item_initial_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "new_item_change_since_first_seen": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "total_delta": {
+        "subscribers": 30,
+        "visitors": 89,
+        "favorites": 13
+      }
+    },
     "7d": null,
     "30d": null
   },
