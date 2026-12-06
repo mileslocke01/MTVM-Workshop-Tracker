@@ -1,0 +1,63 @@
+# Public Workshop comments
+
+2026-12-06T20:43:49.753713Z
+
+Visible public comments only. Categories and possible unanswered questions are advisory.
+Developer replies require a verified creator identifier and an explicit parent comment.
+
+**0 new or edited comments**
+
+## MTVM - 338
+
+- [2026-12-02T00:09:51Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english) · payoutrivals · repack request, possible unanswered
+  > Hello! First of all, thank you for your work on this mod. I really appreciate the time and effort you put into creating it. I&#x27;m currently working on a DayZ server called \*\*REDPILL\*\*, and I would like to ask for your permission to repack your mod into our server pack so that our players can use it without having to subscribe to it separately. Would you be willing to grant us permission to do so? Also, if possible, could you share your Discord username or a Discord invitation link? It would be great to have a way to contact you directly in case we have any questions or need to discuss anything related to your mod. Thank you for your time, and keep up the great work! Best regards, REDPILL Server Team
+
+- [2026-11-27T12:45:11Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english) · STALKER164 · repack request, possible unanswered
+  > Like for the mod, can I get a repackaging?
+
+## MTVM - 408
+
+- [2026-12-06T19:10:37Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · Tesco Clubcard · other
+  > fixed saaid issue, what is was is the file contains 2 sets of pbos, the main ones and the additional ones, as soonas i removed the additional ones it worked
+
+- [2026-11-30T03:21:28Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · mtvmiles · other, developer
+  > Make sure you have the most up to date version. Worked for me on fresh install.
+
+- [2026-11-28T23:12:22Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · Tesco Clubcard · other
+  > mod for me only shows the bullets, no guns
+
+- [2026-11-21T05:37:29Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · STALKER164 · repack request, possible unanswered
+  > Cool mod, like and add to favorites, allow me to repackage it for my server?
+
+- [2026-11-20T12:32:24Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · mtvmiles · repack request, developer
+  > Hey, I&#x27;m cool with server repacks as long as it&#x27;s strictly for your server pack (not a re-upload) and credited with a link back to this page. Shoot me a message on Discord (mtvmiles) with your server name/link so I know where it&#x27;s running... Thx
+
+- [2026-11-20T10:25:49Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · dayzadminredapple · repack request, possible unanswered
+  > Hello, is repack allowed ?
+
+## MTVM - 7.82 Warbird
+
+- [2026-12-06T05:20:00Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english) · odin actual · repack request
+  > i would like to repack permission with full cradit going to mod creator
+
+- [2026-12-05T01:07:29Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english) · Kentovckий · other, possible unanswered
+  > hello! May I use your weapon mod?) I like your work!))
+
+- [2026-12-02T12:39:55Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english) · mtvmiles · repack request, developer
+  > Hey, you have permission to repack any of my &quot;MTVM&quot; prefixed mods. You can contact me @​mtvmiles on discord. :)
+
+- [2026-12-02T00:10:09Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english) · payoutrivals · repack request, possible unanswered
+  > Hello! First of all, thank you for your work on this mod. I really appreciate the time and effort you put into creating it. I&#x27;m currently working on a DayZ server called \*\*REDPILL\*\*, and I would like to ask for your permission to repack your mod into our server pack so that our players can use it without having to subscribe to it separately. Would you be willing to grant us permission to do so? Also, if possible, could you share your Discord username or a Discord invitation link? It would be great to have a way to contact you directly in case we have any questions or need to discuss anything related to your mod. Thank you for your time, and keep up the great work! Best regards, REDPILL Server Team
+
+- 3818579618: No verified public thread
+- 3842684301: No verified public thread
+- 3845419659: No verified public thread
+- 3842230025: No verified public thread
+- 3842661346: No verified public thread
+- 3843276988: No verified public thread
+- 3847135921: No verified public thread
+- 3843872999: No verified public thread
+- 3845419090: No verified public thread
+- 3850086943: HTTP Error 429: Too Many Requests
+- 3846225397: Public scan budget exhausted
+- 3842888540: Public scan budget exhausted
