@@ -31,7 +31,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/8f7a37c98c8b4d4475f74f0736ac4fe6ea865a41/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
@@ -69,16 +69,16 @@ No new verified events this collection.
 - Direct · 432/500 · 86.4% · 68 remaining
 - Direct · 432/1000 · 43.2% · 568 remaining
 
-Workflow · in_progress at render time · Last completed #85 success
+Workflow · in_progress at render time · Last completed #86 success
 
 - Workshop expires Dec 06, 2026 07:23:26 PM NST
 - Server scan · Dec 06, 2026 05:12:41 PM NST · fresh
 - DayZMetrics · partial 3832533759: HTTP Error 404: Not Found
 - DayZ Beans · public_lookup_only
 - DZSA Launcher · partial
-- Candidates · ok · Dec 06, 2026 05:23:26 PM NST
-- Collections · ok · Dec 06, 2026 05:23:26 PM NST
-- Rankings · partial  · 0:10:26 · Mod trend page 2: Duplicate results or changing page boundaries
-- Comments · partial  · 0:09:53 · 3818579618: No verified public thread
+- Candidates · ok · Dec 06, 2026 05:50:42 PM NST
+- Collections · ok · Dec 06, 2026 05:50:43 PM NST
+- Rankings · partial  · 0:37:30 · Mod trend page 2: Duplicate results or changing page boundaries
+- Comments · partial  · 0:36:57 · 3818579618: No verified public thread
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/8f7a37c98c8b4d4475f74f0736ac4fe6ea865a41/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/8f7a37c98c8b4d4475f74f0736ac4fe6ea865a41/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/8f7a37c98c8b4d4475f74f0736ac4fe6ea865a41/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)
