@@ -95,7 +95,8 @@ class ServerAdoptionTests(unittest.TestCase):
             self.assertEqual(freshness(initial, NOW), "partial")
             self.assertEqual(freshness(initial, NOW + timedelta(hours=5)), "stale")
             files = {name: (work / name).read_bytes() for name in ("latest.json", "registry.json", "history.jsonl")}
-            with patch.object(collector, "fetch_dzsa", side_effect=OSError("unreachable")) as fetch:
+            with patch.object(collector.dayzmetrics, "discover", side_effect=OSError("unreachable")), \
+                    patch.object(collector, "fetch_dzsa", side_effect=OSError("unreachable")) as fetch:
                 collector.collect(root, NOW + timedelta(hours=5), "failed")
                 collector.collect(root, NOW + timedelta(hours=5, minutes=12), "retry")
             fetch.assert_called_once()

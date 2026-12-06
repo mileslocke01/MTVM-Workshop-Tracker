@@ -9,6 +9,10 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scripts import compact_report
+
 if __package__:
     from .collect_workshop import APP_ID, CREATOR, ratio, timestamp, utc_stamp
     from .render_workshop import (
@@ -19,7 +23,7 @@ if __package__:
         AFTER_UPDATE, CONVERSION_BANDS, LOCAL, MIN_VISITORS,
         classify_run_status, evaluate_notification, load_delivery_state,
         save_delivery_state, scheduled_delivery_slot, summarize_conversion_bands,
-        verify_snapshot_bundle,
+        verify_snapshot_bundle, checkpoint_text,
     )
 else:
     from collect_workshop import APP_ID, CREATOR, ratio, timestamp, utc_stamp
@@ -31,7 +35,7 @@ else:
         AFTER_UPDATE, CONVERSION_BANDS, LOCAL, MIN_VISITORS,
         classify_run_status, evaluate_notification, load_delivery_state,
         save_delivery_state, scheduled_delivery_slot, summarize_conversion_bands,
-        verify_snapshot_bundle,
+        verify_snapshot_bundle, checkpoint_text,
     )
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "mileslocke01/MTVM-Workshop-Tracker")
@@ -109,6 +113,8 @@ def build_13_section_markdown(bundle, pipeline_status, decision, commit_sha, now
         if bundle.get("direct_stale") else ""
     )
 
+    pack_delta = bundle.get("repack_delta")
+    total_delta = net["subscribers"] + pack_delta if pack_delta is not None else None
     prev_conv_delta = None
     if previous and totals.get("conversion_pct") is not None:
         prev_vis = totals["visitors"] - net.get("visitors", 0)
@@ -141,8 +147,8 @@ def build_13_section_markdown(bundle, pipeline_status, decision, commit_sha, now
         f"| Unique item visitors | {totals['visitors']:,} | {signed(net['visitors']) if 'visitors' in net else '—'} | Sum across items (people may overlap) |",
         f"| Favorites | {totals['favorites']:,} | {signed(net['favorites']) if 'favorites' in net else '—'} | Sum across items |",
         f"| Conversion ratio | {percent(totals['conversion_pct'])} | {signed_decimal(prev_conv_delta, ' pp')} | Subscriptions ÷ cumulative visitors |",
-        f"| Confirmed repack subscriptions | {(combined.get('indirect') or {}).get('totals', {}).get('subscribers', 0):,} | — | {(combined.get('indirect') or {}).get('listing_count', 0)} verified third-party packs |",
-        f"| Combined unique Workshop listings | {(combined.get('deduplicated_combined') or {}).get('totals', {}).get('subscribers', totals['subscribers']):,} | — | {(combined.get('deduplicated_combined') or {}).get('listing_count', summary['count'])} deduplicated IDs |",
+        f"| Confirmed repack subscriptions | {(combined.get('indirect') or {}).get('totals', {}).get('subscribers', 0):,} | {signed(pack_delta) if pack_delta is not None else '—'} | {(combined.get('indirect') or {}).get('listing_count', 0)} verified third-party packs |",
+        f"| Combined subscriptions | {(combined.get('deduplicated_combined') or {}).get('totals', {}).get('subscribers', totals['subscribers']):,} | {signed(total_delta) if total_delta is not None else '—'} | {(combined.get('deduplicated_combined') or {}).get('listing_count', summary['count'])} deduplicated IDs |",
         "",
         "## 2. Original mod statistics",
         "",
@@ -347,11 +353,25 @@ def build_13_section_markdown(bundle, pipeline_status, decision, commit_sha, now
         if event.get("type") == "Release":
             continue
         baseline = local_date(event["previous_at"], True) if event.get("baseline") else "Unavailable"
-        windows = [triplet((event["windows"].get(key) or {}).get("delta"), True) for key in AFTER_UPDATE]
+        windows = [checkpoint_text(event["windows"].get(key), triplet((event["windows"].get(key) or {}).get("delta"), True))
+                   for key in AFTER_UPDATE]
         lines.append(
             f"| {markdown_clean(event['name'])} · {markdown_clean(event['label'])} | {baseline} "
             f"| {triplet(event.get('latest_delta'), True)} | {' | '.join(windows)} |"
         )
+
+    lines.extend(["", "### Checkpoint observations", "",
+                  "| Event | Target | Nearest before | At or after |",
+                  "|---|---|---|---|"])
+    for event in summary.get("events", []):
+        for period, window in event.get("checkpoints", {}).items():
+            if timestamp(window["target"]) > timestamp(summary["collected_at"]):
+                continue
+            cells = []
+            for point in (window["before"], window["at_or_after"]):
+                cells.append(f"{local_date(point['at'], True)} · {triplet(point['value'])}" if point else "—")
+            lines.append(f"| {markdown_clean(event['name'])} · {event['type']} · {local_date(event['at'])} "
+                         f"| {period} · {local_date(window['target'], True)} | {' | '.join(cells)} |")
 
     # Section 10: Milestones
     goals = summary["milestones"]
@@ -401,7 +421,7 @@ def build_13_section_markdown(bundle, pipeline_status, decision, commit_sha, now
         "",
         "## 13. Pinned snapshot & report links",
         "",
-        f"- [Full Growth Report (`reports/latest.md`)]({blob_url(commit_sha, 'reports/latest.md')})",
+        f"- [Full Growth Report (`reports/growth_details.md`)]({blob_url(commit_sha, 'reports/growth_details.md')})",
         f"- [Combined Portfolio (`reports/combined.md`)]({blob_url(commit_sha, 'reports/combined.md')})",
         f"- [Confirmed Repacks (`reports/repacks.md`)]({blob_url(commit_sha, 'reports/repacks.md')})",
         f"- [Server Adoption (`reports/servers.md`)]({blob_url(commit_sha, 'reports/servers.md')})",
@@ -449,7 +469,7 @@ def build_discord_payload(bundle, pipeline_status, decision, commit_sha):
     triggers = ", ".join(decision.get("triggers") or [decision["reason"]])
     lines.extend([
         f"**Comparison:** `{decision.get('baseline_source')}` · **Triggers:** `{triggers}`",
-        f"**Status:** `{pipeline_status['primary_status']}` · [Full Report]({blob_url(commit_sha, 'REPORT.md')}) · [Charts]({blob_url(commit_sha, 'reports/latest.md')})",
+        f"**Status:** `{pipeline_status['primary_status']}` · [Full Report]({blob_url(commit_sha, 'REPORT.md')}) · [Charts]({blob_url(commit_sha, 'reports/growth_details.md')})",
     ])
     return {
         "allowed_mentions": {"parse": []},
@@ -559,7 +579,9 @@ def run_pipeline(
             (root / "data" / "pipeline_status.json").write_text(json.dumps(pipeline_status, indent=2) + "\n", encoding="utf-8", newline="\n")
         return result, report_text, None
 
-    report_text = build_13_section_markdown(bundle, pipeline_status, decision, resolved_sha, now_utc)
+    link_ref = "main" if render_only and not commit_sha else resolved_sha
+    detailed = build_13_section_markdown(bundle, pipeline_status, decision, link_ref, now_utc)
+    report_text = compact_report.build(root, bundle, pipeline_status, now_utc, REPO, link_ref, workflow_runs)
     payload = build_discord_payload(bundle, pipeline_status, decision, resolved_sha)
 
     if render_only and not notify_only:
@@ -575,6 +597,8 @@ def run_pipeline(
 
     if not dry_run:
         (root / "REPORT.md").write_text(report_text, encoding="utf-8", newline="\n")
+        (root / "reports/latest.md").write_text(report_text, encoding="utf8", newline="\n")
+        (root / "reports/detailed.md").write_text(detailed, encoding="utf8", newline="\n")
         (root / "data" / "pipeline_status.json").write_text(
             json.dumps({**pipeline_status, "checked_at": utc_stamp(now_utc), "decision": {k: v for k, v in decision.items() if k != "comparison"}}, indent=2) + "\n",
             encoding="utf-8",

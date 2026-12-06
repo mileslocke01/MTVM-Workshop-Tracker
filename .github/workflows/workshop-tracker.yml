@@ -44,7 +44,7 @@ jobs:
   collect:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 20
 
     steps:
       - name: Checkout current data on the default branch
@@ -92,9 +92,29 @@ jobs:
       - name: Collect and publish public server inventory observations
         if: steps.config.outputs.mode != 'report_only'
         timeout-minutes: 4
-        run: python3 -B -m scripts.collect_servers
+        continue-on-error: true
+        env:
+          SERVERS_INTERVAL_HOURS: ${{ vars.SERVERS_INTERVAL_HOURS || '2' }}
+        run: python3 -B -m scripts.collect_servers ${{ steps.config.outputs.fresh == 'true' && '--fresh' || '' }}
 
-      - name: Verify alignment and build full 13-section Workshop report
+      - name: Scan public Workshop rankings
+        if: steps.config.outputs.mode != 'report_only'
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          RANKINGS_INTERVAL_HOURS: ${{ vars.RANKINGS_INTERVAL_HOURS || '3' }}
+          RANKING_PAGES: ${{ vars.RANKING_PAGES || '2' }}
+        run: python3 -B -m scripts.collect_rankings ${{ steps.config.outputs.fresh == 'true' && '--fresh' || '' }}
+
+      - name: Read public Workshop comments
+        if: steps.config.outputs.mode != 'report_only'
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          COMMENTS_INTERVAL_HOURS: ${{ vars.COMMENTS_INTERVAL_HOURS || '3' }}
+        run: python3 -B -m scripts.collect_comments ${{ steps.config.outputs.fresh == 'true' && '--fresh' || '' }}
+
+      - name: Verify alignment and build compact and detailed reports
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 -B -m scripts.report_workshop --render-only --mode "${{ steps.config.outputs.mode }}"
@@ -134,7 +154,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/delivery_state.json data/pipeline_status.json REPORT.md
+          git add -- data/delivery_state.json data/pipeline_status.json REPORT.md reports/latest.md reports/detailed.md
           if ! git diff --cached --quiet; then
             git commit -m "Record Workshop report delivery state [skip ci]"
             for attempt in 1 2 3; do

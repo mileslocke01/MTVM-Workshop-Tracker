@@ -181,6 +181,11 @@ def markdown_report(summary, originals, packs, sources, associations, status):
     lines.extend(["", "| Source | Status |", "|---|---|"])
     for source, item in sources.items():
         lines.append(f"| [{source}]({item['source_url']}) | {safe(item['status'].replace('_', ' '))} |")
+    if summary and summary.get("provisional"):
+        lines.extend(["", "## Provisional observations excluded from totals", ""])
+        for item in summary["provisional"]:
+            lines.append(f"- {safe(item.get('name'))} · {safe(item.get('source'))} · "
+                         f"{safe(item.get('retrieved_at'))}")
     lines.extend(["", "<details>", "<summary>Look up the full tracked Workshop ID set</summary>", "",
                   "| Listing | Workshop ID | DayZMetrics | DayZ Beans |", "|---|---|---|---|"])
     for item_id, title in {**originals, **{key: row["title"] for key, row in packs.items()}}.items():

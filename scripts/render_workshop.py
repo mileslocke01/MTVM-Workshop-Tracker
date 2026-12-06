@@ -8,10 +8,10 @@ from pathlib import Path
 
 if __package__:
     from .collect_workshop import timestamp
-    from .workshop_report_data import AFTER_UPDATE, LOCAL, MIN_VISITORS, build_report
+    from .workshop_report_data import checkpoint_text, AFTER_UPDATE, LOCAL, MIN_VISITORS, build_report
 else:
     from collect_workshop import timestamp
-    from workshop_report_data import AFTER_UPDATE, LOCAL, MIN_VISITORS, build_report
+    from workshop_report_data import checkpoint_text, AFTER_UPDATE, LOCAL, MIN_VISITORS, build_report
 
 WIDTH = 976
 BG, PANEL, GRID, TEXT, MUTED, ACCENT = "#101721", "#192432", "#35465a", "#edf3f9", "#aebdcd", "#79bfff"
@@ -392,7 +392,8 @@ def markdown_report(report):
         if event["type"] == "Release":
             continue
         baseline = local_date(event["previous_at"], True) if event["baseline"] else "Unavailable"
-        windows = [triplet((event["windows"][key] or {}).get("delta"), True) for key in AFTER_UPDATE]
+        windows = [checkpoint_text(point, triplet((point or {}).get("delta"), True))
+                   for point in event["windows"].values()]
         lines.append(f'| {markdown_clean(event["name"])} · {markdown_clean(event["label"])} | {baseline} '
                      f'| {triplet(event["latest_delta"], True)} | {" | ".join(windows)} |')
     sources = "[Latest source snapshot](../data/latest.json) · [Verified history](../data/history.jsonl) · [Original baseline](../data/baseline.json)"
@@ -405,6 +406,7 @@ def markdown_report(report):
 def render_reports(data, target):
     frames, _, report = build_report(data)
     files = {
+        "growth_details.md": markdown_report(report),
         "latest.md": markdown_report(report),
         "summary.json": json.dumps(report, indent=2, ensure_ascii=False) + "\n",
         "overview.svg": overview(report),

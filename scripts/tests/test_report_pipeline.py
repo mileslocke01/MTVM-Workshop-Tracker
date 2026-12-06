@@ -395,7 +395,7 @@ class ReportingPipelineTests(unittest.TestCase):
 
     def test_13_section_markdown_contains_all_required_sections_and_commit_urls(self):
         sha = "1234567890abcdef1234567890abcdef12345678"
-        res, md, payload = reporter.run_pipeline(
+        res, compact, payload = reporter.run_pipeline(
             self.root,
             mode="full_report",
             dry_run=True,
@@ -404,6 +404,11 @@ class ReportingPipelineTests(unittest.TestCase):
             workflow_runs=[],
         )
         self.assertTrue(res["valid"])
+        self.assertEqual(compact.count("\n## "), 5)
+        md = reporter.build_13_section_markdown(
+            data_mod.verify_snapshot_bundle(self.root, self.fresh_now),
+            res["pipeline_status"], res["decision"], sha, self.fresh_now,
+        )
         for heading in (
             "## 1. Overview",
             "## 2. Original mod statistics",

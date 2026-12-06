@@ -297,6 +297,8 @@ def collect_items(details, history, known_ids, collected_at):
             "name": VERIFIED_NAMES.get(item_id, title),
             "id": item_id,
             "title": title,
+            "tags": [entry["tag"] for entry in detail.get("tags") or []
+                     if isinstance(entry, dict) and isinstance(entry.get("tag"), str)],
             **stats,
             "conversion_pct": ratio(stats["subscribers"], stats["visitors"]),
             "subscriber_peak": max(stats["subscribers"], history.peaks.get(item_id, 0)),

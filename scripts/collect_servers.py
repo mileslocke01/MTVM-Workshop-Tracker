@@ -11,6 +11,7 @@ from tempfile import TemporaryDirectory
 from urllib.error import HTTPError, URLError
 from zoneinfo import ZoneInfo
 
+from . import dayzmetrics
 from .collect_repacks import read_json
 from .collect_workshop import TIMEZONE, timestamp, utc_stamp
 from .server_sources import (
@@ -19,7 +20,6 @@ from .server_sources import (
 )
 from .render_servers import json_text, render_reports
 
-CADENCE = timedelta(hours=2)
 FRESH_FOR = timedelta(hours=4)
 CANDIDATE = re.compile(r"\b(weapon[s]?|rifle[s]?|guns?|gunpack|assets?|modpack|server[ _-]?pack|community[ _-]?pack|repack|custom[ _-]?pack)\b", re.I)
 DELTAS = ("direct", "indirect", "either", "both", "population", "capacity")
@@ -95,7 +95,7 @@ def merge_observations(observations):
         complete_online = [row for row in live if row.get("online") is True and row["inventory_complete"]]
         values = {field: next((row.get(field) for row in relevant if row.get(field) is not None), None)
                   for field in ("name", "ip", "game_port", "query_port", "country", "map", "online",
-                                "players", "max_players", "password", "perspective")}
+                                "players", "max_players", "password", "perspective", "rank", "peak_players")}
         merged[key] = {
             **primary,
             **values,
@@ -113,7 +113,8 @@ def update_registry(prior, observations, tracked_ids):
         "new_servers": [], "returning_servers": [], "added_installations": [], "removed_installations": [],
         "population_changes": [], "capacity_changes": [],
     }
-    registry = {key: {**row, "observed_this_collection": False, "matched_this_collection": []}
+    registry = {key: {**row, "observed_this_collection": False, "matched_this_collection": [],
+                      "adoption_state": "historical" if row["installed_ids"] else "removed"}
                 for key, row in prior.items()}
     for key, row in merge_observations(observations).items():
         old = prior.get(key)
@@ -140,11 +141,18 @@ def update_registry(prior, observations, tracked_ids):
                 before, after = old.get(field), row.get(field)
                 if before is not None and after is not None and after != before:
                     changes[change_key].append({"server": key, "before": before, "after": after})
+        saved_sources = dict((old or {}).get("provider_evidence", {}))
+        for entry in (old or {}).get("evidence", []) + row["evidence"]:
+            saved_sources[entry["source"]] = entry
         registry[key] = {
             **row,
+            "provider_evidence": saved_sources,
             "first_observed_at": old["first_observed_at"] if old else observed_at,
             "latest_observed_at": observed_at,
             "observed_this_collection": True,
+            "adoption_state": ("removed" if not installed else "historical" if not visible else
+                               "online" if row.get("online") is True else
+                               "offline" if row.get("online") is False else "unknown"),
             "matched_this_collection": sorted(visible),
             "installed_ids": sorted(installed),
         }
@@ -259,7 +267,43 @@ def history_deltas(history, current):
     return result
 
 
-def collect(root, when, run_id, *, network=True):
+def reconcile_sources(prior, observations):
+    # Resolve provider-only records through verified identifiers. A matching name
+    # can flag ambiguity but cannot establish a shared endpoint.
+    aliases = {}
+    names = defaultdict(set)
+    for key, row in prior.items():
+        for entry in row.get("provider_evidence", {}).values():
+            if entry.get("source_id"):
+                aliases[(entry["source"], entry["source_id"])] = key
+        for entry in row.get("evidence", [row]):
+            if entry.get("source_id"):
+                aliases[(entry["source"], entry["source_id"])] = key
+        names[(row.get("name") or "").casefold()].add(key)
+    for row in observations:
+        endpoint = game_endpoint(row.get("ip"), row.get("game_port"))
+        if endpoint:
+            names[(row.get("name") or "").casefold()].add(endpoint)
+    accepted, provisional = [], []
+    for row in observations:
+        key = server_key(row)
+        old_key = aliases.get((row["source"], row.get("source_id")))
+        if old_key and not game_endpoint(row.get("ip"), row.get("game_port")):
+            old = prior[old_key]
+            row = {**row, "ip": old.get("ip"), "game_port": old.get("game_port")}
+            key = server_key(row)
+        name = (row.get("name") or "").casefold()
+        ambiguous = any(other.startswith(DAYZ_METRICS + ":") and other != key for other in names[name])
+        if not key or (old_key and old_key != key) or ambiguous or (
+                row["source"] == DAYZ_METRICS and not row.get("ip") and names[name] - {key}):
+            provisional.append(row)
+            continue
+        names[name].add(key)
+        accepted.append(row)
+    return accepted, provisional
+
+
+def collect(root, when, run_id, *, network=True, fresh=False):
     data = root / "data"
     path = data / "servers"
     prior = read_if_present(path / "registry.json", {})
@@ -270,9 +314,11 @@ def collect(root, when, run_id, *, network=True):
     checks = evidence["public_inventory_observations"]
     attempt = read_if_present(path / "attempt.json", {})
     last_attempt = max(filter(None, (latest.get("feed_attempt_at"), attempt.get("feed_attempt_at"))), default=None)
-    if network and last_attempt and when - timestamp(last_attempt) < CADENCE:
+    cadence = timedelta(hours=max(1, int(os.getenv("SERVERS_INTERVAL_HOURS", "2"))))
+    if network and not fresh and last_attempt and when - timestamp(last_attempt) < cadence:
         return latest
-    if network and attempt.get("retry_at") and when < timestamp(attempt["retry_at"]):
+    pause_until = attempt.get("retry_at") or latest.get("retry_at")
+    if network and pause_until and when < timestamp(pause_until):
         return latest
     sources = {
         DAYZ_METRICS: {"status": "public_lookup_only", "source_url": "https://dayzmetrics.com/"},
@@ -304,10 +350,23 @@ def collect(root, when, run_id, *, network=True):
             sources[DZSA].update(status="unavailable", reason=reason, retry_at=next_retry)
             print(f"::warning::DayZ server inventory feed unavailable. {reason}")
 
+        titles = {r["id"]: r["title"] for r in read_json(data / "latest.json")["items"]}
+        titles.update({key: pack["title"] for key, pack in packs.items()})
+        try:
+            rows, sources[DAYZ_METRICS] = dayzmetrics.discover(titles, prior)
+            observations.extend(rows)
+            next_retry = max(filter(None, (next_retry, sources[DAYZ_METRICS].get("retry_at"))), default=None)
+        except (OSError, ValueError, KeyError) as error:
+            sources[DAYZ_METRICS].update(status="unavailable", reason=str(error))
+
+    observations, provisional = reconcile_sources(prior, observations)
+    for screenshot in evidence.get("screenshot_observations", []):
+        if isinstance(screenshot, dict) and screenshot.get("name"):
+            provisional.append({**screenshot, "source": "Screenshot", "status": "provisional"})
     history_path = path / "history.jsonl"
     logged = history_path.read_text(encoding="utf-8") if history_path.exists() else ""
     history = [json.loads(line) for line in logged.splitlines() if line.strip()]
-    if not observations and not feed_available:
+    if not observations and (not feed_available or prior):
         # Publish the coverage result without replacing the last verified inventory snapshot.
         render_reports(root / "reports", latest, history, sources, evidence["publisher_associations"], when,
                        originals, packs, combined_root=root / "reports")
@@ -327,8 +386,10 @@ def collect(root, when, run_id, *, network=True):
         "fresh_until": utc_stamp(timestamp(collected_at) + FRESH_FOR),
         "collection_run_id": run_id,
         "feed_attempt_at": last_attempt,
+        "retry_at": next_retry,
         "tracked_ids": sorted(tracked_ids),
-        "coverage_complete": feed_available and sources[DZSA]["status"] == "available",
+        "coverage_complete": False,  # Public indices cannot certify the whole server population.
+        "provisional": provisional,
         "sources": sources,
         "changes": changes,
         **report_numbers(registry, originals, packs, feed_available),
@@ -378,7 +439,8 @@ def write_attempt(directory, last_attempt, latest, next_retry):
 
 if __name__ == "__main__":
     root = Path(__file__).resolve().parents[1]
-    result = collect(root, utc_now(), os.environ.get("GITHUB_RUN_ID"), network="--evidence-only" not in sys.argv)
+    result = collect(root, utc_now(), os.environ.get("GITHUB_RUN_ID"), network="--evidence-only" not in sys.argv,
+                     fresh="--fresh" in sys.argv)
     if result:
         totals = result["metrics"]
         print(f"Verified inventory evidence covers {totals['either']} servers "

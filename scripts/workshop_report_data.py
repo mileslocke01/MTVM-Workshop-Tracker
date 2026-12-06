@@ -216,7 +216,24 @@ def comparisons(frames, first):
             None,
         )
     references["all_time"] = frames[0] if len(frames) > 1 else None
-    return {name: compare(current, frame, first) for name, frame in references.items()}
+    results = {name: compare(current, frame, first) for name, frame in references.items()}
+    for name, result in results.items():
+        if result:
+            result["elapsed_seconds"] = (current.when - references[name].when).total_seconds()
+    return results
+
+
+def nearest_comparisons(frames, first, strict):
+    current = frames[-1]
+    nearest = {}
+    for name, hours in PERIODS.items():
+        if strict[name] or len(frames) < 2:
+            continue
+        target = current.when - timedelta(hours=hours)
+        reference = min(frames[:-1], key=lambda frame: abs(frame.when - target))
+        nearest[name] = {**compare(current, reference, first),
+                         "elapsed_seconds": (current.when - reference.when).total_seconds()}
+    return nearest
 
 
 def milestone(target, value, observations, names=None):
@@ -285,7 +302,7 @@ def release_events(frames, benchmarks_file):
             for item_id in group["ids"]:
                 events.append({
                     "id": item_id, "type": "Update benchmark", "label": group["label"],
-                    "at": group.get("update_at"), "timing": "Verified event" if group.get("update_at") else "Update time unverified",
+                    "at": group.get("update_at"), "timing": "Author-provided time" if group.get("update_at") else "Author benchmark, time unverified",
                     "previous_at": group["baseline_at"],
                 })
     for event in events:
@@ -302,19 +319,40 @@ def apply_event_windows(event, frames):
     event["baseline"] = before.items[item_id] if before else None
     event["latest_delta"] = difference(observed[-1].items[item_id], event["baseline"]) if before else None
     event["windows"] = dict.fromkeys(AFTER_UPDATE)
+    event["checkpoints"] = {}
     if not event["at"]:
         return
     reference_time = timestamp(event["at"])
     for name, hours in AFTER_UPDATE.items():
         target = reference_time + timedelta(hours=hours)
-        match = next((frame for frame in observed
-                      if target <= frame.when <= target + REFERENCE_TOLERANCE), None)
+        # Historical observations are append-only. The earliest qualifying observation
+        # remains fixed as later frames arrive, including during overlapping updates.
+        eligible = [frame for frame in observed if frame.when >= reference_time]
+        preceding = next((frame for frame in reversed(eligible) if frame.when < target), None)
+        following = next((frame for frame in eligible if frame.when >= target), None)
+
+        def point(frame):
+            if not frame:
+                return None
+            return {"at": utc_stamp(frame.when), "offset_seconds": (frame.when - target).total_seconds(),
+                    "value": {key: frame.items[item_id][key] for key in COUNTS},
+                    "delta": difference(frame.items[item_id], event["baseline"]) if before else None}
+
+        event["checkpoints"][name] = {"target": utc_stamp(target), "before": point(preceding),
+                                      "at_or_after": point(following)}
+        match = following if following and following.when <= target + REFERENCE_TOLERANCE else None
         if match and (before or event["type"] == "Release"):
             event["windows"][name] = {
-                "at": utc_stamp(match.when),
+                "at": utc_stamp(match.when), "offset_seconds": (match.when - target).total_seconds(),
                 "value": {key: match.items[item_id][key] for key in COUNTS},
                 "delta": difference(match.items[item_id], event["baseline"]) if before else None,
             }
+
+
+def checkpoint_text(point, text):
+    if not point or not point.get("offset_seconds"):
+        return text
+    return f"{text} (+{point['offset_seconds'] / 60:.1f} min late)"
 
 
 def highlights(frames, rows, previous, names):
@@ -325,7 +363,7 @@ def highlights(frames, rows, previous, names):
                                 ("subscriber_losses", "subscribers", -1)):
         entries = [(names[item_id], delta[metric]) for item_id, delta in deltas.items()
                    if delta[metric] * sign > 0]
-        output[label] = sorted(entries, key=lambda pair: pair[1] * sign, reverse=True)[:3]
+        output[label] = sorted(entries, key=lambda pair: pair[1] * sign, reverse=True)
     peaks = {}
     for frame in frames[:-1]:
         for item_id, row in frame.items.items():
@@ -369,6 +407,7 @@ def build_report(data):
         "collection_run_id": latest.get("collection_run_id"), "count": len(rows),
         "discovery": latest.get("discovery"), "rows": rows, "totals": totals,
         "conversion_bands": summarize_conversion_bands(rows),
+        "nearest": nearest_comparisons(frames, first, changes),
         "changes": changes, "reported_history": reported, "milestones": milestones(frames, names),
         "highlights": highlights(frames, rows, previous, names),
         "events": [{**event, "name": names[event["id"]]} for event in events if event["id"] in active_ids],
@@ -481,22 +520,49 @@ def verify_snapshot_bundle(root, now_utc=None):
         repack_latest = lines[-1] if lines else None
     else:
         lines = []
-    if combined:
+    if not combined:
+        errors.append("Missing combined summary")
+    if not repack_latest:
+        errors.append("Missing repack history")
+    if combined and repack_latest:
+        for field in ("collection_run_id", "collection_slot"):
+            if not latest_verified.get(field) or any(record.get(field) != latest_verified[field]
+                                                     for record in (combined, repack_latest)):
+                errors.append(f"Workshop pair has mismatched {field}")
+        direct_rows = latest_verified["items"]
+        packs = repack_latest["packs"]
+        for section, rows in (("direct", direct_rows), ("indirect", packs),
+                              ("deduplicated_combined", direct_rows + packs)):
+            group = combined.get(section, {})
+            totals = sums(rows)
+            if group.get("listing_count") != len(rows) or any(
+                    group.get("totals", {}).get(key) != totals[key] for key in COUNTS):
+                errors.append(f"Invalid {section} counts or totals")
+        if summary and any(difference(row, frames[-1].items[row["id"]]) != dict.fromkeys(COUNTS, 0)
+                           for row in summary.get("rows", []) if row.get("id") in frames[-1].items):
+            errors.append("Summary row differs from verified history")
         if combined.get("direct", {}).get("collected_at") != latest_verified.get("collected_at"):
             errors.append("reports/combined.json direct timestamp disagrees with data/latest.json")
-        if combined.get("collection_run_id") != latest_verified.get("collection_run_id"):
-            errors.append("reports/combined.json collection_run_id disagrees with data/latest.json")
-        if repack_latest:
-            if combined.get("indirect", {}).get("collected_at") != repack_latest.get("collected_at"):
-                errors.append("reports/combined.json indirect timestamp disagrees with repack_history.jsonl")
-            pack_ids = [row.get("id") for row in repack_latest.get("packs", [])]
-            if len(pack_ids) != len(set(pack_ids)):
-                errors.append("Duplicate repack IDs in repack_history.jsonl")
-            if set(pack_ids) & set(latest_ids):
-                errors.append("Repack IDs overlap with original Workshop IDs")
-            pack_sums = sums(repack_latest.get("packs", []))
-            if any(pack_sums[k] != combined.get("indirect", {}).get("totals", {}).get(k) for k in COUNTS):
-                errors.append("reports/combined.json indirect totals disagree with repack row sums")
+        if combined.get("indirect", {}).get("collected_at") != repack_latest.get("collected_at"):
+            errors.append("reports/combined.json indirect timestamp disagrees with repack_history.jsonl")
+        pack_ids = [row.get("id") for row in packs]
+        if len(pack_ids) != len(set(pack_ids)) or any(not valid_id(str(i)) for i in pack_ids):
+            errors.append("Invalid or duplicate repack IDs in repack_history.jsonl")
+        if set(pack_ids) & set(latest_ids):
+            errors.append("Repack IDs overlap with original Workshop IDs")
+
+    repack_delta = None
+    previous = (summary or {}).get("changes", {}).get("previous")
+    if previous and repack_latest:
+        reference = timestamp(previous["reference_at"])
+        with (data / "history.jsonl").open(encoding="utf8") as source:
+            prior = next((r for r in (json.loads(line) for line in source if line.strip())
+                          if timestamp(r["collected_at"]) == reference), None)
+        if prior and prior.get("collection_run_id"):
+            paired = next((r for r in reversed(lines[:-1]) if r.get("collection_run_id") == prior["collection_run_id"]
+                           and r.get("collection_slot") == prior.get("collection_slot")), None)
+            if paired:
+                repack_delta = difference(sums(repack_latest["packs"]), sums(paired["packs"]))["subscribers"]
 
     # Independent server validation (must NOT require direct timestamp == server timestamp).
     server_latest = _read_optional_json(data / "servers" / "latest.json")
@@ -521,11 +587,14 @@ def verify_snapshot_bundle(root, now_utc=None):
             if server_summary and server_summary.get("collection_run_id") != server_latest.get("collection_run_id"):
                 warnings.append("servers_summary.json run ID differs from data/servers/latest.json")
         except (KeyError, ValueError, TypeError) as exc:
-            errors.append(f"Invalid server snapshot timestamp: {exc}")
+            warnings.append(f"Invalid server snapshot timestamp: {exc}")
+            server_latest = None
     else:
         warnings.append("Server inventory snapshot unavailable")
 
     direct_until = timestamp(summary["fresh_until"]) if summary and summary.get("fresh_until") else frames[-1].when + FRESH_FOR
+    if repack_latest:
+        direct_until = min(direct_until, timestamp(repack_latest["collected_at"]) + FRESH_FOR)
     direct_stale = now_utc > direct_until
 
     candidates = _read_optional_json(data / "repack_candidates.json")
@@ -543,6 +612,7 @@ def verify_snapshot_bundle(root, now_utc=None):
         "combined": combined,
         "repack_latest": repack_latest,
         "repack_history": lines,
+        "repack_delta": repack_delta,
         "repack_registry": repack_registry,
         "server_latest": server_latest,
         "server_summary": server_summary,
