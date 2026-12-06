@@ -3,12 +3,12 @@
   "dataset_status": "fresh_direct_older_server",
   "dataset_label": "Fresh direct/repack with older valid server snapshot (<4h)",
   "workflow_status": "in_progress",
-  "workflow_detail": "Run 47703278443 was generating this report. Its final conclusion was pending at render time",
+  "workflow_detail": "Run 47710427659 was generating this report. Its final conclusion was pending at render time",
   "no_new_snapshot": false,
   "direct_stale": false,
   "server_stale": false,
   "server_older_than_direct": true,
-  "checked_at": "2026-12-06T21:20:48.888534Z",
+  "checked_at": "2026-12-06T22:29:59.913016Z",
   "decision": {
     "send": false,
     "render": true,
@@ -16,6 +16,6 @@
     "slot_id": null,
     "reason": "outside_scheduled_window",
     "triggers": [],
-    "baseline_source": "verified_12h (2026-12-06T08:06:18.963087Z)"
+    "baseline_source": "verified_12h (2026-12-06T08:56:10.041057Z)"
   }
 }
