@@ -3,21 +3,21 @@
   "dataset_status": "fresh_all",
   "dataset_label": "Fresh direct, repack, and server snapshots",
   "workflow_status": "in_progress",
-  "workflow_detail": "Run 47670273297 was generating this report. Its final conclusion was pending at render time",
+  "workflow_detail": "Run 47687743465 was generating this report. Its final conclusion was pending at render time",
   "no_new_snapshot": false,
   "direct_stale": false,
   "server_stale": false,
   "server_older_than_direct": false,
-  "checked_at": "2026-12-06T16:00:07.525137Z",
+  "checked_at": "2026-12-06T18:51:04.301627Z",
   "decision": {
     "send": true,
     "render": true,
     "mode": "full_report",
-    "slot_id": "2026-12-06T10:00-NST",
+    "slot_id": null,
     "reason": "manual_dispatch_always_reports",
     "triggers": [
       "manual_dispatch"
     ],
-    "baseline_source": "nearest_earlier (2026-12-05T23:59:16.383615Z, ~16.0h)"
+    "baseline_source": "nearest_earlier (2026-12-06T08:06:18.963087Z, ~10.7h)"
   }
 }
