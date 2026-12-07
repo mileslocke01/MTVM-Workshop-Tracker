@@ -1,9 +1,9 @@
 # MTVM Workshop Growth
 
-**Collected Dec 07, 2026 06:04:59 AM NST** · Steam Workshop API · Run `47791408636`
+**Collected Dec 07, 2026 06:23:43 AM NST** · Steam Workshop API · Run `47794584167`
 
-Treat direct/repack snapshot as stale after **Dec 07, 2026 08:04:59 AM NST** (UTC `2026-12-07T11:34:59.687737Z`).
-**Pipeline status** · `fresh_all` — Fresh direct, repack, and server snapshots
+Treat direct/repack snapshot as stale after **Dec 07, 2026 08:23:43 AM NST** (UTC `2026-12-07T11:53:43.732441Z`).
+**Pipeline status** · `fresh_direct_older_server` — Fresh direct/repack with older valid server snapshot (<4h)
 
 
 ## 1. Overview
@@ -13,15 +13,15 @@ Treat direct/repack snapshot as stale after **Dec 07, 2026 08:04:59 AM NST** (UT
 | Metric | Current | vs Previous | Scope |
 |---|---:|---:|---|
 | Direct subscriptions | 451 | 0 | 14 original listings |
-| Unique item visitors | 1,402 | +1 | Sum across items (people may overlap) |
+| Unique item visitors | 1,402 | 0 | Sum across items (people may overlap) |
 | Favorites | 83 | 0 | Sum across items |
 | Conversion ratio | 32.2% | +0.0 pp | Subscriptions ÷ cumulative visitors |
-| Confirmed repack subscriptions | 417 | 0 | 7 verified third-party packs |
-| Combined subscriptions | 868 | 0 | 21 deduplicated IDs |
+| Confirmed repack subscriptions | 418 | +1 | 7 verified third-party packs |
+| Combined subscriptions | 869 | +1 | 21 deduplicated IDs |
 
 ## 2. Original mod statistics
 
-Sorted by cumulative unique item visitors descending. Deltas compare against Dec 07, 2026 05:23:47 AM NST. Ratios below `30` visitors are flagged as small samples.
+Sorted by cumulative unique item visitors descending. Deltas compare against Dec 07, 2026 06:04:59 AM NST. Ratios below `30` visitors are flagged as small samples.
 
 | Mod | Visitors | Subscribers | Favorites | Conversion |
 |---|---:|---:|---:|---:|
@@ -34,12 +34,12 @@ Sorted by cumulative unique item visitors descending. Deltas compare against Dec
 | [308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 103 | 49 | 6 | 47.6% |
 | [Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 74 | 35 | 5 | 47.3% |
 | [ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 68 | 18 | 6 | 26.5% |
-| [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 68 (+1) | 8 | 4 | 11.8% |
+| [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 68 | 8 | 4 | 11.8% |
 | [300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 66 | 36 | 5 | 54.5% |
 | [7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 63 | 17 | 7 | 27.0% |
 | [3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 61 | 13 | 4 | 21.3% |
 | [Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) · <30 visitors | 23 | 8 | 2 | 34.8% |
-| **Combined · 14 mods** | **1,402 (+1)** | **451** | **83** | **32.2%** |
+| **Combined · 14 mods** | **1,402** | **451** | **83** | **32.2%** |
 
 ## 3. Conversion bands
 
@@ -62,7 +62,7 @@ Comparison baseline for delivery gating: `verified_12h (2026-12-06T20:53:26.1444
 
 | Window | Reference in Newfoundland | Net growth | Existing mods | Opening counts from new mods | Later growth of new mods |
 |---|---|---|---|---|---|
-| Previous collection | Dec 07, 2026 05:23 AM NST | 0 / +1 / 0 | 0 / +1 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Previous collection | Dec 07, 2026 06:04 AM NST | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
 | Last 24 hours | Dec 06, 2026 05:26 AM NST | +33 / +32 / 0 | +33 / +32 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
 | Last 7 days | Insufficient history | — | — | — | — |
 | Last 30 days | Insufficient history | — | — | — | — |
@@ -82,7 +82,7 @@ Comparison baseline for delivery gating: `verified_12h (2026-12-06T20:53:26.1444
 | 308 | 0 / 0 / 0 | +2 / +1 / 0 | — | — | +13 / +18 / +2 |
 | Ammo | 0 / 0 / 0 | +4 / +1 / 0 | — | — | +10 / +18 / +2 |
 | ULR Scopes | 0 / 0 / 0 | +1 / 0 / 0 | — | — | New |
-| Scaled Ragdolls | 0 / +1 / 0 | +3 / +18 / 0 | — | — | New |
+| Scaled Ragdolls | 0 / 0 / 0 | +3 / +18 / 0 | — | — | New |
 | 300PRC | 0 / 0 / 0 | +2 / 0 / 0 | — | — | +13 / +17 / +2 |
 | 7.82 Warbird | 0 / 0 / 0 | +2 / +7 / 0 | — | — | New |
 | 3006 | 0 / 0 / 0 | +2 / 0 / 0 | — | — | +7 / +36 / +3 |
@@ -94,7 +94,7 @@ Comparison baseline for delivery gating: `verified_12h (2026-12-06T20:53:26.1444
 
 ### Growth since Nov 23, 2026 morning
 
-Baseline supplied by the author. The latest column uses the Dec 07, 2026 06:04:59 AM NST tracker snapshot.
+Baseline supplied by the author. The latest column uses the Dec 07, 2026 06:23:43 AM NST tracker snapshot.
 
 | Metric | Reported baseline | Latest | Net change | Growth |
 |---|---:|---:|---:|---:|
@@ -139,13 +139,13 @@ Subscriber growth came from **+236 on existing mods (73.1%)** and **+87 on new r
 
 ## 6. Confirmed repacks
 
-**Confirmed repacks retrieved** · Dec 07, 2026 06:04:59 AM NST · **417 pack subscriptions** across **7 verified packs** (strictly separated from direct subscriptions and unverified candidates).
+**Confirmed repacks retrieved** · Dec 07, 2026 06:23:43 AM NST · **418 pack subscriptions** across **7 verified packs** (strictly separated from direct subscriptions and unverified candidates).
 
 | Workshop pack | MTVM mods covered | Subscribers | Visitors | Favorites |
 |---|---|---:|---:|---:|
 | [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | 50, 408 | 298 | 108 | 0 |
 | [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | 50, 408, 308, Attachments, Ammo, Bevs | 47 | 32 | 1 |
-| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | 50 | 43 | 2 | 0 |
+| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | 50 | 44 | 2 | 0 |
 | [E5](https://steamcommunity.com/sharedfiles/filedetails/?id=3838704760) | 50, 408, 308, Attachments, Ammo, 338, 300PRC, 3006, 300WM | 15 | 77 | 1 |
 | [COB_WeaponPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3843754734) | 408 | 9 | 22 | 0 |
 | [YNS_Nasdara_v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3833235363) | 308, Attachments | 5 | 9 | 0 |
@@ -155,7 +155,7 @@ Subscriber growth came from **+236 on existing mods (73.1%)** and **+87 on new r
 
 ## 7. Server adoption (independently timestamped)
 
-**Server snapshot collected** · Dec 07, 2026 06:06:40 AM NST · **Fresh until** Dec 07, 2026 10:06:40 AM NST · Status: **Fresh (<4h)**
+**Server snapshot collected** · Dec 07, 2026 06:06:40 AM NST · **Fresh until** Dec 07, 2026 10:06:40 AM NST · Status: **Fresh (<4h · older than Workshop snapshot)**
 
 ![Server adoption](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/server_adoption.svg)
 
@@ -165,7 +165,7 @@ Subscriber growth came from **+236 on existing mods (73.1%)** and **+87 on new r
 
 ## 8. Collection adoption (Tracker D)
 
-**Collections retrieved** · Dec 07, 2026 06:05:00 AM NST · Provider status: `ok` (tracked separately from repacks and subscription totals).
+**Collections retrieved** · Dec 07, 2026 06:23:44 AM NST · Provider status: `ok` (tracked separately from repacks and subscription totals).
 
 | Collection | Status / Source | Items | Matched MTVM mods |
 |---|---|---:|---|
@@ -310,7 +310,7 @@ Subscriber growth came from **+236 on existing mods (73.1%)** and **+87 on new r
 ## 11. Performance highlights
 
 - **Biggest subscriber gains** · None in latest collection.
-- **Biggest visitor gains** · Scaled Ragdolls +1.
+- **Biggest visitor gains** · None in latest collection.
 - **Subscriber losses** · None in latest collection.
 - **New all-time subscriber peaks** · None in latest collection.
 - **Highest ratios on 30+ visitors** · 300PRC 54.5%, 308 47.6%, Ammo 47.3%.
@@ -320,8 +320,8 @@ Subscriber growth came from **+236 on existing mods (73.1%)** and **+87 on new r
 ## 12. Coverage & verification status
 
 - **Identity & scope verified**: SteamID64 `76561198255759143`, DayZ AppID `221100`, unique IDs (`14` direct + `7` repacks), row sums verified (`True`).
-- **Run classification**: `fresh_all` (`workflow=in_progress`, `dataset=fresh_all`). Detail: Run 47791408636 was generating this report. Its final conclusion was pending at render time.
-- **Delivery rule evaluation**: mode=`full_report`, send=`True`, reason=`manual_dispatch_always_reports`, baseline=`verified_12h (2026-12-06T20:53:26.144494Z)`.
+- **Run classification**: `fresh_direct_older_server` (`workflow=in_progress`, `dataset=fresh_direct_older_server`). Detail: Run 47794584167 was generating this report. Its final conclusion was pending at render time.
+- **Delivery rule evaluation**: mode=`scheduled`, send=`False`, reason=`outside_scheduled_window`, baseline=`verified_12h (2026-12-06T20:53:26.144494Z)`.
 - **Candidate queue (`repack_candidates.json`) provider**: `ok` (7 candidates, excluded from totals).
 - **Collection tracker (`collections.json`) provider**: `ok` (1 tracked collections, excluded from totals).
 

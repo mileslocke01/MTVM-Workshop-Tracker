@@ -1,16 +1,16 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · December 07, 2026 at 06:04:59 NST
+**Originals retrieved** · December 07, 2026 at 06:23:43 NST
 
-**Repacks retrieved** · December 07, 2026 at 06:04:59 NST
+**Repacks retrieved** · December 07, 2026 at 06:23:43 NST
 
-Treat this report as stale after December 07, 2026 at 08:04:59 NST.
+Treat this report as stale after December 07, 2026 at 08:23:43 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
 | Original listings | 14 | 451 | 1,402 | 83 |
-| Confirmed repacks | 7 | 417 | 251 | 2 |
-| All unique listings | 21 | 868 | 1,653 | 85 |
+| Confirmed repacks | 7 | 418 | 251 | 2 |
+| All unique listings | 21 | 869 | 1,653 | 85 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -21,7 +21,7 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 55 | 4 | 67 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 34 | 5 | 369 |
 | [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 23 | 2 | 15 |
-| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 37 | 5 | 403 |
+| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 37 | 5 | 404 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 49 | 4 | 67 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 35 | 3 | 62 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 18 | 0 | 0 |
