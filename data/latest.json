@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-07T09:53:43.732441Z",
-  "collected_at_local": "2026-12-07T06:23:43.732441-03:30",
+  "collected_at": "2026-12-07T14:19:01.251584Z",
+  "collected_at_local": "2026-12-07T10:49:01.251584-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
-  "collection_slot": "2026-12-07T09:45:00Z",
+  "collection_slot": "2026-12-07T13:45:00Z",
   "collection_trigger": "schedule",
-  "collection_run_id": "47794584167",
+  "collection_run_id": "47840394023",
   "discovery": {
     "status": "ok",
     "listed_items": 14,
@@ -227,7 +227,7 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "7d": null,
@@ -284,12 +284,12 @@
         "Mechanics",
         "Mod"
       ],
-      "subscribers": 35,
+      "subscribers": 37,
       "visitors": 74,
       "favorites": 5,
-      "conversion_pct": 47.3,
-      "subscriber_peak": 35,
-      "delta_subscribers": 0,
+      "conversion_pct": 50.0,
+      "subscriber_peak": 37,
+      "delta_subscribers": 2,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
@@ -298,7 +298,7 @@
       "steam_updated_at": "2026-11-25T02:58:26Z",
       "changes": {
         "24h": {
-          "subscribers": 4,
+          "subscribers": 6,
           "visitors": 1,
           "favorites": 0
         },
@@ -309,6 +309,43 @@
         "subscribers": 25,
         "visitors": 56,
         "favorites": 3
+      }
+    },
+    {
+      "name": "MTVM - Scaled Ragdolls",
+      "id": "3850086943",
+      "title": "MTVM - Scaled Ragdolls",
+      "tags": [
+        "Animation",
+        "Character",
+        "Mechanics",
+        "Mod"
+      ],
+      "subscribers": 8,
+      "visitors": 69,
+      "favorites": 4,
+      "conversion_pct": 11.6,
+      "subscriber_peak": 8,
+      "delta_subscribers": 0,
+      "delta_visitors": 1,
+      "delta_favorites": 0,
+      "first_seen_at": "2026-12-03T13:33:47.720356Z",
+      "is_new": false,
+      "published_at": "2026-12-03T13:29:11Z",
+      "steam_updated_at": "2026-12-03T13:32:28Z",
+      "changes": {
+        "24h": {
+          "subscribers": 3,
+          "visitors": 16,
+          "favorites": 0
+        },
+        "7d": null,
+        "30d": null
+      },
+      "initial_counts": {
+        "subscribers": 0,
+        "visitors": 1,
+        "favorites": 0
       }
     },
     {
@@ -346,43 +383,6 @@
         "subscribers": 1,
         "visitors": 1,
         "favorites": 1
-      }
-    },
-    {
-      "name": "MTVM - Scaled Ragdolls",
-      "id": "3850086943",
-      "title": "MTVM - Scaled Ragdolls",
-      "tags": [
-        "Animation",
-        "Character",
-        "Mechanics",
-        "Mod"
-      ],
-      "subscribers": 8,
-      "visitors": 68,
-      "favorites": 4,
-      "conversion_pct": 11.8,
-      "subscriber_peak": 8,
-      "delta_subscribers": 0,
-      "delta_visitors": 0,
-      "delta_favorites": 0,
-      "first_seen_at": "2026-12-03T13:33:47.720356Z",
-      "is_new": false,
-      "published_at": "2026-12-03T13:29:11Z",
-      "steam_updated_at": "2026-12-03T13:32:28Z",
-      "changes": {
-        "24h": {
-          "subscribers": 3,
-          "visitors": 18,
-          "favorites": 0
-        },
-        "7d": null,
-        "30d": null
-      },
-      "initial_counts": {
-        "subscribers": 0,
-        "visitors": 1,
-        "favorites": 0
       }
     },
     {
@@ -447,7 +447,7 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 7,
+          "visitors": 6,
           "favorites": 0
         },
         "7d": null,
@@ -533,25 +533,25 @@
     }
   ],
   "totals": {
-    "subscribers": 451,
-    "visitors": 1402,
+    "subscribers": 453,
+    "visitors": 1403,
     "favorites": 83,
-    "conversion_pct": 32.2
+    "conversion_pct": 32.3
   },
   "goals": {
     "individual_target": 100,
     "leading_mod": "BRP",
     "individual_current": 69,
     "combined_target": 1000,
-    "combined_current": 451
+    "combined_current": 453
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-07T09:34:59.687737Z",
+      "reference_collected_at": "2026-12-07T09:53:43.732441Z",
       "comparable_items": 14,
       "comparable_delta": {
-        "subscribers": 0,
-        "visitors": 0,
+        "subscribers": 2,
+        "visitors": 1,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -566,17 +566,17 @@
         "favorites": 0
       },
       "total_delta": {
-        "subscribers": 0,
-        "visitors": 0,
+        "subscribers": 2,
+        "visitors": 1,
         "favorites": 0
       }
     },
     "24h": {
-      "reference_collected_at": "2026-12-06T08:56:10.041057Z",
+      "reference_collected_at": "2026-12-06T12:41:53.785950Z",
       "comparable_items": 14,
       "comparable_delta": {
-        "subscribers": 33,
-        "visitors": 32,
+        "subscribers": 35,
+        "visitors": 28,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -591,8 +591,8 @@
         "favorites": 0
       },
       "total_delta": {
-        "subscribers": 33,
-        "visitors": 32,
+        "subscribers": 35,
+        "visitors": 28,
         "favorites": 0
       }
     },
@@ -647,26 +647,26 @@
     "portfolio": {
       "300": {
         "target": 300,
-        "current": 451,
+        "current": 453,
         "remaining": 0,
         "completion_pct": 100.0,
-        "peak": 451,
+        "peak": 453,
         "ever_reached": true
       },
       "500": {
         "target": 500,
-        "current": 451,
-        "remaining": 49,
-        "completion_pct": 90.2,
-        "peak": 451,
+        "current": 453,
+        "remaining": 47,
+        "completion_pct": 90.6,
+        "peak": 453,
         "ever_reached": false
       },
       "1000": {
         "target": 1000,
-        "current": 451,
-        "remaining": 549,
-        "completion_pct": 45.1,
-        "peak": 451,
+        "current": 453,
+        "remaining": 547,
+        "completion_pct": 45.3,
+        "peak": 453,
         "ever_reached": false
       }
     }

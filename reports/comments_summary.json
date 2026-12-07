@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-07T08:56:26.667639Z",
-  "run_id": "47784586706",
+  "attempted_at": "2026-12-07T14:21:26.226151Z",
+  "run_id": "47840394023",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
@@ -11,15 +11,14 @@
     "3842661346: No verified public thread",
     "3843276988: No verified public thread",
     "3847135921: No verified public thread",
-    "3850086943: HTTP Error 429: Too Many Requests",
-    "3843872999: Public scan budget exhausted",
-    "3848417110: Public scan budget exhausted",
+    "3843872999: No verified public thread",
+    "3848417110: HTTP Error 429: Too Many Requests",
     "3845419090: Public scan budget exhausted",
     "3846225397: Public scan budget exhausted",
     "3842888540: Public scan budget exhausted"
   ],
-  "collected_at": "2026-12-07T08:56:33.839284Z",
-  "fresh_until": "2026-12-07T11:56:33.839284Z",
+  "collected_at": "2026-12-07T14:21:39.800898Z",
+  "fresh_until": "2026-12-07T17:21:39.800898Z",
   "items": {
     "3818579618": {
       "title": "Budget Rifle Pack - 1.30.6",
@@ -53,12 +52,12 @@
       "title": "MTVM - Ammo",
       "collection": false
     },
-    "3847135921": {
-      "title": "MTVM - ULR Scopes",
-      "collection": false
-    },
     "3850086943": {
       "title": "MTVM - Scaled Ragdolls",
+      "collection": false
+    },
+    "3847135921": {
+      "title": "MTVM - ULR Scopes",
       "collection": false
     },
     "3843872999": {
@@ -86,16 +85,23 @@
     {
       "id": "3843587482",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
-      "retrieved_at": "2026-12-07T08:56:30.988727Z",
+      "retrieved_at": "2026-12-07T14:21:30.248281Z",
       "scope": "visible item page",
       "visible": 2
     },
     {
       "id": "3842450523",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
-      "retrieved_at": "2026-12-07T08:56:33.839284Z",
+      "retrieved_at": "2026-12-07T14:21:32.938438Z",
       "scope": "visible item page",
       "visible": 7
+    },
+    {
+      "id": "3850086943",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943&l=english",
+      "retrieved_at": "2026-12-07T14:21:39.800898Z",
+      "scope": "visible item page",
+      "visible": 1
     }
   ],
   "comments": [
@@ -111,7 +117,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:37.284093Z",
-      "last_observed": "2026-12-07T08:56:30.988727Z",
+      "last_observed": "2026-12-07T14:21:30.248281Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -127,7 +133,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:37.284093Z",
-      "last_observed": "2026-12-07T08:56:30.988727Z",
+      "last_observed": "2026-12-07T14:21:30.248281Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -143,7 +149,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "compatibility question",
       "first_observed": "2026-12-07T01:33:56.740752Z",
-      "last_observed": "2026-12-07T08:56:33.839284Z",
+      "last_observed": "2026-12-07T14:21:32.938438Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -159,7 +165,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-07T08:56:33.839284Z",
+      "last_observed": "2026-12-07T14:21:32.938438Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -175,7 +181,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-07T08:56:33.839284Z",
+      "last_observed": "2026-12-07T14:21:32.938438Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -191,7 +197,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-07T08:56:33.839284Z",
+      "last_observed": "2026-12-07T14:21:32.938438Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -207,7 +213,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-07T08:56:33.839284Z",
+      "last_observed": "2026-12-07T14:21:32.938438Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -223,7 +229,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-07T08:56:33.839284Z",
+      "last_observed": "2026-12-07T14:21:32.938438Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -239,9 +245,25 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-07T08:56:33.839284Z",
+      "last_observed": "2026-12-07T14:21:32.938438Z",
       "developer_reply": false,
       "possible_unanswered": true
+    },
+    {
+      "comment_id": "574934148152898238",
+      "author": "dayzadminredapple",
+      "text": "Hi MTVM, looks like all of your Products Promising.. Best Regards",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-05T11:16:48Z",
+      "workshop_id": "3850086943",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-07T01:34:06.971792Z",
+      "last_observed": "2026-12-07T14:21:39.800898Z",
+      "developer_reply": false,
+      "possible_unanswered": false
     }
   ],
   "changes": []
