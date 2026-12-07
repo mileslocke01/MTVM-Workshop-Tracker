@@ -1,12 +1,12 @@
 # MTVM Workshop
 
-**Dec 07, 2026 05:23:47 AM NST** · [Run #91](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/runs/47784586706) · schedule · **Fresh** · Validated
+**Dec 07, 2026 06:04:59 AM NST** · [Run #92](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/runs/47791408636) · workflow_dispatch · **Fresh** · Validated
 
 | Direct | Repack | Combined | Item visitors | Favorites | Conversion |
 |---:|---:|---:|---:|---:|---:|
-| 451 (+0) | 417 (+1) | 868 (+1) | 1,401 (+2) | 83 (+0) | 32.2% (+0.0 pp) |
+| 451 (+0) | 417 (+0) | 868 (+0) | 1,402 (+1) | 83 (+0) | 32.2% (+0.0 pp) |
 
-14 originals · 7 packs · Changes since Dec 06, 2026 11:25:57 PM NST. People can overlap across listings. Conversion divides current direct subscriptions by cumulative item visitors.
+14 originals · 7 packs · Changes since Dec 07, 2026 05:23:47 AM NST. People can overlap across listings. Conversion divides current direct subscriptions by cumulative item visitors.
 
 ## 1. Portfolio
 
@@ -21,7 +21,7 @@
 | [308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 103 (+0) | 49 (+0) | 6 (+0) | 47.6% | 67 |
 | [Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 74 (+0) | 35 (+0) | 5 (+0) | 47.3% | 62 |
 | [ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 68 (+0) | 18 (+0) | 6 (+0) | 26.5% | 0 |
-| [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 67 (+2) | 8 (+0) | 4 (+0) | 11.9% | 0 |
+| [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 68 (+1) | 8 (+0) | 4 (+0) | 11.8% | 0 |
 | [300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 66 (+0) | 36 (+0) | 5 (+0) | 54.5% | 15 |
 | [7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 63 (+0) | 17 (+0) | 7 (+0) | 27.0% | 0 |
 | [3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 61 (+0) | 13 (+0) | 4 (+0) | 21.3% | 15 |
@@ -31,24 +31,21 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/d8fbfe5243590b92dfa4c9ce6c34abf52185e0e5/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
-| Previous | 5:57:51 | +0 | +0 | +0 | +2 | +0 |
-| 12h | 12:00:22 | +19 | +19 | +0 | +8 | +0 |
-| 24h | 1 day, 0:47:29 | +33 | +33 | +0 | +46 | +1 |
-| 7d · nearest | 6 days, 22:02:01 | +138 | +113 | +25 | +396 | +34 |
-| 30d · nearest | 9 days, 18:52:48 | +178 | +135 | +43 | +557 | +43 |
-| Tracker lifetime | 9 days, 18:52:48 | +178 | +135 | +43 | +557 | +43 |
-| Author baseline | 2026-11-23 morning | +323 | 236 | 87 | +872 | +55 |
+| Previous | 0:41:12 | +0 | +0 | +0 | +1 | +0 |
+| 12h | 12:41:34 | +19 | +19 | +0 | +9 | +0 |
+| 24h | 1 day, 0:38:50 | +33 | +33 | +0 | +32 | +0 |
+| 7d · nearest | 6 days, 22:43:13 | +138 | +113 | +25 | +397 | +34 |
+| 30d · nearest | 9 days, 19:34:00 | +178 | +135 | +43 | +558 | +43 |
+| Tracker lifetime | 9 days, 19:34:00 | +178 | +135 | +43 | +558 | +43 |
+| Author baseline | 2026-11-23 morning | +323 | 236 | 87 | +873 | +55 |
 
 ## 3. Releases, updates and visibility
 
-- 7.82 Warbird · Release Nov 29, 2026 11:35 PM NST · 7d · 5:48:48 late · 17 (—) subs
-- MTVM - Scaled Ragdolls · Animation · Most Popular (One Week) · 33 → #35
-- MTVM - Scaled Ragdolls · Character · Most Popular (One Week) · 41 → #42
-- MTVM - 338 · Weapon · Most Popular (One Week) · 44 → #45
+No new verified events this collection.
 
 ## 4. Distribution and adoption
 
@@ -64,8 +61,8 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 7 unconfirmed candidates excluded · Collections · AGN Dayz, MTVM Suite
 
-**26 known servers** · 18 direct · 8 indirect · 20 matched in scan · 6 historical. Reported population 13 / 791. Coverage is partial.
-Population across 8 changed servers · +8
+**26 known servers** · 18 direct · 8 indirect · 21 matched in scan · 5 historical. Reported population 8 / 811. Coverage is partial.
+Population across 5 changed servers · -6
 
 ## 5. Milestones and tracker health
 
@@ -73,16 +70,16 @@ Population across 8 changed servers · +8
 - Direct · 451/500 · 90.2% · 49 remaining
 - Direct · 451/1000 · 45.1% · 549 remaining
 
-Workflow · in_progress at render time · Last completed #90 success
+Workflow · in_progress at render time · Last completed #91 success
 
-- Workshop expires Dec 07, 2026 07:23:47 AM NST
-- Server scan · Dec 07, 2026 05:25:33 AM NST · fresh
+- Workshop expires Dec 07, 2026 08:04:59 AM NST
+- Server scan · Dec 07, 2026 06:06:40 AM NST · fresh
 - DayZMetrics · partial 3839315696: HTTP Error 404: Not Found
 - DayZ Beans · public_lookup_only
 - DZSA Launcher · partial
-- Candidates · ok · Dec 07, 2026 05:23:47 AM NST
-- Collections · ok · Dec 07, 2026 05:23:48 AM NST
-- Rankings · partial  · 0:00:41 · Tag Review trend page 1: Missing Workshop tag
-- Comments · partial  · 0:00:17 · 3818579618: No verified public thread
+- Candidates · ok · Dec 07, 2026 06:04:59 AM NST
+- Collections · ok · Dec 07, 2026 06:05:00 AM NST
+- Rankings · partial  · 0:00:17 · Tag Review trend page 1: Missing Workshop tag
+- Comments · partial  · 0:41:02 · 3818579618: No verified public thread
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/d8fbfe5243590b92dfa4c9ce6c34abf52185e0e5/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/d8fbfe5243590b92dfa4c9ce6c34abf52185e0e5/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/d8fbfe5243590b92dfa4c9ce6c34abf52185e0e5/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)

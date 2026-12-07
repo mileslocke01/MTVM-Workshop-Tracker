@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-07T08:53:47.664945Z",
-  "collected_at_local": "2026-12-07T05:23:47.664945-03:30",
+  "collected_at": "2026-12-07T09:34:59.687737Z",
+  "collected_at_local": "2026-12-07T06:04:59.687737-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
   "collection_slot": "2026-12-07T08:45:00Z",
-  "collection_trigger": "schedule",
-  "collection_run_id": "47784586706",
+  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "47791408636",
   "discovery": {
     "status": "ok",
     "listed_items": 14,
@@ -82,7 +82,7 @@
       "changes": {
         "24h": {
           "subscribers": 3,
-          "visitors": 2,
+          "visitors": 1,
           "favorites": 0
         },
         "7d": null,
@@ -118,7 +118,7 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "7d": null,
@@ -155,7 +155,7 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "7d": null,
@@ -191,7 +191,7 @@
       "changes": {
         "24h": {
           "subscribers": 4,
-          "visitors": 4,
+          "visitors": 2,
           "favorites": 0
         },
         "7d": null,
@@ -227,7 +227,7 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 2,
+          "visitors": 1,
           "favorites": 0
         },
         "7d": null,
@@ -263,7 +263,7 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 2,
+          "visitors": 1,
           "favorites": 0
         },
         "7d": null,
@@ -336,7 +336,7 @@
       "changes": {
         "24h": {
           "subscribers": 1,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "7d": null,
@@ -359,12 +359,12 @@
         "Mod"
       ],
       "subscribers": 8,
-      "visitors": 67,
+      "visitors": 68,
       "favorites": 4,
-      "conversion_pct": 11.9,
+      "conversion_pct": 11.8,
       "subscriber_peak": 8,
       "delta_subscribers": 0,
-      "delta_visitors": 2,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
       "is_new": false,
@@ -373,7 +373,7 @@
       "changes": {
         "24h": {
           "subscribers": 3,
-          "visitors": 19,
+          "visitors": 18,
           "favorites": 0
         },
         "7d": null,
@@ -410,7 +410,7 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "7d": null,
@@ -447,8 +447,8 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 9,
-          "favorites": 1
+          "visitors": 7,
+          "favorites": 0
         },
         "7d": null,
         "30d": null
@@ -483,7 +483,7 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "7d": null,
@@ -519,7 +519,7 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 1,
+          "visitors": 0,
           "favorites": 0
         },
         "7d": null,
@@ -534,7 +534,7 @@
   ],
   "totals": {
     "subscribers": 451,
-    "visitors": 1401,
+    "visitors": 1402,
     "favorites": 83,
     "conversion_pct": 32.2
   },
@@ -547,11 +547,11 @@
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-07T02:55:57.068750Z",
+      "reference_collected_at": "2026-12-07T08:53:47.664945Z",
       "comparable_items": 14,
       "comparable_delta": {
         "subscribers": 0,
-        "visitors": 2,
+        "visitors": 1,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -567,17 +567,17 @@
       },
       "total_delta": {
         "subscribers": 0,
-        "visitors": 2,
+        "visitors": 1,
         "favorites": 0
       }
     },
     "24h": {
-      "reference_collected_at": "2026-12-06T08:06:18.963087Z",
+      "reference_collected_at": "2026-12-06T08:56:10.041057Z",
       "comparable_items": 14,
       "comparable_delta": {
         "subscribers": 33,
-        "visitors": 46,
-        "favorites": 1
+        "visitors": 32,
+        "favorites": 0
       },
       "new_item_ids": [],
       "new_item_initial_counts": {
@@ -592,8 +592,8 @@
       },
       "total_delta": {
         "subscribers": 33,
-        "visitors": 46,
-        "favorites": 1
+        "visitors": 32,
+        "favorites": 0
       }
     },
     "7d": null,
