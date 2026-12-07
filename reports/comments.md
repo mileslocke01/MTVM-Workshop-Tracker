@@ -1,11 +1,11 @@
 # Public Workshop comments
 
-2026-12-06T20:43:49.753713Z
+2026-12-07T01:34:11.497628Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
 
-**0 new or edited comments**
+**1 new or edited comments**
 
 ## MTVM - 338
 
@@ -16,6 +16,9 @@ Developer replies require a verified creator identifier and an explicit parent c
   > Like for the mod, can I get a repackaging?
 
 ## MTVM - 408
+
+- [2026-12-06T21:17:57Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · mtvmiles · compatibility question, developer
+  > Yeah, having the optional compatibility pbos for SNAFU or RWB installed without the corresponding mods will bring issues. Thanks for sharing your fix.
 
 - [2026-12-06T19:10:37Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · Tesco Clubcard · other
   > fixed saaid issue, what is was is the file contains 2 sets of pbos, the main ones and the additional ones, as soonas i removed the additional ones it worked
@@ -49,6 +52,19 @@ Developer replies require a verified creator identifier and an explicit parent c
 - [2026-12-02T00:10:09Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english) · payoutrivals · repack request, possible unanswered
   > Hello! First of all, thank you for your work on this mod. I really appreciate the time and effort you put into creating it. I&#x27;m currently working on a DayZ server called \*\*REDPILL\*\*, and I would like to ask for your permission to repack your mod into our server pack so that our players can use it without having to subscribe to it separately. Would you be willing to grant us permission to do so? Also, if possible, could you share your Discord username or a Discord invitation link? It would be great to have a way to contact you directly in case we have any questions or need to discuss anything related to your mod. Thank you for your time, and keep up the great work! Best regards, REDPILL Server Team
 
+## MTVM - Scaled Ragdolls
+
+- [2026-12-05T11:16:48Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943&l=english) · dayzadminredapple · other
+  > Hi MTVM, looks like all of your Products Promising.. Best Regards
+
+## MTVM - Beverages
+
+- [2026-11-26T15:18:01Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397&l=english) · mtvmiles · feedback, developer
+  > Yes, you have my permission. Thanks for the support. :)
+
+- [2026-11-26T15:08:26Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397&l=english) · dayzadminredapple · repack request, possible unanswered
+  > Hello mtvmiles, you know that iam a fan of your Mods, so may i ask you if i can repack it also ? Best Regards
+
 - 3818579618: No verified public thread
 - 3842684301: No verified public thread
 - 3845419659: No verified public thread
@@ -58,6 +74,4 @@ Developer replies require a verified creator identifier and an explicit parent c
 - 3847135921: No verified public thread
 - 3843872999: No verified public thread
 - 3845419090: No verified public thread
-- 3850086943: HTTP Error 429: Too Many Requests
-- 3846225397: Public scan budget exhausted
-- 3842888540: Public scan budget exhausted
+- 3842888540: No verified public thread

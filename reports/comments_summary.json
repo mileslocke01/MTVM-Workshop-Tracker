@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-06T20:43:33.165541Z",
-  "run_id": "47699151159",
+  "attempted_at": "2026-12-07T01:33:49.208963Z",
+  "run_id": "47729538835",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
@@ -13,12 +13,10 @@
     "3847135921: No verified public thread",
     "3843872999: No verified public thread",
     "3845419090: No verified public thread",
-    "3850086943: HTTP Error 429: Too Many Requests",
-    "3846225397: Public scan budget exhausted",
-    "3842888540: Public scan budget exhausted"
+    "3842888540: No verified public thread"
   ],
-  "collected_at": "2026-12-06T20:43:49.753713Z",
-  "fresh_until": "2026-12-06T23:43:49.753713Z",
+  "collected_at": "2026-12-07T01:34:11.497628Z",
+  "fresh_until": "2026-12-07T04:34:11.497628Z",
   "items": {
     "3818579618": {
       "title": "Budget Rifle Pack - 1.30.6",
@@ -60,16 +58,16 @@
       "title": "MTVM - 300PRC",
       "collection": false
     },
+    "3850086943": {
+      "title": "MTVM - Scaled Ragdolls",
+      "collection": false
+    },
     "3848417110": {
       "title": "MTVM - 7.82 Warbird",
       "collection": false
     },
     "3845419090": {
       "title": "MTVM - 3006",
-      "collection": false
-    },
-    "3850086943": {
-      "title": "MTVM - Scaled Ragdolls",
       "collection": false
     },
     "3846225397": {
@@ -85,23 +83,37 @@
     {
       "id": "3843587482",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
-      "retrieved_at": "2026-12-06T20:43:37.284093Z",
+      "retrieved_at": "2026-12-07T01:33:53.709290Z",
       "scope": "visible item page",
       "visible": 2
     },
     {
       "id": "3842450523",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
-      "retrieved_at": "2026-12-06T20:43:40.168945Z",
+      "retrieved_at": "2026-12-07T01:33:56.740752Z",
       "scope": "visible item page",
-      "visible": 6
+      "visible": 7
+    },
+    {
+      "id": "3850086943",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943&l=english",
+      "retrieved_at": "2026-12-07T01:34:06.971792Z",
+      "scope": "visible item page",
+      "visible": 1
     },
     {
       "id": "3848417110",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
-      "retrieved_at": "2026-12-06T20:43:49.753713Z",
+      "retrieved_at": "2026-12-07T01:34:08.540148Z",
       "scope": "visible item page",
       "visible": 4
+    },
+    {
+      "id": "3846225397",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397&l=english",
+      "retrieved_at": "2026-12-07T01:34:11.497628Z",
+      "scope": "visible item page",
+      "visible": 2
     }
   ],
   "comments": [
@@ -117,7 +129,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:37.284093Z",
-      "last_observed": "2026-12-06T20:43:37.284093Z",
+      "last_observed": "2026-12-07T01:33:53.709290Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -133,9 +145,25 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:37.284093Z",
-      "last_observed": "2026-12-06T20:43:37.284093Z",
+      "last_observed": "2026-12-07T01:33:53.709290Z",
       "developer_reply": false,
       "possible_unanswered": true
+    },
+    {
+      "comment_id": "574934467727219296",
+      "author": "mtvmiles",
+      "text": "Yeah, having the optional compatibility pbos for SNAFU or RWB installed without the corresponding mods will bring issues. Thanks for sharing your fix.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-06T21:17:57Z",
+      "workshop_id": "3842450523",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
+      "classification": "compatibility question",
+      "first_observed": "2026-12-07T01:33:56.740752Z",
+      "last_observed": "2026-12-07T01:33:56.740752Z",
+      "developer_reply": false,
+      "possible_unanswered": false
     },
     {
       "comment_id": "574934467727206777",
@@ -149,7 +177,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-06T20:43:40.168945Z",
+      "last_observed": "2026-12-07T01:33:56.740752Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -165,7 +193,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-06T20:43:40.168945Z",
+      "last_observed": "2026-12-07T01:33:56.740752Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -181,7 +209,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-06T20:43:40.168945Z",
+      "last_observed": "2026-12-07T01:33:56.740752Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -197,7 +225,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-06T20:43:40.168945Z",
+      "last_observed": "2026-12-07T01:33:56.740752Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -213,7 +241,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-06T20:43:40.168945Z",
+      "last_observed": "2026-12-07T01:33:56.740752Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -229,9 +257,25 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-06T20:43:40.168945Z",
+      "last_observed": "2026-12-07T01:33:56.740752Z",
       "developer_reply": false,
       "possible_unanswered": true
+    },
+    {
+      "comment_id": "574934148152898238",
+      "author": "dayzadminredapple",
+      "text": "Hi MTVM, looks like all of your Products Promising.. Best Regards",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-05T11:16:48Z",
+      "workshop_id": "3850086943",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-07T01:34:06.971792Z",
+      "last_observed": "2026-12-07T01:34:06.971792Z",
+      "developer_reply": false,
+      "possible_unanswered": false
     },
     {
       "comment_id": "574934467727142943",
@@ -245,7 +289,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:49.753713Z",
-      "last_observed": "2026-12-06T20:43:49.753713Z",
+      "last_observed": "2026-12-07T01:34:08.540148Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -261,7 +305,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:49.753713Z",
-      "last_observed": "2026-12-06T20:43:49.753713Z",
+      "last_observed": "2026-12-07T01:34:08.540148Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -277,7 +321,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:49.753713Z",
-      "last_observed": "2026-12-06T20:43:49.753713Z",
+      "last_observed": "2026-12-07T01:34:08.540148Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -293,10 +337,60 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:49.753713Z",
-      "last_observed": "2026-12-06T20:43:49.753713Z",
+      "last_observed": "2026-12-07T01:34:08.540148Z",
+      "developer_reply": false,
+      "possible_unanswered": true
+    },
+    {
+      "comment_id": "574933513436031492",
+      "author": "mtvmiles",
+      "text": "Yes, you have my permission. Thanks for the support. :)",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-11-26T15:18:01Z",
+      "workshop_id": "3846225397",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397&l=english",
+      "classification": "feedback",
+      "first_observed": "2026-12-07T01:34:11.497628Z",
+      "last_observed": "2026-12-07T01:34:11.497628Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "574933513436030787",
+      "author": "dayzadminredapple",
+      "text": "Hello mtvmiles, you know that iam a fan of your Mods, so may i ask you if i can repack it also ? Best Regards",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-11-26T15:08:26Z",
+      "workshop_id": "3846225397",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397&l=english",
+      "classification": "repack request",
+      "first_observed": "2026-12-07T01:34:11.497628Z",
+      "last_observed": "2026-12-07T01:34:11.497628Z",
       "developer_reply": false,
       "possible_unanswered": true
     }
   ],
-  "changes": []
+  "changes": [
+    {
+      "change": "new",
+      "comment_id": "574934467727219296",
+      "author": "mtvmiles",
+      "text": "Yeah, having the optional compatibility pbos for SNAFU or RWB installed without the corresponding mods will bring issues. Thanks for sharing your fix.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-06T21:17:57Z",
+      "workshop_id": "3842450523",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
+      "classification": "compatibility question",
+      "first_observed": "2026-12-07T01:33:56.740752Z",
+      "last_observed": "2026-12-07T01:33:56.740752Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    }
+  ]
 }
