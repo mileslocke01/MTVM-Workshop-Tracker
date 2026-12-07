@@ -1,26 +1,26 @@
 {
-  "collection_run_id": "47729538835",
-  "collection_slot": "2026-12-07T00:45:00Z",
+  "collection_run_id": "47738863918",
+  "collection_slot": "2026-12-07T02:45:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-07T03:31:14.521241Z",
+  "fresh_until": "2026-12-07T04:55:57.068750Z",
   "direct": {
-    "collected_at": "2026-12-07T01:31:14.521241Z",
-    "collected_at_local": "2026-12-06T22:01:14.521241-03:30",
+    "collected_at": "2026-12-07T02:55:57.068750Z",
+    "collected_at_local": "2026-12-06T23:25:57.068750-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 450,
-      "visitors": 1398,
+      "subscribers": 451,
+      "visitors": 1399,
       "favorites": 83
     }
   },
   "indirect": {
-    "collected_at": "2026-12-07T01:31:14.521241Z",
-    "collected_at_local": "2026-12-06T22:01:14.521241-03:30",
+    "collected_at": "2026-12-07T02:55:57.068750Z",
+    "collected_at_local": "2026-12-06T23:25:57.068750-03:30",
     "listing_count": 7,
     "totals": {
       "subscribers": 416,
-      "visitors": 250,
+      "visitors": 251,
       "favorites": 2
     }
   },
@@ -28,8 +28,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 21,
     "totals": {
-      "subscribers": 866,
-      "visitors": 1648,
+      "subscribers": 867,
+      "visitors": 1650,
       "favorites": 85
     },
     "unique_people": null,
@@ -39,7 +39,7 @@
     {
       "id": "3818579618",
       "name": "BRP",
-      "direct_subscribers": 68,
+      "direct_subscribers": 69,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -177,27 +177,27 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-07T01:32:55.542725Z",
-    "collected_at_local": "2026-12-06T22:02:55.542725-03:30",
-    "fresh_until": "2026-12-07T05:32:55.542725Z",
-    "collection_run_id": "47729538835",
+    "collected_at": "2026-12-07T02:57:38.525588Z",
+    "collected_at_local": "2026-12-06T23:27:38.525588-03:30",
+    "fresh_until": "2026-12-07T06:57:38.525588Z",
+    "collection_run_id": "47738863918",
     "metrics": {
-      "direct": 17,
+      "direct": 18,
       "indirect": 8,
-      "either": 25,
+      "either": 26,
       "both": 0,
-      "matched_in_this_collection": 19,
+      "matched_in_this_collection": 20,
       "last_known_only": 6,
-      "online_confirmed": 8,
-      "population": 5,
-      "population_reporting_servers": 19,
-      "capacity": 771,
-      "capacity_reporting_servers": 19,
+      "online_confirmed": 9,
+      "population": 6,
+      "population_reporting_servers": 20,
+      "capacity": 791,
+      "capacity_reporting_servers": 20,
       "countries": {
         "Unknown": 15,
         "United Kingdom": 1,
         "Germany": 2,
-        "United States": 6,
+        "United States": 7,
         "Czechia": 1
       },
       "maps": {
@@ -209,7 +209,7 @@
         "enoch": 1,
         "Banov": 1,
         "Nasdara": 4,
-        "Chernarus": 4,
+        "Chernarus": 5,
         "Nyheim": 1
       }
     },

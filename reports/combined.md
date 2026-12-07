@@ -1,22 +1,22 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · December 06, 2026 at 22:01:14 NST
+**Originals retrieved** · December 06, 2026 at 23:25:57 NST
 
-**Repacks retrieved** · December 06, 2026 at 22:01:14 NST
+**Repacks retrieved** · December 06, 2026 at 23:25:57 NST
 
-Treat this report as stale after December 07, 2026 at 00:01:14 NST.
+Treat this report as stale after December 07, 2026 at 01:25:57 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 14 | 450 | 1,398 | 83 |
-| Confirmed repacks | 7 | 416 | 250 | 2 |
-| All unique listings | 21 | 866 | 1,648 | 85 |
+| Original listings | 14 | 451 | 1,399 | 83 |
+| Confirmed repacks | 7 | 416 | 251 | 2 |
+| All unique listings | 21 | 867 | 1,650 | 85 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
 | Original mod | Direct subscriptions | Confirmed packs | Pack subscriptions |
 |---|---:|---:|---:|
-| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 68 | 0 | 0 |
+| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 69 | 0 | 0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 49 | 2 | 15 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 55 | 4 | 67 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 34 | 5 | 369 |
@@ -35,8 +35,8 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 ## Server adoption
 
-**25 servers with inventory evidence** · 17 direct · 8 indirect · 0 both · 8 confirmed online.
+**26 servers with inventory evidence** · 18 direct · 8 indirect · 0 both · 9 confirmed online.
 
-**Server data** · partial · 2026-12-06T22:02:55.542725-03:30
+**Server data** · partial · 2026-12-06T23:27:38.525588-03:30
 
 [Server inventory, coverage and charts](servers.md)
