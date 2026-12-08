@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "47908744311",
-  "collection_slot": "2026-12-07T19:45:00Z",
+  "collection_run_id": "47953716893",
+  "collection_slot": "2026-12-07T23:45:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-07T22:13:06.903322Z",
+  "fresh_until": "2026-12-08T02:26:28.132480Z",
   "direct": {
-    "collected_at": "2026-12-07T20:13:06.903322Z",
-    "collected_at_local": "2026-12-07T16:43:06.903322-03:30",
+    "collected_at": "2026-12-08T00:26:28.132480Z",
+    "collected_at_local": "2026-12-07T20:56:28.132480-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 463,
-      "visitors": 1411,
+      "subscribers": 465,
+      "visitors": 1420,
       "favorites": 83
     }
   },
   "indirect": {
-    "collected_at": "2026-12-07T20:13:06.903322Z",
-    "collected_at_local": "2026-12-07T16:43:06.903322-03:30",
+    "collected_at": "2026-12-08T00:26:28.132480Z",
+    "collected_at_local": "2026-12-07T20:56:28.132480-03:30",
     "listing_count": 7,
     "totals": {
-      "subscribers": 425,
+      "subscribers": 427,
       "visitors": 252,
       "favorites": 2
     }
@@ -28,8 +28,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 21,
     "totals": {
-      "subscribers": 888,
-      "visitors": 1663,
+      "subscribers": 892,
+      "visitors": 1672,
       "favorites": 85
     },
     "unique_people": null,
@@ -39,7 +39,7 @@
     {
       "id": "3818579618",
       "name": "BRP",
-      "direct_subscribers": 69,
+      "direct_subscribers": 70,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -76,7 +76,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 374
+      "indirect_subscribers": 376
     },
     {
       "id": "3845419659",
@@ -99,7 +99,7 @@
         "3838704760",
         "3839315696"
       ],
-      "indirect_subscribers": 410
+      "indirect_subscribers": 412
     },
     {
       "id": "3842661346",
@@ -114,6 +114,13 @@
       "indirect_subscribers": 69
     },
     {
+      "id": "3850086943",
+      "name": "MTVM - Scaled Ragdolls",
+      "direct_subscribers": 8,
+      "confirmed_pack_ids": [],
+      "indirect_subscribers": 0
+    },
+    {
       "id": "3843276988",
       "name": "MTVM Ammo",
       "direct_subscribers": 37,
@@ -123,13 +130,6 @@
         "3839315696"
       ],
       "indirect_subscribers": 63
-    },
-    {
-      "id": "3850086943",
-      "name": "MTVM - Scaled Ragdolls",
-      "direct_subscribers": 8,
-      "confirmed_pack_ids": [],
-      "indirect_subscribers": 0
     },
     {
       "id": "3847135921",
@@ -151,7 +151,7 @@
     {
       "id": "3848417110",
       "name": "MTVM - 7.82 Warbird",
-      "direct_subscribers": 18,
+      "direct_subscribers": 19,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -177,10 +177,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-07T20:14:46.190249Z",
-    "collected_at_local": "2026-12-07T16:44:46.190249-03:30",
-    "fresh_until": "2026-12-08T00:14:46.190249Z",
-    "collection_run_id": "47908744311",
+    "collected_at": "2026-12-08T00:28:12.020825Z",
+    "collected_at_local": "2026-12-07T20:58:12.020825-03:30",
+    "fresh_until": "2026-12-08T04:28:12.020825Z",
+    "collection_run_id": "47953716893",
     "metrics": {
       "direct": 18,
       "indirect": 8,
@@ -189,7 +189,7 @@
       "matched_in_this_collection": 21,
       "last_known_only": 5,
       "online_confirmed": 9,
-      "population": 18,
+      "population": 12,
       "population_reporting_servers": 21,
       "capacity": 811,
       "capacity_reporting_servers": 21,
