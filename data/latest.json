@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-08T04:40:58.147152Z",
-  "collected_at_local": "2026-12-08T01:10:58.147152-03:30",
+  "collected_at": "2026-12-08T11:43:50.658381Z",
+  "collected_at_local": "2026-12-08T08:13:50.658381-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
-  "collection_slot": "2026-12-08T03:45:00Z",
-  "collection_trigger": "schedule",
-  "collection_run_id": "47988405341",
+  "collection_slot": "2026-12-08T10:45:00Z",
+  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "48052545801",
   "discovery": {
     "status": "ok",
     "listed_items": 14,
@@ -29,12 +29,12 @@
         "Mod",
         "Tag Review"
       ],
-      "subscribers": 70,
+      "subscribers": 69,
       "visitors": 225,
       "favorites": 8,
-      "conversion_pct": 31.1,
+      "conversion_pct": 30.7,
       "subscriber_peak": 70,
-      "delta_subscribers": 0,
+      "delta_subscribers": -1,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
@@ -43,7 +43,7 @@
       "steam_updated_at": "2026-11-28T01:59:37Z",
       "changes": {
         "24h": {
-          "subscribers": 1,
+          "subscribers": 0,
           "visitors": 3,
           "favorites": 0
         },
@@ -177,12 +177,12 @@
         "Mod"
       ],
       "subscribers": 23,
-      "visitors": 113,
+      "visitors": 114,
       "favorites": 5,
-      "conversion_pct": 20.4,
+      "conversion_pct": 20.2,
       "subscriber_peak": 23,
       "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -191,7 +191,7 @@
       "changes": {
         "24h": {
           "subscribers": 0,
-          "visitors": 1,
+          "visitors": 2,
           "favorites": 0
         },
         "7d": null,
@@ -286,12 +286,12 @@
         "Mod"
       ],
       "subscribers": 8,
-      "visitors": 77,
+      "visitors": 80,
       "favorites": 4,
-      "conversion_pct": 10.4,
+      "conversion_pct": 10.0,
       "subscriber_peak": 8,
       "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "delta_visitors": 3,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
       "is_new": false,
@@ -468,13 +468,13 @@
         "Weapon",
         "Mod"
       ],
-      "subscribers": 14,
-      "visitors": 61,
+      "subscribers": 15,
+      "visitors": 63,
       "favorites": 4,
-      "conversion_pct": 23.0,
-      "subscriber_peak": 14,
-      "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "conversion_pct": 23.8,
+      "subscriber_peak": 15,
+      "delta_subscribers": 1,
+      "delta_visitors": 2,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -482,8 +482,8 @@
       "steam_updated_at": "2026-11-27T14:47:40Z",
       "changes": {
         "24h": {
-          "subscribers": 1,
-          "visitors": 0,
+          "subscribers": 2,
+          "visitors": 2,
           "favorites": 0
         },
         "7d": null,
@@ -534,24 +534,24 @@
   ],
   "totals": {
     "subscribers": 465,
-    "visitors": 1422,
+    "visitors": 1428,
     "favorites": 83,
-    "conversion_pct": 32.7
+    "conversion_pct": 32.6
   },
   "goals": {
     "individual_target": 100,
     "leading_mod": "BRP",
-    "individual_current": 70,
+    "individual_current": 69,
     "combined_target": 1000,
     "combined_current": 465
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-08T03:00:29.580968Z",
+      "reference_collected_at": "2026-12-08T04:40:58.147152Z",
       "comparable_items": 14,
       "comparable_delta": {
         "subscribers": 0,
-        "visitors": 0,
+        "visitors": 6,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -567,16 +567,16 @@
       },
       "total_delta": {
         "subscribers": 0,
-        "visitors": 0,
+        "visitors": 6,
         "favorites": 0
       }
     },
     "24h": {
-      "reference_collected_at": "2026-12-07T02:55:57.068750Z",
+      "reference_collected_at": "2026-12-07T09:53:43.732441Z",
       "comparable_items": 14,
       "comparable_delta": {
         "subscribers": 14,
-        "visitors": 23,
+        "visitors": 26,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -592,7 +592,7 @@
       },
       "total_delta": {
         "subscribers": 14,
-        "visitors": 23,
+        "visitors": 26,
         "favorites": 0
       }
     },
@@ -602,9 +602,9 @@
   "milestones": {
     "individual_100": {
       "target": 100,
-      "current": 70,
-      "remaining": 30,
-      "completion_pct": 70.0,
+      "current": 69,
+      "remaining": 31,
+      "completion_pct": 69.0,
       "peak": 70,
       "ever_reached": false,
       "leader_id": "3818579618",
@@ -614,9 +614,9 @@
           "title": "Budget Rifle Pack - 1.30.6",
           "subscriber_rank": 1,
           "target": 100,
-          "current": 70,
-          "remaining": 30,
-          "completion_pct": 70.0,
+          "current": 69,
+          "remaining": 31,
+          "completion_pct": 69.0,
           "peak": 70,
           "ever_reached": false
         },
