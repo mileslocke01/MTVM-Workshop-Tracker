@@ -1,14 +1,14 @@
 # MTVM Workshop Growth
 
-**Collected Dec 07, 2026 11:30:29 PM NST** · Steam Workshop API
+**Collected Dec 08, 2026 01:10:58 AM NST** · Steam Workshop API
 
-Treat this snapshot as stale after Dec 08, 2026 01:30:29 AM NST.
+Treat this snapshot as stale after Dec 08, 2026 03:10:58 AM NST.
 
 ![Subscription, visitor, favorite, conversion and tracked mod cards](overview.svg)
 
 ## Full statistics
 
-Changes are compared with Dec 07, 2026 11:02:45 PM NST.
+Changes are compared with Dec 07, 2026 11:30:29 PM NST.
 
 | Mod | Visitors | Subscribers | Favorites | Conversion |
 |---|---:|---:|---:|---:|
@@ -46,9 +46,9 @@ Growth is shown as subscriptions / visitors / favorites. These comparisons use t
 
 | Window | Reference in Newfoundland | Net growth | Existing mods | Opening counts from new mods | Later growth of new mods |
 |---|---|---|---|---|---|
-| Previous collection | Dec 07, 2026 11:02 PM NST | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Previous collection | Dec 07, 2026 11:30 PM NST | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
 | Last 24 hours | Dec 06, 2026 11:25 PM NST | +14 / +23 / 0 | +14 / +23 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
-| Last 7 days | Nov 30, 2026 09:35 PM NST | +108 / +360 / +33 | +100 / +283 / +29 | 0 / +1 / 0 | +8 / +76 / +4 |
+| Last 7 days | Insufficient history | — | — | — | — |
 | Last 30 days | Insufficient history | — | — | — | — |
 | Since first tracker snapshot | Nov 27, 2026 10:31 AM NST | +192 / +578 / +43 | +146 / +368 / +26 | +5 / +8 / +2 | +41 / +202 / +15 |
 
@@ -59,26 +59,26 @@ Cells show subscriber / visitor / favorite changes. New means the item started t
 
 | Mod | Previous | 24h | 7d | 30d | Since first tracker snapshot |
 |---|---|---|---|---|---|
-| BRP | 0 / 0 / 0 | +1 / +3 / 0 | +13 / +15 / +1 | — | +15 / +26 / +3 |
-| 338 | 0 / 0 / 0 | +1 / +2 / 0 | +11 / +41 / +6 | — | +24 / +80 / +8 |
-| Attachments | 0 / 0 / 0 | +1 / 0 / 0 | +5 / +11 / +1 | — | +12 / +24 / 0 |
-| 408 | 0 / 0 / 0 | +1 / +1 / 0 | +4 / +13 / +1 | — | +11 / +22 / 0 |
-| 300WM | 0 / 0 / 0 | 0 / +1 / 0 | +11 / +48 / +2 | — | +16 / +79 / +4 |
-| 50 | 0 / 0 / 0 | +1 / 0 / 0 | +6 / +13 / +1 | — | +16 / +31 / +1 |
-| 308 | 0 / 0 / 0 | +1 / +1 / 0 | +6 / +10 / +2 | — | +14 / +19 / +2 |
-| Scaled Ragdolls | 0 / 0 / 0 | 0 / +12 / 0 | New | — | New |
-| Ammo | 0 / 0 / 0 | +2 / 0 / 0 | +9 / +10 / +2 | — | +12 / +18 / +2 |
-| ULR Scopes | 0 / 0 / 0 | +1 / 0 / 0 | +9 / +31 / +3 | — | New |
-| 300PRC | 0 / 0 / 0 | +1 / +1 / 0 | +5 / +10 / +1 | — | +14 / +18 / +2 |
-| 7.82 Warbird | 0 / 0 / 0 | +2 / +2 / 0 | +13 / +53 / +6 | — | New |
-| 3006 | 0 / 0 / 0 | +1 / 0 / 0 | +4 / +18 / +2 | — | +8 / +36 / +3 |
-| Bevs | 0 / 0 / 0 | +1 / 0 / 0 | +4 / +10 / +1 | — | +4 / +15 / +1 |
+| BRP | 0 / 0 / 0 | +1 / +3 / 0 | — | — | +15 / +26 / +3 |
+| 338 | 0 / 0 / 0 | +1 / +2 / 0 | — | — | +24 / +80 / +8 |
+| Attachments | 0 / 0 / 0 | +1 / 0 / 0 | — | — | +12 / +24 / 0 |
+| 408 | 0 / 0 / 0 | +1 / +1 / 0 | — | — | +11 / +22 / 0 |
+| 300WM | 0 / 0 / 0 | 0 / +1 / 0 | — | — | +16 / +79 / +4 |
+| 50 | 0 / 0 / 0 | +1 / 0 / 0 | — | — | +16 / +31 / +1 |
+| 308 | 0 / 0 / 0 | +1 / +1 / 0 | — | — | +14 / +19 / +2 |
+| Scaled Ragdolls | 0 / 0 / 0 | 0 / +12 / 0 | — | — | New |
+| Ammo | 0 / 0 / 0 | +2 / 0 / 0 | — | — | +12 / +18 / +2 |
+| ULR Scopes | 0 / 0 / 0 | +1 / 0 / 0 | — | — | New |
+| 300PRC | 0 / 0 / 0 | +1 / +1 / 0 | — | — | +14 / +18 / +2 |
+| 7.82 Warbird | 0 / 0 / 0 | +2 / +2 / 0 | — | — | New |
+| 3006 | 0 / 0 / 0 | +1 / 0 / 0 | — | — | +8 / +36 / +3 |
+| Bevs | 0 / 0 / 0 | +1 / 0 / 0 | — | — | +4 / +15 / +1 |
 
 </details>
 
 ### Growth since Nov 23, 2026 morning
 
-Baseline supplied by the author. The latest column uses the Dec 07, 2026 11:30:29 PM NST tracker snapshot.
+Baseline supplied by the author. The latest column uses the Dec 08, 2026 01:10:58 AM NST tracker snapshot.
 
 | Metric | Reported baseline | Latest | Net change | Growth |
 |---|---:|---:|---:|---:|

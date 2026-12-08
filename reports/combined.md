@@ -1,10 +1,10 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · December 07, 2026 at 23:30:29 NST
+**Originals retrieved** · December 08, 2026 at 01:10:58 NST
 
-**Repacks retrieved** · December 07, 2026 at 23:30:29 NST
+**Repacks retrieved** · December 08, 2026 at 01:10:58 NST
 
-Treat this report as stale after December 08, 2026 at 01:30:29 NST.
+Treat this report as stale after December 08, 2026 at 03:10:58 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
@@ -37,6 +37,6 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 **26 servers with inventory evidence** · 18 direct · 8 indirect · 0 both · 8 confirmed online.
 
-**Server data** · partial · 2026-12-07T23:04:30.049081-03:30
+**Server data** · partial · 2026-12-08T01:12:42.900645-03:30
 
 [Server inventory, coverage and charts](servers.md)

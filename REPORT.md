@@ -1,12 +1,12 @@
 # MTVM Workshop
 
-**Dec 07, 2026 11:30:29 PM NST** · [Run #99](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/runs/47975330325) · schedule · **Fresh** · Validated
+**Dec 08, 2026 01:10:58 AM NST** · [Run #100](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/runs/47988405341) · schedule · **Fresh** · Validated
 
 | Direct | Repack | Combined | Item visitors | Favorites | Conversion |
 |---:|---:|---:|---:|---:|---:|
 | 465 (+0) | 428 (+0) | 893 (+0) | 1,422 (+0) | 83 (+0) | 32.7% (+0.0 pp) |
 
-14 originals · 7 packs · Changes since Dec 07, 2026 11:02:45 PM NST. People can overlap across listings. Conversion divides current direct subscriptions by cumulative item visitors.
+14 originals · 7 packs · Changes since Dec 07, 2026 11:30:29 PM NST. People can overlap across listings. Conversion divides current direct subscriptions by cumulative item visitors.
 
 ## 1. Portfolio
 
@@ -31,21 +31,24 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ffd496f6008b3a4f57e5748940b883cdad499d9d/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
-| Previous | 0:27:44 | +0 | +0 | +0 | +0 | +0 |
-| 12h | 12:41:28 | +12 | +12 | +0 | +19 | +0 |
-| 24h | 1 day, 0:04:33 | +14 | +14 | +0 | +23 | +0 |
-| 7d | 7 days, 1:55:13 | +108 | +100 | +8 | +360 | +33 |
-| 30d · nearest | 10 days, 12:59:30 | +192 | +146 | +46 | +578 | +43 |
-| Tracker lifetime | 10 days, 12:59:30 | +192 | +146 | +46 | +578 | +43 |
+| Previous | 1:40:29 | +0 | +0 | +0 | +0 | +0 |
+| 12h | 13:05:18 | +1 | +1 | +0 | +17 | +0 |
+| 24h | 1 day, 1:45:01 | +14 | +14 | +0 | +23 | +0 |
+| 7d · nearest | 6 days, 21:23:21 | +107 | +99 | +8 | +357 | +33 |
+| 30d · nearest | 10 days, 14:39:58 | +192 | +146 | +46 | +578 | +43 |
+| Tracker lifetime | 10 days, 14:39:58 | +192 | +146 | +46 | +578 | +43 |
 | Author baseline | 2026-11-23 morning | +337 | 245 | 92 | +893 | +55 |
 
 ## 3. Releases, updates and visibility
 
-No new verified events this collection.
+- MTVM - Scaled Ragdolls · Animation · Most Popular (One Week) · 44 → #40
+- MTVM - Scaled Ragdolls · Character · Most Popular (One Week) · 53 → #50
+- MTVM - 338 · Sound · Most Popular (One Week) · 57 → #60
+- MTVM - 338 · Weapon · Most Popular (One Week) · 53 → #48
 
 ## 4. Distribution and adoption
 
@@ -61,7 +64,8 @@ No new verified events this collection.
 
 7 unconfirmed candidates excluded · Collections · AGN Dayz, MTVM Suite
 
-**26 known servers** · 18 direct · 8 indirect · 21 matched in scan · 5 historical. Reported population 5 / 811. Coverage is partial.
+**26 known servers** · 18 direct · 8 indirect · 20 matched in scan · 6 historical. Reported population 8 / 751. Coverage is partial.
+Population across 1 changed servers · +3
 
 ## 5. Milestones and tracker health
 
@@ -69,16 +73,16 @@ No new verified events this collection.
 - Direct · 465/500 · 93.0% · 35 remaining
 - Direct · 465/1000 · 46.5% · 535 remaining
 
-Workflow · in_progress at render time · Last completed #98 success
+Workflow · in_progress at render time · Last completed #99 success
 
-- Workshop expires Dec 08, 2026 01:30:29 AM NST
-- Server scan · Dec 07, 2026 11:04:30 PM NST · fresh
+- Workshop expires Dec 08, 2026 03:10:58 AM NST
+- Server scan · Dec 08, 2026 01:12:42 AM NST · fresh
 - DayZMetrics · partial 3839315696: HTTP Error 404: Not Found
 - DayZ Beans · public_lookup_only
 - DZSA Launcher · partial
-- Candidates · ok · Dec 07, 2026 11:30:29 PM NST
-- Collections · ok · Dec 07, 2026 11:30:30 PM NST
-- Rankings · partial  · 2:31:45 · Tag Review trend page 1: Missing Workshop tag
-- Comments · partial  · 2:31:06 · 3818579618: No verified public thread
+- Candidates · ok · Dec 08, 2026 01:10:58 AM NST
+- Collections · ok · Dec 08, 2026 01:10:58 AM NST
+- Rankings · partial  · 0:00:39 · Tag Review trend page 1: Missing Workshop tag
+- Comments · partial  · 0:00:09 · 3818579618: No verified public thread
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/ffd496f6008b3a4f57e5748940b883cdad499d9d/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/ffd496f6008b3a4f57e5748940b883cdad499d9d/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/ffd496f6008b3a4f57e5748940b883cdad499d9d/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)

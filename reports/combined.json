@@ -1,12 +1,12 @@
 {
-  "collection_run_id": "47975330325",
-  "collection_slot": "2026-12-08T02:45:00Z",
+  "collection_run_id": "47988405341",
+  "collection_slot": "2026-12-08T03:45:00Z",
   "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-08T05:00:29.580968Z",
+  "fresh_until": "2026-12-08T06:40:58.147152Z",
   "direct": {
-    "collected_at": "2026-12-08T03:00:29.580968Z",
-    "collected_at_local": "2026-12-07T23:30:29.580968-03:30",
+    "collected_at": "2026-12-08T04:40:58.147152Z",
+    "collected_at_local": "2026-12-08T01:10:58.147152-03:30",
     "listing_count": 14,
     "totals": {
       "subscribers": 465,
@@ -15,8 +15,8 @@
     }
   },
   "indirect": {
-    "collected_at": "2026-12-08T03:00:29.580968Z",
-    "collected_at_local": "2026-12-07T23:30:29.580968-03:30",
+    "collected_at": "2026-12-08T04:40:58.147152Z",
+    "collected_at_local": "2026-12-08T01:10:58.147152-03:30",
     "listing_count": 7,
     "totals": {
       "subscribers": 428,
@@ -177,22 +177,22 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-08T02:34:30.049081Z",
-    "collected_at_local": "2026-12-07T23:04:30.049081-03:30",
-    "fresh_until": "2026-12-08T06:34:30.049081Z",
-    "collection_run_id": "47971671824",
+    "collected_at": "2026-12-08T04:42:42.900645Z",
+    "collected_at_local": "2026-12-08T01:12:42.900645-03:30",
+    "fresh_until": "2026-12-08T08:42:42.900645Z",
+    "collection_run_id": "47988405341",
     "metrics": {
       "direct": 18,
       "indirect": 8,
       "either": 26,
       "both": 0,
-      "matched_in_this_collection": 21,
-      "last_known_only": 5,
+      "matched_in_this_collection": 20,
+      "last_known_only": 6,
       "online_confirmed": 8,
-      "population": 5,
-      "population_reporting_servers": 21,
-      "capacity": 811,
-      "capacity_reporting_servers": 21,
+      "population": 8,
+      "population_reporting_servers": 20,
+      "capacity": 751,
+      "capacity_reporting_servers": 20,
       "countries": {
         "Unknown": 15,
         "United Kingdom": 1,
