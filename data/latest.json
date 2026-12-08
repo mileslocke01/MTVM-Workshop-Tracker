@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-08T19:09:08.377636Z",
-  "collected_at_local": "2026-12-08T15:39:08.377636-03:30",
+  "collected_at": "2026-12-08T23:45:08.161636Z",
+  "collected_at_local": "2026-12-08T20:15:08.161636-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
-  "collection_slot": "2026-12-08T18:45:00Z",
+  "collection_slot": "2026-12-08T23:45:00Z",
   "collection_trigger": "schedule",
-  "collection_run_id": "48138612151",
+  "collection_run_id": "48189634344",
   "discovery": {
     "status": "ok",
     "listed_items": 14,
@@ -64,9 +64,9 @@
         "Mod"
       ],
       "subscribers": 50,
-      "visitors": 152,
+      "visitors": 153,
       "favorites": 14,
-      "conversion_pct": 32.9,
+      "conversion_pct": 32.7,
       "subscriber_peak": 50,
       "delta_subscribers": 0,
       "delta_visitors": 1,
@@ -101,7 +101,7 @@
       "conversion_pct": 38.9,
       "subscriber_peak": 56,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -198,7 +198,7 @@
       "conversion_pct": 34.2,
       "subscriber_peak": 38,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -258,12 +258,12 @@
         "Mod"
       ],
       "subscribers": 9,
-      "visitors": 84,
+      "visitors": 85,
       "favorites": 4,
-      "conversion_pct": 10.7,
+      "conversion_pct": 10.6,
       "subscriber_peak": 9,
-      "delta_subscribers": 1,
-      "delta_visitors": 4,
+      "delta_subscribers": 0,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
       "is_new": false,
@@ -289,12 +289,12 @@
         "Mechanics",
         "Mod"
       ],
-      "subscribers": 37,
+      "subscribers": 38,
       "visitors": 74,
       "favorites": 5,
-      "conversion_pct": 50.0,
+      "conversion_pct": 51.4,
       "subscriber_peak": 38,
-      "delta_subscribers": 0,
+      "delta_subscribers": 1,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
@@ -477,8 +477,8 @@
     }
   ],
   "totals": {
-    "subscribers": 466,
-    "visitors": 1435,
+    "subscribers": 467,
+    "visitors": 1437,
     "favorites": 83,
     "conversion_pct": 32.5
   },
@@ -487,15 +487,15 @@
     "leading_mod": "BRP",
     "individual_current": 69,
     "combined_target": 1000,
-    "combined_current": 466
+    "combined_current": 467
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-08T11:43:50.658381Z",
+      "reference_collected_at": "2026-12-08T19:09:08.377636Z",
       "comparable_items": 14,
       "comparable_delta": {
         "subscribers": 1,
-        "visitors": 7,
+        "visitors": 2,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -511,7 +511,7 @@
       },
       "total_delta": {
         "subscribers": 1,
-        "visitors": 7,
+        "visitors": 2,
         "favorites": 0
       }
     },
@@ -567,26 +567,26 @@
     "portfolio": {
       "300": {
         "target": 300,
-        "current": 466,
+        "current": 467,
         "remaining": 0,
         "completion_pct": 100.0,
-        "peak": 466,
+        "peak": 467,
         "ever_reached": true
       },
       "500": {
         "target": 500,
-        "current": 466,
-        "remaining": 34,
-        "completion_pct": 93.2,
-        "peak": 466,
+        "current": 467,
+        "remaining": 33,
+        "completion_pct": 93.4,
+        "peak": 467,
         "ever_reached": false
       },
       "1000": {
         "target": 1000,
-        "current": 466,
-        "remaining": 534,
-        "completion_pct": 46.6,
-        "peak": 466,
+        "current": 467,
+        "remaining": 533,
+        "completion_pct": 46.7,
+        "peak": 467,
         "ever_reached": false
       }
     }
