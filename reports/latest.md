@@ -31,7 +31,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/e7d65532c52781607fdd3ed2f7234bc6afa4c428/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
@@ -47,10 +47,6 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 - 408 · Steam update Dec 06, 2026 05:55 PM NST · 48h · 2:19:46 late · 35 (+2) subs
 - 50 · Steam update Dec 06, 2026 05:53 PM NST · 48h · 2:22:05 late · 38 (+2) subs
-- MTVM Suite · Collections · Most Popular (One Week) · 8 → #9
-- MTVM - Scaled Ragdolls · Animation · Most Popular (One Week) · 42 → #43
-- MTVM - Scaled Ragdolls · Character · Most Popular (One Week) · 52 → #53
-- MTVM - 338 · Weapon · Most Popular (One Week) · 50 → #52
 
 ## 4. Distribution and adoption
 
@@ -75,16 +71,16 @@ Population across 6 changed servers · -22
 - Direct · 467/500 · 93.4% · 33 remaining
 - Direct · 467/1000 · 46.7% · 533 remaining
 
-Workflow · in_progress at render time · Last completed #102 success
+Workflow · in_progress at render time · Last completed #103 success
 
 - Workshop expires Dec 08, 2026 10:15:08 PM NST
 - Server scan · Dec 08, 2026 08:16:43 PM NST · fresh
 - DayZMetrics · partial 3839315696: HTTP Error 404: Not Found
 - DayZ Beans · public_lookup_only
 - DZSA Launcher · partial
-- Candidates · ok · Dec 08, 2026 08:15:08 PM NST
-- Collections · ok · Dec 08, 2026 08:15:08 PM NST
-- Rankings · partial  · 0:00:45 · Tag Review trend page 1: Missing Workshop tag
-- Comments · partial  · 0:00:13 · 3818579618: No verified public thread
+- Candidates · ok · Dec 08, 2026 08:38:40 PM NST
+- Collections · ok · Dec 08, 2026 08:38:41 PM NST
+- Rankings · partial  · 0:21:26 · Tag Review trend page 1: Missing Workshop tag
+- Comments · partial  · 0:20:54 · 3818579618: No verified public thread
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/e7d65532c52781607fdd3ed2f7234bc6afa4c428/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/e7d65532c52781607fdd3ed2f7234bc6afa4c428/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/e7d65532c52781607fdd3ed2f7234bc6afa4c428/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)
