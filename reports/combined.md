@@ -1,16 +1,16 @@
 # MTVM Workshop portfolio
 
-**Originals retrieved** · December 09, 2026 at 02:44:24 NST
+**Originals retrieved** · December 09, 2026 at 08:26:23 NST
 
-**Repacks retrieved** · December 09, 2026 at 02:44:24 NST
+**Repacks retrieved** · December 09, 2026 at 08:26:23 NST
 
-Treat this report as stale after December 09, 2026 at 04:44:24 NST.
+Treat this report as stale after December 09, 2026 at 10:26:23 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 14 | 470 | 1,442 | 83 |
+| Original listings | 14 | 471 | 1,445 | 84 |
 | Confirmed repacks | 7 | 432 | 252 | 2 |
-| All unique listings | 21 | 902 | 1,694 | 85 |
+| All unique listings | 21 | 903 | 1,697 | 86 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -25,7 +25,7 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 50 | 4 | 75 |
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 10 | 0 | 0 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 39 | 3 | 69 |
-| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 19 | 0 | 0 |
+| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 20 | 0 | 0 |
 | [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 37 | 2 | 17 |
 | [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 19 | 0 | 0 |
 | [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 15 | 2 | 17 |
@@ -35,8 +35,8 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 ## Server adoption
 
-**26 servers with inventory evidence** · 18 direct · 8 indirect · 0 both · 7 confirmed online.
+**26 servers with inventory evidence** · 18 direct · 8 indirect · 0 both · 6 confirmed online.
 
-**Server data** · partial · 2026-12-09T02:46:08.036597-03:30
+**Server data** · partial · 2026-12-09T08:28:12.475185-03:30
 
 [Server inventory, coverage and charts](servers.md)
