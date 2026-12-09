@@ -18,6 +18,11 @@ on:
         description: Collect fresh counts even if the current hourly slot already ran.
         required: false
         default: true
+      deep_scan:
+        type: boolean
+        description: Also refresh servers, rankings and comments (slower). Scheduled runs refresh these automatically.
+        required: false
+        default: false
       notify:
         type: boolean
         description: Send Discord summary if DISCORD_WEBHOOK_URL is configured and rules pass.
@@ -31,6 +36,8 @@ on:
     - cron: "19 1,2,13,14 * * *"
     # Periodic 3-hourly off-peak background collection & 4h watchdog ticks.
     - cron: "52 3,6,9,15,18,21 * * *"
+    # Fill remaining hours for retries. The collector coalesces delayed ticks by slot.
+    - cron: "52 4,5,7,8,10,11,16,17,19,20,22,23 * * *"
 
 permissions:
   contents: write
@@ -89,30 +96,29 @@ jobs:
         continue-on-error: true
         run: python3 -B -m scripts.collect_collections
 
-      - name: Collect and publish public server inventory observations
-        if: steps.config.outputs.mode != 'report_only'
-        timeout-minutes: 4
+      - name: Refresh secondary sources in parallel by provider
+        if: steps.config.outputs.mode != 'report_only' && (github.event_name == 'schedule' || inputs.deep_scan)
         continue-on-error: true
+        timeout-minutes: 6
+        shell: bash
         env:
           SERVERS_INTERVAL_HOURS: ${{ vars.SERVERS_INTERVAL_HOURS || '2' }}
-        run: python3 -B -m scripts.collect_servers ${{ steps.config.outputs.fresh == 'true' && '--fresh' || '' }}
-
-      - name: Scan public Workshop rankings
-        if: steps.config.outputs.mode != 'report_only'
-        continue-on-error: true
-        timeout-minutes: 4
-        env:
           RANKINGS_INTERVAL_HOURS: ${{ vars.RANKINGS_INTERVAL_HOURS || '3' }}
           RANKING_PAGES: ${{ vars.RANKING_PAGES || '2' }}
-        run: python3 -B -m scripts.collect_rankings ${{ steps.config.outputs.fresh == 'true' && '--fresh' || '' }}
-
-      - name: Read public Workshop comments
-        if: steps.config.outputs.mode != 'report_only'
-        continue-on-error: true
-        timeout-minutes: 4
-        env:
           COMMENTS_INTERVAL_HOURS: ${{ vars.COMMENTS_INTERVAL_HOURS || '3' }}
-        run: python3 -B -m scripts.collect_comments ${{ steps.config.outputs.fresh == 'true' && '--fresh' || '' }}
+          FRESH: ${{ steps.config.outputs.fresh == 'true' && '--fresh' || '' }}
+        run: |
+          scan() {
+            local label="$1"
+            shift
+            timeout 150s "$@" || echo "::warning::$label failed or timed out (exit $?)"
+          }
+          scan servers python3 -B -m scripts.collect_servers $FRESH &
+          server_pid=$!
+          # Keep Steam scans serial so they do not compete for the same rate limit.
+          scan rankings python3 -B -m scripts.collect_rankings $FRESH
+          scan comments python3 -B -m scripts.collect_comments $FRESH
+          wait "$server_pid"
 
       - name: Verify alignment and build compact and detailed reports
         env:

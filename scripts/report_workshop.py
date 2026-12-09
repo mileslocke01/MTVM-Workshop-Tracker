@@ -432,6 +432,9 @@ def build_13_section_markdown(bundle, pipeline_status, decision, commit_sha, now
         f"[milestones.svg]({raw_url(commit_sha, 'reports/milestones.svg')})",
         "",
     ])
+    if repack_latest and repack_latest.get("unavailable"):
+        from .collect_repacks import coverage_notice
+        lines[1:1] = ["", coverage_notice(repack_latest), ""]
     return "\n".join(lines)
 
 
@@ -457,6 +460,8 @@ def build_discord_payload(bundle, pipeline_status, decision, commit_sha):
         f"**Confirmed Repacks:** {pack_subs:,} subs · **Leader:** {goals['leader']} ({goals['individual']['current']:,}/100) · "
         f"**Next target:** {goals.get('next_portfolio_target') or 'All reached'}",
     ]
+    if combined.get("indirect", {}).get("unavailable"):
+        lines.append("Partial repack coverage. Unavailable listings excluded.")
     if srv_metrics:
         lines.append(
             f"**Servers ({'stale' if bundle.get('server_stale') else 'fresh <4h'}):** "

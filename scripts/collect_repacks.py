@@ -83,6 +83,12 @@ def subscription_delta(current, previous):
     return f"{sum(current.values()) - sum(previous.values()):+,}"
 
 
+def coverage_notice(snapshot):
+    missing = ", ".join(sorted(snapshot["unavailable"]))
+    return (f"> **Partial coverage** - Steam could not provide counts for {missing}. "
+            "Repack and combined totals exclude these listings. A coverage change is not a subscription loss.")
+
+
 def render(snapshot, previous, direct, registered, failure):
     rows = sorted(snapshot["packs"], key=lambda row: (-row["subscribers"], row["id"]))
     current_counts = {row["id"]: row["subscribers"] for row in rows}
@@ -109,7 +115,9 @@ def render(snapshot, previous, direct, registered, failure):
     if failure:
         lines.extend(["", f"> **Stale repack data.** Steam collection failed at {failure}. "
                            "The last complete snapshot is shown."])
-    if registered != {row["id"]: sorted(row["original_ids"]) for row in rows}:
+    if snapshot.get("unavailable"):
+        lines.extend(["", coverage_notice(snapshot)])
+    elif registered != {row["id"]: sorted(row["original_ids"]) for row in rows}:
         lines.extend(["", "> This snapshot predates changes to the confirmed repack registry."])
     lines.extend([
         "",

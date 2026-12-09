@@ -546,6 +546,15 @@ def verify_snapshot_bundle(root, now_utc=None):
         if combined.get("indirect", {}).get("collected_at") != repack_latest.get("collected_at"):
             errors.append("reports/combined.json indirect timestamp disagrees with repack_history.jsonl")
         pack_ids = [row.get("id") for row in packs]
+        missing = repack_latest.get("unavailable", {})
+        if combined["indirect"].get("unavailable", {}) != missing:
+            errors.append("Repack coverage differs from combined summary")
+        if missing:
+            registered = {row["id"] for row in _read_optional_json(data / "repack_registry.json")["packs"]}
+            if (not packs or set(pack_ids) & set(missing) or set(pack_ids) | set(missing) != registered
+                    or any(combined[k].get("coverage") != "partial"
+                           for k in ("indirect", "deduplicated_combined"))):
+                errors.append("Invalid partial repack coverage")
         if len(pack_ids) != len(set(pack_ids)) or any(not valid_id(str(i)) for i in pack_ids):
             errors.append("Invalid or duplicate repack IDs in repack_history.jsonl")
         if set(pack_ids) & set(latest_ids):
@@ -561,7 +570,7 @@ def verify_snapshot_bundle(root, now_utc=None):
         if prior and prior.get("collection_run_id"):
             paired = next((r for r in reversed(lines[:-1]) if r.get("collection_run_id") == prior["collection_run_id"]
                            and r.get("collection_slot") == prior.get("collection_slot")), None)
-            if paired:
+            if paired and {p["id"] for p in paired["packs"]} == {p["id"] for p in repack_latest["packs"]}:
                 repack_delta = difference(sums(repack_latest["packs"]), sums(paired["packs"]))["subscribers"]
 
     # Independent server validation (must NOT require direct timestamp == server timestamp).

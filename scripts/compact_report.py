@@ -83,6 +83,9 @@ def build(root, bundle, status, now, repo, sha, runs):
              "People can overlap across listings. Conversion divides current direct subscriptions by cumulative item visitors.",
              "", "## 1. Portfolio", "", "| Mod | Visitors (Δ) | Subscribers (Δ) | Favorites (Δ) | Conversion | Indirect |",
              "|---|---:|---:|---:|---:|---:|"]
+    if bundle["repack_latest"].get("unavailable"):
+        from .collect_repacks import coverage_notice
+        lines[3:3] = ["", coverage_notice(bundle["repack_latest"])]
     for row in sorted(summary["rows"], key=lambda r: -r["visitors"]):
         fields = [value(row[k], (row["delta"] or {}).get(k)) for k in ("visitors", "subscribers", "favorites")]
         reach = sum(p["subscribers"] for p in packs if row["id"] in p["original_ids"])

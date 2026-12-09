@@ -133,6 +133,8 @@ def combined_report(summary, direct, indirect):
         "| Scope | Listings | Subscriptions | Item visitors | Favorites |",
         "|---|---:|---:|---:|---:|",
     ]
+    if indirect.get("unavailable"):
+        lines[2:2] = [repacks.coverage_notice(indirect), ""]
     for title, section in groups:
         totals = section["totals"]
         lines.append(f"| {title} | {section['listing_count']:,} | {totals['subscribers']:,} | "
@@ -187,6 +189,40 @@ def write_pair(root, direct, indirect, previous_repack, registered, summary):
             path.replace(root / path.relative_to(staged))
 
 
+def unavailable_reason(item_id, row):
+    # Only explicit Steam listing-level responses qualify. Never ignore a
+    # malformed batch, transport failure, changed app, or unexpected owner.
+    if str(row.get("publishedfileid")) != item_id or type(row.get("result")) is not int:
+        return None
+    if row["result"] in (9, 15):
+        return "Steam result " + str(row["result"])
+    if (row["result"] == 1 and str(row.get("consumer_app_id", workshop.APP_ID)) == str(workshop.APP_ID)
+            and str(row.get("creator", "")) != workshop.CREATOR):
+        if row.get("banned") is True:
+            return "banned"
+        if type(row.get("visibility")) is int and row["visibility"] in (1, 2, 3):
+            return "non-public"
+    return None
+
+
+def checked_repacks(registered, details, receipts):
+    retry = {key: unavailable_reason(key, details[key]) for key in registered}
+    retry = {key: reason for key, reason in retry.items() if reason}
+    excluded = {}
+    if retry:
+        second, times = fetch_with_receipts(retry)
+        for key, reason in retry.items():
+            if unavailable_reason(key, second[key]) == reason:
+                excluded[key] = {"reason": reason, "first_check": workshop.utc_stamp(receipts[key]),
+                                 "confirmed_at": workshop.utc_stamp(times[key])}
+            details[key], receipts[key] = second[key], times[key]
+    active = {key: registered[key] for key in sorted(registered) if key not in excluded}
+    if registered and not active:
+        raise ValueError("No confirmed repack could be measured")
+    rows = repacks.validate_packs({key: details[key] for key in active}, active)
+    return rows, excluded
+
+
 def collect(root, started, run_id, trigger, *, fresh=False):
     data = root / "data"
     latest = repacks.read_json(data / "latest.json")
@@ -214,8 +250,9 @@ def collect(root, started, run_id, trigger, *, fresh=False):
     known_ids, original_ids, discovery = workshop.discover_collection_ids(history)
     registered = repacks.registry(data, known_ids)
     details, receipts = fetch_with_receipts(original_ids | registered.keys())
+    packs, excluded = checked_repacks(registered, details, receipts)
     direct_at = max(receipts[item_id] for item_id in original_ids)
-    repack_at = max((receipts[item_id] for item_id in registered), default=direct_at)
+    repack_at = max((receipts[row["id"]] for row in packs), default=direct_at)
     if direct_at <= workshop.timestamp(latest["collected_at"]):
         raise ValueError("Original observation timestamps must increase")
     if pack_history and repack_at <= workshop.timestamp(pack_history[-1]["collected_at"]):
@@ -226,9 +263,14 @@ def collect(root, started, run_id, trigger, *, fresh=False):
         {item_id: details[item_id] for item_id in sorted(original_ids)},
         history, known_ids, discovery, direct_at, slot, run_id, trigger,
     )
-    packs = repacks.validate_packs({item_id: details[item_id] for item_id in sorted(registered)}, registered)
     indirect = repacks.repack_snapshot(packs, repack_at, slot, run_id)
+    if excluded:
+        indirect["unavailable"] = excluded
+        print("::warning::Partial repack coverage. Rechecking next run: " + ", ".join(excluded))
     summary = combined_summary(direct, indirect)
+    if excluded:
+        summary["indirect"].update(coverage="partial", unavailable=excluded)
+        summary["deduplicated_combined"]["coverage"] = "partial"
     adoption_path = root / "reports" / "servers_summary.json"
     adoption = repacks.read_json(adoption_path) if adoption_path.exists() else None
     summary["server_adoption"] = portfolio_section(adoption, now_utc())

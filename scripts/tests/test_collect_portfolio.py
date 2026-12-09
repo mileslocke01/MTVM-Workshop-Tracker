@@ -95,6 +95,63 @@ class CoordinatedCollectionTests(unittest.TestCase):
             portfolio.repacks.history_rows(self.data)[-1]["collection_run_id"], "manual-refresh"
         )
 
+    def test_confirmed_unavailability_and_recovery(self):
+        from scripts.workshop_report_data import verify_snapshot_bundle
+        key = next(iter(self.registry))
+        original = self.details[key]
+        with (patch.object(portfolio.workshop, "discover_ids", side_effect=self.discover),
+              patch.object(portfolio.workshop, "fetch_details", side_effect=self.fetch) as fetch):
+            self.collect()
+            registry = (self.data / "repack_registry.json").read_bytes()
+            self.details[key] = {"publishedfileid": key, "result": 9}
+            partial = self.collect("scheduled", "schedule", delay=3600)
+            fetch.assert_called_with([key])
+            self.assertIn(key, partial["indirect"]["unavailable"])
+            self.assertEqual(partial["indirect"]["listing_count"], len(self.registry) - 1)
+            self.assertEqual(partial["deduplicated_combined"]["coverage"], "partial")
+            self.assertEqual(registry, (self.data / "repack_registry.json").read_bytes())
+            bundle = verify_snapshot_bundle(self.root, self.started + timedelta(seconds=3610))
+            self.assertTrue(bundle["valid"], bundle.get("errors"))
+            self.assertIsNone(bundle["repack_delta"])
+            self.assertIn("Partial coverage", (self.root / "reports/repacks.md").read_text("utf8"))
+            from scripts.report_workshop import run_pipeline
+            result, report, payload = run_pipeline(
+                self.root, mode="full_report", render_only=True, workflow_runs=[],
+                now_utc=self.started + timedelta(seconds=3610), commit_sha="a" * 40,
+            )
+            self.assertTrue(result["valid"])
+            self.assertIn("Partial coverage", report)
+            self.assertIn("Partial coverage", (self.root / "reports/detailed.md").read_text("utf8"))
+            self.assertIn("Partial repack coverage", json.dumps(payload))
+            self.details[key] = original
+            restored = self.collect("restored", delay=3700)
+            self.assertEqual(restored["indirect"]["listing_count"], len(self.registry))
+            self.assertIsNone(verify_snapshot_bundle(self.root, self.started + timedelta(seconds=3710))["repack_delta"])
+
+    def test_unavailable_retry_cannot_hide_a_provider_outage(self):
+        key = next(iter(self.registry))
+        bad = {key: {"publishedfileid": key, "result": 15}}
+        with patch.object(portfolio.workshop, "fetch_details", return_value=bad):
+            with self.assertRaisesRegex(ValueError, "No confirmed repack"):
+                portfolio.checked_repacks({key: []}, bad.copy(), {key: self.started})
+        with patch.object(portfolio.workshop, "fetch_details", side_effect=OSError("timeout")):
+            with self.assertRaises(OSError):
+                portfolio.checked_repacks(self.registry, self.details | bad, {key: self.started})
+        with patch.object(portfolio.workshop, "fetch_details", side_effect=self.fetch):
+            rows, unavailable = portfolio.checked_repacks(self.registry, self.details | bad, {key: self.started})
+            self.assertFalse(unavailable)
+            self.assertEqual(len(rows), len(self.registry))
+
+    def test_fast_manual_and_hourly_schedule(self):
+        import re
+        workflow = (ROOT / ".github/workflows/workshop-tracker.yml").read_text("utf8")
+        hours = {int(h) for group in re.findall(r'cron: "[0-9]+ ([0-9,]+) ', workflow) for h in group.split(",")}
+        self.assertEqual(hours, set(range(24)))
+        self.assertIn("github.event_name == 'schedule' || inputs.deep_scan", workflow)
+        self.assertIn("default: false", workflow.split("deep_scan:", 1)[1].split("notify:", 1)[0])
+        self.assertIn("collect_servers $FRESH &", workflow)
+        self.assertLess(workflow.index('wait "$server_pid"'), workflow.index("--render-only"))
+
     def test_partial_failure_preserves_last_verified_files(self):
         with (
             patch.object(portfolio.workshop, "discover_ids", side_effect=self.discover),
