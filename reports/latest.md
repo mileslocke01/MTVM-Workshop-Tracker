@@ -33,7 +33,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/589d9a229bfc576513c1591a0fdd9c5302ce6d20/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
@@ -47,7 +47,21 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 3. Releases, updates and visibility
 
-No new verified events this collection.
+- Budget Rifle Pack - 1.30.6 · Animation · Most Popular (One Week) · — → #55 Top 100
+- MTVM - 308 · Animation · Most Popular (One Week) · — → #53 Top 100
+- Budget Rifle Pack - 1.30.6 · Sound · Most Popular (One Week) · — → #45 Top 50, Top 100
+- MTVM - 300WM · Sound · Most Popular (One Week) · 48 → #60
+- MTVM - 300PRC · Sound · Most Popular (One Week) · — → #42 Top 50, Top 100
+- MTVM - 7.82 Warbird · Sound · Most Popular (One Week) · 31 → #41
+- MTVM - 3006 · Sound · Most Popular (One Week) · — → #53 Top 100
+- Budget Rifle Pack - 1.30.6 · Weapon · Most Popular (One Week) · — → #45 Top 50, Top 100
+- MTVM - Attachments · Weapon · Most Popular (One Week) · 47 → #52
+- MTVM - 300WM · Weapon · Most Popular (One Week) · 42 → #58
+- MTVM - 308 · Weapon · Most Popular (One Week) · — → #44 Top 50, Top 100
+- MTVM - ULR Scopes · Weapon · Most Popular (One Week) · 41 → #42
+- MTVM - 300PRC · Weapon · Most Popular (One Week) · — → #43 Top 50, Top 100
+- MTVM - 7.82 Warbird · Weapon · Most Popular (One Week) · 31 → #41
+- MTVM - 3006 · Weapon · Most Popular (One Week) · — → #51 Top 100
 
 ## 4. Distribution and adoption
 
@@ -62,7 +76,7 @@ No new verified events this collection.
 
 7 unconfirmed candidates excluded · Collections · AGN Dayz, MTVM Suite
 
-**27 known servers** · 19 direct · 8 indirect · 20 matched in scan · 7 historical. Reported population 2 / 773. Coverage is partial.
+**27 known servers** · 19 direct · 8 indirect · 19 matched in scan · 8 historical. Reported population 5 / 763. Coverage is partial.
 
 ## 5. Milestones and tracker health
 
@@ -70,16 +84,16 @@ No new verified events this collection.
 - Direct · 496/500 · 99.2% · 4 remaining
 - Direct · 496/1000 · 49.6% · 504 remaining
 
-Workflow · in_progress at render time · Last completed #115 success
+Workflow · in_progress at render time · Last completed #116 success
 
 - Workshop expires Dec 10, 2026 08:29:58 AM NST
-- Server scan · Dec 10, 2026 12:07:05 AM NST · stale or unavailable
+- Server scan · Dec 10, 2026 06:39:20 AM NST · fresh
 - DayZMetrics · partial 3839315696: HTTP Error 404: Not Found
 - DayZ Beans · public_lookup_only
 - DZSA Launcher · partial
-- Candidates · ok · Dec 10, 2026 06:29:58 AM NST
-- Collections · ok · Dec 10, 2026 06:29:58 AM NST
-- Rankings · partial stale · 6:24:02 · Tag Review trend page 1: Missing Workshop tag
-- Comments · partial stale · 6:23:28 · 3818579618: No verified public thread
+- Candidates · ok · Dec 10, 2026 06:37:36 AM NST
+- Collections · ok · Dec 10, 2026 06:37:37 AM NST
+- Rankings · partial  · 0:01:04 · Tag Review trend page 1: Missing Workshop tag
+- Comments · partial  · 0:00:29 · 3818579618: No verified public thread
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/589d9a229bfc576513c1591a0fdd9c5302ce6d20/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/589d9a229bfc576513c1591a0fdd9c5302ce6d20/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/589d9a229bfc576513c1591a0fdd9c5302ce6d20/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)

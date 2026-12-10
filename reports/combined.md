@@ -39,6 +39,6 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 **27 servers with inventory evidence** · 19 direct · 8 indirect · 0 both · 7 confirmed online.
 
-**Server data** · stale · 2026-12-10T00:07:05.628181-03:30
+**Server data** · partial · 2026-12-10T06:39:20.129075-03:30
 
 [Server inventory, coverage and charts](servers.md)
