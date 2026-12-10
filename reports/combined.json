@@ -1,34 +1,34 @@
 {
-  "collection_run_id": "48470515633",
-  "collection_slot": "2026-12-10T03:45:00Z",
-  "collection_trigger": "schedule",
+  "collection_run_id": "48520319140",
+  "collection_slot": "2026-12-10T09:45:00Z",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-10T06:15:08.808927Z",
+  "fresh_until": "2026-12-10T11:59:58.401938Z",
   "direct": {
-    "collected_at": "2026-12-10T04:15:08.808927Z",
-    "collected_at_local": "2026-12-10T00:45:08.808927-03:30",
+    "collected_at": "2026-12-10T09:59:58.401938Z",
+    "collected_at_local": "2026-12-10T06:29:58.401938-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 487,
-      "visitors": 1466,
-      "favorites": 86
+      "subscribers": 496,
+      "visitors": 1473,
+      "favorites": 93
     }
   },
   "indirect": {
-    "collected_at": "2026-12-10T04:15:08.808927Z",
-    "collected_at_local": "2026-12-10T00:45:08.808927-03:30",
+    "collected_at": "2026-12-10T09:59:58.401938Z",
+    "collected_at_local": "2026-12-10T06:29:58.401938-03:30",
     "listing_count": 6,
     "totals": {
-      "subscribers": 418,
-      "visitors": 176,
+      "subscribers": 419,
+      "visitors": 177,
       "favorites": 1
     },
     "coverage": "partial",
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-10T04:15:08.808927Z",
-        "confirmed_at": "2026-12-10T04:15:09.063846Z"
+        "first_check": "2026-12-10T09:59:58.401938Z",
+        "confirmed_at": "2026-12-10T09:59:58.535904Z"
       }
     }
   },
@@ -36,9 +36,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 905,
-      "visitors": 1642,
-      "favorites": 87
+      "subscribers": 915,
+      "visitors": 1650,
+      "favorites": 94
     },
     "unique_people": null,
     "server_installations": null,
@@ -48,7 +48,7 @@
     {
       "id": "3818579618",
       "name": "BRP",
-      "direct_subscribers": 71,
+      "direct_subscribers": 72,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -64,7 +64,7 @@
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 57,
+      "direct_subscribers": 58,
       "confirmed_pack_ids": [
         "3832533759",
         "3833235363",
@@ -82,12 +82,12 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 366
+      "indirect_subscribers": 368
     },
     {
       "id": "3845419659",
       "name": "MTVM300WM",
-      "direct_subscribers": 28,
+      "direct_subscribers": 29,
       "confirmed_pack_ids": [
         "3839315696"
       ],
@@ -103,12 +103,12 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 403
+      "indirect_subscribers": 404
     },
     {
       "id": "3842661346",
       "name": "MTVM308",
-      "direct_subscribers": 50,
+      "direct_subscribers": 51,
       "confirmed_pack_ids": [
         "3832533759",
         "3833235363",
@@ -119,14 +119,14 @@
     {
       "id": "3850086943",
       "name": "MTVM - Scaled Ragdolls",
-      "direct_subscribers": 13,
+      "direct_subscribers": 14,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 44,
+      "direct_subscribers": 45,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -143,7 +143,7 @@
     {
       "id": "3843872999",
       "name": "MTVM300PRC",
-      "direct_subscribers": 38,
+      "direct_subscribers": 39,
       "confirmed_pack_ids": [
         "3839315696"
       ],
@@ -152,14 +152,14 @@
     {
       "id": "3848417110",
       "name": "MTVM - 7.82 Warbird",
-      "direct_subscribers": 19,
+      "direct_subscribers": 20,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3845419090",
       "name": "MTVM3006",
-      "direct_subscribers": 15,
+      "direct_subscribers": 16,
       "confirmed_pack_ids": [
         "3839315696"
       ],
@@ -176,7 +176,7 @@
     }
   ],
   "server_adoption": {
-    "status": "partial",
+    "status": "stale",
     "collected_at": "2026-12-10T03:37:05.628181Z",
     "collected_at_local": "2026-12-10T00:07:05.628181-03:30",
     "fresh_until": "2026-12-10T07:37:05.628181Z",

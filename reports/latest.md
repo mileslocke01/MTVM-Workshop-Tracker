@@ -1,49 +1,49 @@
 # MTVM Workshop
 
-**Dec 10, 2026 12:45:08 AM NST** · [Run #115](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/runs/48470515633) · schedule · **Fresh** · Validated
+**Dec 10, 2026 06:29:58 AM NST** · [Run #116](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/runs/48520319140) · workflow_dispatch · **Fresh** · Validated
 
 > **Partial coverage** - Steam could not provide counts for 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
 | Direct | Repack | Combined | Item visitors | Favorites | Conversion |
 |---:|---:|---:|---:|---:|---:|
-| 487 (+0) | 418 (+0) | 905 (+0) | 1,466 (+0) | 86 (+0) | 33.2% (+0.0 pp) |
+| 496 (+9) | 419 (+1) | 915 (+10) | 1,473 (+7) | 93 (+7) | 33.7% (+0.5 pp) |
 
-14 originals · 6 packs · Changes since Dec 10, 2026 12:05:18 AM NST. People can overlap across listings. Conversion divides current direct subscriptions by cumulative item visitors.
+14 originals · 6 packs · Changes since Dec 10, 2026 12:45:08 AM NST. People can overlap across listings. Conversion divides current direct subscriptions by cumulative item visitors.
 
 ## 1. Portfolio
 
 | Mod | Visitors (Δ) | Subscribers (Δ) | Favorites (Δ) | Conversion | Indirect |
 |---|---:|---:|---:|---:|---:|
-| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 225 (+0) | 71 (+0) | 8 (+0) | 31.6% | 0 |
-| [338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 155 (+0) | 50 (+0) | 14 (+0) | 32.3% | 0 |
-| [Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 152 (+0) | 57 (+0) | 7 (+0) | 37.5% | 58 |
-| [408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 142 (+0) | 35 (+0) | 8 (+0) | 24.6% | 366 |
-| [300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 115 (+0) | 28 (+0) | 5 (+0) | 24.3% | 0 |
-| [50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 111 (+0) | 38 (+0) | 3 (+0) | 34.2% | 403 |
-| [308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 106 (+0) | 50 (+0) | 6 (+0) | 47.2% | 58 |
-| [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 91 (+0) | 13 (+0) | 5 (+0) | 14.3% | 0 |
-| [Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 76 (+0) | 44 (+0) | 5 (+0) | 57.9% | 52 |
-| [ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 71 (+0) | 20 (+0) | 7 (+0) | 28.2% | 0 |
-| [300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 67 (+0) | 38 (+0) | 5 (+0) | 56.7% | 0 |
-| [7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 66 (+0) | 19 (+0) | 7 (+0) | 28.8% | 0 |
-| [3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 64 (+0) | 15 (+0) | 4 (+0) | 23.4% | 0 |
+| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 226 (+1) | 72 (+1) | 9 (+1) | 31.9% | 0 |
+| [338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 156 (+1) | 50 (+0) | 14 (+0) | 32.1% | 0 |
+| [Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 152 (+0) | 58 (+1) | 7 (+0) | 38.2% | 58 |
+| [408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 142 (+0) | 35 (+0) | 8 (+0) | 24.6% | 368 |
+| [300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 117 (+2) | 29 (+1) | 6 (+1) | 24.8% | 0 |
+| [50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 111 (+0) | 38 (+0) | 3 (+0) | 34.2% | 404 |
+| [308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 106 (+0) | 51 (+1) | 7 (+1) | 48.1% | 58 |
+| [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 91 (+0) | 14 (+1) | 5 (+0) | 15.4% | 0 |
+| [Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 77 (+1) | 45 (+1) | 6 (+1) | 58.4% | 52 |
+| [ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 72 (+1) | 20 (+0) | 7 (+0) | 27.8% | 0 |
+| [300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 68 (+1) | 39 (+1) | 6 (+1) | 57.4% | 0 |
+| [7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 66 (+0) | 20 (+1) | 8 (+1) | 30.3% | 0 |
+| [3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 64 (+0) | 16 (+1) | 5 (+1) | 25.0% | 0 |
 | [Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 25 (+0) | 9 (+0) | 2 (+0) | 36.0% | 52 |
 
 Indirect counts can overlap across mods. Each pack contributes once to combined subscriptions.
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/4753f6a5dbee845801a1c78ea5f462aa526f8ff2/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
-| Previous | 0:39:50 | +0 | +0 | +0 | +0 | +0 |
-| 12h · nearest | 16:18:45 | +16 | +16 | +0 | +21 | +2 |
-| 24h | 1 day, 1:22:23 | +18 | +18 | +0 | +25 | +3 |
-| 7d · nearest | 7 days, 2:31:50 | +89 | +76 | +13 | +307 | +31 |
-| 30d · nearest | 12 days, 14:14:09 | +214 | +162 | +52 | +622 | +46 |
-| Tracker lifetime | 12 days, 14:14:09 | +214 | +162 | +52 | +622 | +46 |
-| Author baseline | 2026-11-23 morning | +359 | 255 | 104 | +937 | +58 |
+| Previous | 5:44:50 | +9 | +9 | +0 | +7 | +7 |
+| 12h · nearest | 10:51:44 | +10 | +10 | +0 | +15 | +7 |
+| 24h · nearest | 22:03:35 | +25 | +25 | +0 | +28 | +9 |
+| 7d | 7 days, 0:18:32 | +100 | +86 | +14 | +306 | +36 |
+| 30d · nearest | 12 days, 19:58:58 | +223 | +169 | +54 | +629 | +53 |
+| Tracker lifetime | 12 days, 19:58:58 | +223 | +169 | +54 | +629 | +53 |
+| Author baseline | 2026-11-23 morning | +368 | 260 | 108 | +944 | +65 |
 
 ## 3. Releases, updates and visibility
 
@@ -53,9 +53,9 @@ No new verified events this collection.
 
 | Confirmed pack | Original mods | Subs |
 |---|---:|---:|
-| [M\_Pak\_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | 2 | 305 |
+| [M\_Pak\_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | 2 | 307 |
 | [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | 6 | 52 |
-| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | 1 | 46 |
+| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | 1 | 45 |
 | [COB\_WeaponPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3843754734) | 1 | 9 |
 | [YNS\_Nasdara\_v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3833235363) | 2 | 6 |
 | [CipherZ Server Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3839315696) | 9 | 0 |
@@ -66,20 +66,20 @@ No new verified events this collection.
 
 ## 5. Milestones and tracker health
 
-- BRP · 71/100 · 71.0% · 29 remaining
-- Direct · 487/500 · 97.4% · 13 remaining
-- Direct · 487/1000 · 48.7% · 513 remaining
+- BRP · 72/100 · 72.0% · 28 remaining
+- Direct · 496/500 · 99.2% · 4 remaining
+- Direct · 496/1000 · 49.6% · 504 remaining
 
-Workflow · in_progress at render time · Last completed #114 success
+Workflow · in_progress at render time · Last completed #115 success
 
-- Workshop expires Dec 10, 2026 02:45:08 AM NST
-- Server scan · Dec 10, 2026 12:07:05 AM NST · fresh
+- Workshop expires Dec 10, 2026 08:29:58 AM NST
+- Server scan · Dec 10, 2026 12:07:05 AM NST · stale or unavailable
 - DayZMetrics · partial 3839315696: HTTP Error 404: Not Found
 - DayZ Beans · public_lookup_only
 - DZSA Launcher · partial
-- Candidates · ok · Dec 10, 2026 12:45:09 AM NST
-- Collections · ok · Dec 10, 2026 12:45:09 AM NST
-- Rankings · partial  · 0:39:17 · Tag Review trend page 1: Missing Workshop tag
-- Comments · partial  · 0:38:43 · 3818579618: No verified public thread
+- Candidates · ok · Dec 10, 2026 06:29:58 AM NST
+- Collections · ok · Dec 10, 2026 06:29:58 AM NST
+- Rankings · partial stale · 6:24:00 · Tag Review trend page 1: Missing Workshop tag
+- Comments · partial stale · 6:23:26 · 3818579618: No verified public thread
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/4753f6a5dbee845801a1c78ea5f462aa526f8ff2/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/4753f6a5dbee845801a1c78ea5f462aa526f8ff2/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/4753f6a5dbee845801a1c78ea5f462aa526f8ff2/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)
