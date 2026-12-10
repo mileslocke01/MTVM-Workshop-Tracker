@@ -3,21 +3,21 @@
   "dataset_status": "stale_server",
   "dataset_label": "Fresh direct/repack; server snapshot stale or unavailable (>4h)",
   "workflow_status": "in_progress",
-  "workflow_detail": "Run 48427418204 was generating this report. Its final conclusion was pending at render time",
+  "workflow_detail": "Run 48453552604 was generating this report. Its final conclusion was pending at render time",
   "no_new_snapshot": false,
   "direct_stale": false,
   "server_stale": true,
   "server_older_than_direct": true,
-  "checked_at": "2026-12-09T23:08:22.316270Z",
+  "checked_at": "2026-12-10T02:04:52.273576Z",
   "decision": {
     "send": true,
     "render": true,
     "mode": "full_report",
-    "slot_id": null,
+    "slot_id": "2026-12-09T22:00-NST",
     "reason": "manual_dispatch_always_reports",
     "triggers": [
       "manual_dispatch"
     ],
-    "baseline_source": "nearest_earlier (2026-12-09T11:56:23.542053Z, ~11.2h)"
+    "baseline_source": "nearest_earlier (2026-12-09T11:56:23.542053Z, ~14.1h)"
   }
 }
