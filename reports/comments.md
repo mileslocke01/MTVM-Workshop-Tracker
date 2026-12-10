@@ -1,11 +1,11 @@
 # Public Workshop comments
 
-2026-12-10T10:08:51.744483Z
+2026-12-10T19:58:34.562927Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
 
-**0 new or edited comments**
+**1 new or edited comments**
 
 ## MTVM - 338
 
@@ -40,6 +40,9 @@ Developer replies require a verified creator identifier and an explicit parent c
 
 ## MTVM - 7.82 Warbird
 
+- [2026-12-10T11:30:09Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english) · mtvmiles · repack request, developer
+  > Permission is granted to repack any MTVM-prefixed mod into non-monetized server packs with credit. Reach out on Discord (@​mtvmiles) if you run into any issues.
+
 - [2026-12-06T05:20:00Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english) · odin actual · repack request
   > i would like to repack permission with full cradit going to mod creator
 
@@ -72,7 +75,7 @@ Developer replies require a verified creator identifier and an explicit parent c
 - 3842661346: No verified public thread
 - 3843276988: No verified public thread
 - 3847135921: No verified public thread
-- 3843872999: No verified public thread
-- 3845419090: HTTP Error 429: Too Many Requests
+- 3843872999: HTTP Error 429: Too Many Requests
+- 3845419090: Public scan budget exhausted
 - 3846225397: Public scan budget exhausted
 - 3842888540: Public scan budget exhausted
