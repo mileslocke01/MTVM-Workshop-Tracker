@@ -1,12 +1,12 @@
 # MTVM Workshop repack subscriptions
 
-**486 direct subscriptions** · **418 confirmed-pack subscriptions** · **6 measured packs**
+**487 direct subscriptions** · **418 confirmed-pack subscriptions** · **6 measured packs**
 
-**Direct collection** · December 09, 2026 at 22:34:46 NST · Steam Workshop API
+**Direct collection** · December 10, 2026 at 00:05:18 NST · Steam Workshop API
 
-**Repack collection** · December 09, 2026 at 22:34:46 NST · Steam Workshop API
+**Repack collection** · December 10, 2026 at 00:05:18 NST · Steam Workshop API
 
-**Repack comparison** · December 09, 2026 at 19:38:14 NST · Steam Workshop API
+**Repack comparison** · December 09, 2026 at 22:34:46 NST · Steam Workshop API
 
 **Portfolio repack change** · +0 subscriptions
 
@@ -28,7 +28,7 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 13 | 0 | 0 | +0 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 44 | 2 | 52 | +0 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 20 | 0 | 0 | +0 |
-| [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 37 | 1 | 0 | +0 |
+| [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 38 | 1 | 0 | +0 |
 | [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 19 | 0 | 0 | +0 |
 | [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 15 | 1 | 0 | +0 |
 | [MTVM Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 9 | 1 | 52 | +0 |

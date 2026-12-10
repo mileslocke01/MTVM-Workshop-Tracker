@@ -2,17 +2,17 @@
 
 > **Partial coverage** - Steam could not provide counts for 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
-**Originals retrieved** · December 09, 2026 at 22:34:46 NST
+**Originals retrieved** · December 10, 2026 at 00:05:18 NST
 
-**Repacks retrieved** · December 09, 2026 at 22:34:46 NST
+**Repacks retrieved** · December 10, 2026 at 00:05:18 NST
 
-Treat this report as stale after December 10, 2026 at 00:34:46 NST.
+Treat this report as stale after December 10, 2026 at 02:05:18 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 14 | 486 | 1,465 | 86 |
+| Original listings | 14 | 487 | 1,466 | 86 |
 | Confirmed repacks | 6 | 418 | 176 | 1 |
-| All unique listings | 20 | 904 | 1,641 | 87 |
+| All unique listings | 20 | 905 | 1,642 | 87 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -28,7 +28,7 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 13 | 0 | 0 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 44 | 2 | 52 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 20 | 0 | 0 |
-| [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 37 | 1 | 0 |
+| [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 38 | 1 | 0 |
 | [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 19 | 0 | 0 |
 | [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 15 | 1 | 0 |
 | [MTVM Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 9 | 1 | 52 |
@@ -37,8 +37,8 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 ## Server adoption
 
-**26 servers with inventory evidence** · 18 direct · 8 indirect · 0 both · 6 confirmed online.
+**27 servers with inventory evidence** · 19 direct · 8 indirect · 0 both · 7 confirmed online.
 
-**Server data** · stale · 2026-12-09T08:28:12.475185-03:30
+**Server data** · partial · 2026-12-10T00:07:05.628181-03:30
 
 [Server inventory, coverage and charts](servers.md)
