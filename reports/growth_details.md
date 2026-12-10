@@ -1,14 +1,14 @@
 # MTVM Workshop Growth
 
-**Collected Dec 10, 2026 12:05:18 AM NST** · Steam Workshop API
+**Collected Dec 10, 2026 12:45:08 AM NST** · Steam Workshop API
 
-Treat this snapshot as stale after Dec 10, 2026 02:05:18 AM NST.
+Treat this snapshot as stale after Dec 10, 2026 02:45:08 AM NST.
 
 ![Subscription, visitor, favorite, conversion and tracked mod cards](overview.svg)
 
 ## Full statistics
 
-Changes are compared with Dec 09, 2026 10:34:46 PM NST.
+Changes are compared with Dec 10, 2026 12:05:18 AM NST.
 
 | Mod | Visitors | Subscribers | Favorites | Conversion |
 |---|---:|---:|---:|---:|
@@ -18,15 +18,15 @@ Changes are compared with Dec 09, 2026 10:34:46 PM NST.
 | [408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 142 | 35 | 8 | 24.6% |
 | [300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 115 | 28 | 5 | 24.3% |
 | [50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 111 | 38 | 3 | 34.2% |
-| [308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 106 (+1) | 50 | 6 | 47.2% |
+| [308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 106 | 50 | 6 | 47.2% |
 | [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 91 | 13 | 5 | 14.3% |
 | [Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 76 | 44 | 5 | 57.9% |
 | [ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 71 | 20 | 7 | 28.2% |
-| [300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 67 | 38 (+1) | 5 | 56.7% |
+| [300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 67 | 38 | 5 | 56.7% |
 | [7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 66 | 19 | 7 | 28.8% |
 | [3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 64 | 15 | 4 | 23.4% |
 | [Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 25 | 9 | 2 | 36.0% |
-| **Combined · 14 mods** | **1,466 (+1)** | **487 (+1)** | **86** | **33.2%** |
+| **Combined · 14 mods** | **1,466** | **487** | **86** | **33.2%** |
 
 Portfolio counts sum Workshop items. The same person can contribute to several items.
 
@@ -46,9 +46,9 @@ Growth is shown as subscriptions / visitors / favorites. These comparisons use t
 
 | Window | Reference in Newfoundland | Net growth | Existing mods | Opening counts from new mods | Later growth of new mods |
 |---|---|---|---|---|---|
-| Previous collection | Dec 09, 2026 10:34 PM NST | +1 / +1 / 0 | +1 / +1 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Previous collection | Dec 10, 2026 12:05 AM NST | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
 | Last 24 hours | Dec 08, 2026 11:22 PM NST | +18 / +25 / +3 | +18 / +25 / +3 | 0 / 0 / 0 | 0 / 0 / 0 |
-| Last 7 days | Dec 02, 2026 10:13 PM NST | +89 / +307 / +31 | +76 / +216 / +26 | 0 / +1 / 0 | +13 / +90 / +5 |
+| Last 7 days | Insufficient history | — | — | — | — |
 | Last 30 days | Insufficient history | — | — | — | — |
 | Since first tracker snapshot | Nov 27, 2026 10:31 AM NST | +214 / +622 / +46 | +162 / +394 / +27 | +5 / +8 / +2 | +47 / +220 / +17 |
 
@@ -59,26 +59,26 @@ Cells show subscriber / visitor / favorite changes. New means the item started t
 
 | Mod | Previous | 24h | 7d | 30d | Since first tracker snapshot |
 |---|---|---|---|---|---|
-| BRP | 0 / 0 / 0 | +2 / 0 / 0 | +9 / +14 / +1 | — | +16 / +26 / +3 |
-| 338 | 0 / 0 / 0 | 0 / +2 / 0 | +4 / +28 / +4 | — | +24 / +84 / +8 |
-| Attachments | 0 / 0 / 0 | +1 / +7 / +1 | +2 / +15 / +2 | — | +13 / +33 / +1 |
-| 408 | 0 / 0 / 0 | 0 / +1 / 0 | +2 / +10 / +1 | — | +11 / +23 / 0 |
-| 300WM | 0 / 0 / 0 | +5 / +1 / 0 | +14 / +35 / +2 | — | +21 / +81 / +4 |
-| 50 | 0 / 0 / 0 | 0 / 0 / 0 | +1 / +11 / +1 | — | +16 / +32 / +1 |
-| 308 | 0 / +1 / 0 | 0 / +2 / 0 | +3 / +10 / +1 | — | +14 / +21 / +2 |
-| Scaled Ragdolls | 0 / 0 / 0 | +3 / +5 / +1 | New | — | New |
-| Ammo | 0 / 0 / 0 | +5 / +1 / 0 | +14 / +8 / +1 | — | +19 / +20 / +2 |
-| ULR Scopes | 0 / 0 / 0 | +1 / +3 / +1 | +6 / +22 / +3 | — | New |
-| 300PRC | +1 / 0 / 0 | +1 / 0 / 0 | +5 / +7 / +1 | — | +15 / +18 / +2 |
-| 7.82 Warbird | 0 / 0 / 0 | 0 / +1 / 0 | +9 / +36 / +6 | — | New |
-| 3006 | 0 / 0 / 0 | 0 / +1 / 0 | +4 / +13 / +2 | — | +9 / +39 / +3 |
-| Bevs | 0 / 0 / 0 | 0 / +1 / 0 | +3 / +7 / +1 | — | +4 / +17 / +1 |
+| BRP | 0 / 0 / 0 | +2 / 0 / 0 | — | — | +16 / +26 / +3 |
+| 338 | 0 / 0 / 0 | 0 / +2 / 0 | — | — | +24 / +84 / +8 |
+| Attachments | 0 / 0 / 0 | +1 / +7 / +1 | — | — | +13 / +33 / +1 |
+| 408 | 0 / 0 / 0 | 0 / +1 / 0 | — | — | +11 / +23 / 0 |
+| 300WM | 0 / 0 / 0 | +5 / +1 / 0 | — | — | +21 / +81 / +4 |
+| 50 | 0 / 0 / 0 | 0 / 0 / 0 | — | — | +16 / +32 / +1 |
+| 308 | 0 / 0 / 0 | 0 / +2 / 0 | — | — | +14 / +21 / +2 |
+| Scaled Ragdolls | 0 / 0 / 0 | +3 / +5 / +1 | — | — | New |
+| Ammo | 0 / 0 / 0 | +5 / +1 / 0 | — | — | +19 / +20 / +2 |
+| ULR Scopes | 0 / 0 / 0 | +1 / +3 / +1 | — | — | New |
+| 300PRC | 0 / 0 / 0 | +1 / 0 / 0 | — | — | +15 / +18 / +2 |
+| 7.82 Warbird | 0 / 0 / 0 | 0 / +1 / 0 | — | — | New |
+| 3006 | 0 / 0 / 0 | 0 / +1 / 0 | — | — | +9 / +39 / +3 |
+| Bevs | 0 / 0 / 0 | 0 / +1 / 0 | — | — | +4 / +17 / +1 |
 
 </details>
 
 ### Growth since Nov 23, 2026 morning
 
-Baseline supplied by the author. The latest column uses the Dec 10, 2026 12:05:18 AM NST tracker snapshot.
+Baseline supplied by the author. The latest column uses the Dec 10, 2026 12:45:08 AM NST tracker snapshot.
 
 | Metric | Reported baseline | Latest | Net change | Growth |
 |---|---:|---:|---:|---:|
@@ -130,10 +130,10 @@ Next portfolio target is **500**.
 
 ## Performance highlights
 
-- **Biggest subscriber gains** · 300PRC +1.
-- **Biggest visitor gains** · 308 +1.
+- **Biggest subscriber gains** · None in the latest collection.
+- **Biggest visitor gains** · None in the latest collection.
 - **Subscriber losses** · None in the latest collection.
-- **New all-time subscriber peaks** · 300PRC 38.
+- **New all-time subscriber peaks** · None in the latest collection.
 - **Highest ratios on 30+ visitors** · Ammo 57.9%, 300PRC 56.7%, 308 47.2%.
 - **Below 25% on 30+ visitors** · 408 24.6%, 300WM 24.3%, Scaled Ragdolls 14.3%, 3006 23.4%.
 - **Small samples** · Bevs 25 visitors.

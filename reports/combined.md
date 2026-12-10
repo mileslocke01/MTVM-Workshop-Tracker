@@ -2,11 +2,11 @@
 
 > **Partial coverage** - Steam could not provide counts for 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
-**Originals retrieved** · December 10, 2026 at 00:05:18 NST
+**Originals retrieved** · December 10, 2026 at 00:45:08 NST
 
-**Repacks retrieved** · December 10, 2026 at 00:05:18 NST
+**Repacks retrieved** · December 10, 2026 at 00:45:08 NST
 
-Treat this report as stale after December 10, 2026 at 02:05:18 NST.
+Treat this report as stale after December 10, 2026 at 02:45:08 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
