@@ -30,8 +30,8 @@ on:
         default: true
   schedule:
     # UTC. The fallback retries the same three-hour window if still unpublished.
-    - cron: "15 */3 * * *"
-    - cron: "15 1,4,7,10,13,16,19,22 * * *"
+    - cron: "17 */3 * * *"
+    - cron: "17 1,4,7,10,13,16,19,22 * * *"
     # Evaluate the published snapshot with scheduled notification rules, never collect.
     - cron: "0 10,22 * * *"
       timezone: "America/St_Johns"
