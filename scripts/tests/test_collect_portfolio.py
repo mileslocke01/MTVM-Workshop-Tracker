@@ -26,7 +26,7 @@ class CoordinatedCollectionTests(unittest.TestCase):
         self.old_repack = history[-1] if history else baseline
         previous_times = [portfolio.workshop.timestamp(frame["collected_at"]) for frame in
                           (self.latest, self.old_repack) if "collected_at" in frame]
-        self.started = portfolio.workshop.hourly_slot(max(previous_times)) + timedelta(hours=1, minutes=1)
+        self.started = (max(previous_times) + timedelta(days=1)).replace(hour=3, minute=35, second=0, microsecond=0)
         self.details = {}
         for group, creator in (
             (self.latest["items"], portfolio.workshop.CREATOR),
@@ -42,10 +42,10 @@ class CoordinatedCollectionTests(unittest.TestCase):
     def discover(self):
         return {row["id"] for row in self.latest["items"]}
 
-    def collect(self, run_id="test-run", trigger="workflow_dispatch", delay=0):
+    def collect(self, run_id="test-run", trigger="workflow_dispatch", delay=0, *, fresh=False):
         started = self.started + timedelta(seconds=delay)
         with patch.object(portfolio, "now_utc", return_value=started + timedelta(seconds=1)):
-            return portfolio.collect(self.root, started, run_id, trigger)
+            return portfolio.collect(self.root, started, run_id, trigger, fresh=fresh)
 
     def fetch(self, ids):
         return {item_id: self.details[item_id] for item_id in ids}
@@ -85,8 +85,9 @@ class CoordinatedCollectionTests(unittest.TestCase):
             saved = self.files()
             self.assertIsNone(self.collect("retry-schedule", "schedule", delay=12 * 60))
             self.assertEqual(self.files(), saved)
-            second = self.collect("manual-refresh", delay=13 * 60)
-            self.assertIsNone(self.collect("manual-refresh", delay=14 * 60))
+            second = self.collect("manual-refresh", delay=13 * 60, fresh=True)
+            self.assertIsNone(self.collect("manual-refresh", delay=14 * 60, fresh=True))
+            self.assertIsNone(self.collect("fallback-after-manual", "schedule", delay=40 * 60))
         self.assertEqual(discover.call_count, 2)
         self.assertEqual(fetch.call_count, 2)
         self.assertEqual(first["collection_slot"], second["collection_slot"])
@@ -94,6 +95,28 @@ class CoordinatedCollectionTests(unittest.TestCase):
         self.assertEqual(
             portfolio.repacks.history_rows(self.data)[-1]["collection_run_id"], "manual-refresh"
         )
+
+    def test_delayed_primary_0335_and_fallback_0415_publish_once(self):
+        with (patch.object(portfolio.workshop, "discover_ids", side_effect=self.discover),
+              patch.object(portfolio.workshop, "fetch_details", side_effect=self.fetch) as fetch):
+            first = self.collect("primary", "schedule")
+            self.assertTrue(first["collection_slot"].endswith("T03:00:00Z"))
+            saved = self.files()
+            self.assertIsNone(self.collect("fallback", "schedule", delay=40 * 60))
+            self.assertEqual(saved, self.files())
+            fetch.assert_called_once()
+            following = self.collect("next", "schedule", delay=145 * 60)
+            self.assertTrue(following["collection_slot"].endswith("T06:00:00Z"))
+
+    def test_failed_scheduled_attempt_leaves_slot_retryable(self):
+        with (patch.object(portfolio.workshop, "discover_ids", side_effect=self.discover),
+              patch.object(portfolio.workshop, "fetch_details", side_effect=self.fetch)):
+            saved = self.files()
+            with patch.object(portfolio, "write_pair", side_effect=OSError("not published")):
+                with self.assertRaises(OSError):
+                    self.collect("primary", "schedule")
+            self.assertEqual(saved, self.files())
+            self.assertEqual(self.collect("retry", "schedule", delay=40 * 60)["collection_run_id"], "retry")
 
     def test_confirmed_unavailability_and_recovery(self):
         from scripts.workshop_report_data import verify_snapshot_bundle
@@ -142,11 +165,10 @@ class CoordinatedCollectionTests(unittest.TestCase):
             self.assertFalse(unavailable)
             self.assertEqual(len(rows), len(self.registry))
 
-    def test_fast_manual_and_hourly_schedule(self):
-        import re
+    def test_fast_manual_and_three_hour_schedule(self):
         workflow = (ROOT / ".github/workflows/workshop-tracker.yml").read_text("utf8")
-        hours = {int(h) for group in re.findall(r'cron: "[0-9]+ ([0-9,]+) ', workflow) for h in group.split(",")}
-        self.assertEqual(hours, set(range(24)))
+        self.assertEqual(workflow.count("- cron:"), 3)
+        self.assertEqual(workflow.count("steps.primary.outputs.collected == 'true'"), 5)
         self.assertIn("github.event_name == 'schedule' || inputs.deep_scan", workflow)
         self.assertIn("default: false", workflow.split("deep_scan:", 1)[1].split("notify:", 1)[0])
         self.assertIn("collect_servers $FRESH &", workflow)

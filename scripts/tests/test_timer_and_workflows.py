@@ -81,15 +81,31 @@ class TimerAndWorkflowTests(unittest.TestCase):
         self.assertTrue(failed["dispatch"])
         self.assertEqual(failed["retry_increment"], 1)
 
+    def test_report_tick_reuses_fresh_snapshot_across_both_seasons(self):
+        from scripts.workshop_report_data import FRESH_FOR, LOCAL, scheduled_delivery_slot
+        self.assertEqual(FRESH_FOR, timedelta(hours=2))
+        for month, zone, age in [(1, "NST", 75), (7, "NDT", 15)]:
+            for hour in (10, 22):
+                tick = datetime(2026, month, 12, hour, tzinfo=LOCAL).astimezone(timezone.utc)
+                primary = tick.replace(hour=tick.hour // 3 * 3, minute=15)
+                self.assertEqual(tick - primary, timedelta(minutes=age))
+                self.assertLess(tick - primary, FRESH_FOR)
+                self.assertEqual(scheduled_delivery_slot(tick)[0], f"2026-{month:02}-12T{hour}:00-{zone}")
+        yml = (ROOT / ".github/workflows/workshop-tracker.yml").read_text(encoding="utf8")
+        self.assertIn('cron: "0 10,22 * * *"\n      timezone: "America/St_Johns"', yml)
+        self.assertIn("github.event.schedule == '0 10,22 * * *'", yml)
+        self.assertIn("steps.config.outputs.report_tick != 'true'", yml)
+        self.assertEqual(yml.count("steps.config.outputs.report_tick == 'true'"), 2)
+        self.assertIn('echo "mode=auto"', yml)
+
     def test_workflow_ordering_and_secret_handling(self):
         yml = (ROOT / ".github" / "workflows" / "workshop-tracker.yml").read_text(encoding="utf-8")
         self.assertLess(yml.index("collect_servers"), yml.index("--notify-only"))
         self.assertNotIn("vars.DISCORD_WEBHOOK_URL", yml)
         self.assertIn("secrets.DISCORD_WEBHOOK_URL", yml)
         self.assertIn("cancel-in-progress: false", yml)
-        self.assertIn("37 0,1,12,13 * * *", yml)
-        self.assertIn("19 1,2,13,14 * * *", yml)
-        self.assertIn("52 3,6,9,15,18,21 * * *", yml)
+        self.assertIn("15 */3 * * *", yml)
+        self.assertIn("15 1,4,7,10,13,16,19,22 * * *", yml)
         self.assertIn("if: success() && steps.config.outputs.mode != 'collect_only'", yml)
 
 

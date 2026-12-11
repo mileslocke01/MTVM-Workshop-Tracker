@@ -223,11 +223,36 @@ def checked_repacks(registered, details, receipts):
     return rows, excluded
 
 
+def three_hour_slot(when):
+    utc = when.astimezone(timezone.utc)
+    return utc.replace(hour=utc.hour - utc.hour % 3, minute=0, second=0, microsecond=0)
+
+
+def scheduled_pair_saved(data, pack_history, slot):
+    # Both histories are pushed in one commit. Manual refreshes may be newer.
+    key = workshop.utc_stamp(slot)
+    runs = {row["collection_run_id"] for row in pack_history
+            if row.get("collection_slot") == key and row.get("collection_run_id")}
+    if not runs:
+        return False
+    with (data / "history.jsonl").open(encoding="utf8") as history:
+        for line in history:
+            if key in line:
+                row = json.loads(line)
+                if (row.get("collection_trigger") == "schedule" and row.get("collection_slot") == key
+                        and row.get("collection_run_id") in runs):
+                    return True
+    return False
+
+
 def collect(root, started, run_id, trigger, *, fresh=False):
     data = root / "data"
     latest = repacks.read_json(data / "latest.json")
     pack_history = repacks.history_rows(data)
-    slot = workshop.hourly_slot(started)
+    slot = three_hour_slot(started)
+    if trigger == "schedule" and scheduled_pair_saved(data, pack_history, slot):
+        print(f"Scheduled pair already published for {workshop.utc_stamp(slot)}")
+        return None
     saved_summary = root / "reports" / "combined.json"
     if saved_summary.exists() and pack_history:
         saved = repacks.read_json(saved_summary)
@@ -239,10 +264,7 @@ def collect(root, started, run_id, trigger, *, fresh=False):
             saved["direct"]["collected_at"] == latest["collected_at"]
             and saved["indirect"]["collected_at"] == pack_latest["collected_at"]
         )
-        if verified_pair and (
-            saved["collection_run_id"] == run_id
-            or (not fresh and trigger == "schedule" and saved["collection_slot"] == workshop.utc_stamp(slot))
-        ):
+        if verified_pair and saved["collection_run_id"] == run_id:
             print(f"Verified pair already saved for slot {saved['collection_slot']}")
             return None
 
@@ -288,12 +310,15 @@ def collect(root, started, run_id, trigger, *, fresh=False):
 
 if __name__ == "__main__":
     try:
-        collect(
+        result = collect(
             Path(__file__).resolve().parents[1],
             now_utc(),
             os.environ.get("GITHUB_RUN_ID") or str(uuid4()),
             os.environ.get("GITHUB_EVENT_NAME", "manual"),
             fresh="--fresh" in sys.argv,
         )
+        if os.getenv("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf8") as out:
+                print("collected=" + ("true" if result else "false"), file=out)
     except (OSError, ValueError, KeyError, TypeError) as error:
         sys.exit(f"Coordinated collection rejected: {error}")
