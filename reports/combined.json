@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "48634165931",
-  "collection_slot": "2026-12-10T19:45:00Z",
+  "collection_run_id": "48679630046",
+  "collection_slot": "2026-12-11T00:00:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-10T21:57:12.867934Z",
+  "fresh_until": "2026-12-11T02:13:34.241238Z",
   "direct": {
-    "collected_at": "2026-12-10T19:57:12.867934Z",
-    "collected_at_local": "2026-12-10T16:27:12.867934-03:30",
+    "collected_at": "2026-12-11T00:13:34.241238Z",
+    "collected_at_local": "2026-12-10T20:43:34.241238-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 497,
-      "visitors": 1483,
+      "subscribers": 495,
+      "visitors": 1484,
       "favorites": 93
     }
   },
   "indirect": {
-    "collected_at": "2026-12-10T19:57:12.867934Z",
-    "collected_at_local": "2026-12-10T16:27:12.867934-03:30",
+    "collected_at": "2026-12-11T00:13:34.241238Z",
+    "collected_at_local": "2026-12-10T20:43:34.241238-03:30",
     "listing_count": 6,
     "totals": {
-      "subscribers": 415,
+      "subscribers": 417,
       "visitors": 178,
       "favorites": 1
     },
@@ -27,8 +27,8 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-10T19:57:12.867934Z",
-        "confirmed_at": "2026-12-10T19:57:13.041675Z"
+        "first_check": "2026-12-11T00:13:34.241238Z",
+        "confirmed_at": "2026-12-11T00:13:34.474273Z"
       }
     }
   },
@@ -37,7 +37,7 @@
     "listing_count": 20,
     "totals": {
       "subscribers": 912,
-      "visitors": 1661,
+      "visitors": 1662,
       "favorites": 94
     },
     "unique_people": null,
@@ -82,7 +82,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 364
+      "indirect_subscribers": 366
     },
     {
       "id": "3845419659",
@@ -96,14 +96,14 @@
     {
       "id": "3842230025",
       "name": "MTVM50",
-      "direct_subscribers": 38,
+      "direct_subscribers": 37,
       "confirmed_pack_ids": [
         "3760914787",
         "3827514401",
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 400
+      "indirect_subscribers": 401
     },
     {
       "id": "3842661346",
@@ -119,7 +119,7 @@
     {
       "id": "3850086943",
       "name": "MTVM - Scaled Ragdolls",
-      "direct_subscribers": 14,
+      "direct_subscribers": 13,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -177,10 +177,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-10T19:58:54.112200Z",
-    "collected_at_local": "2026-12-10T16:28:54.112200-03:30",
-    "fresh_until": "2026-12-10T23:58:54.112200Z",
-    "collection_run_id": "48634165931",
+    "collected_at": "2026-12-11T00:15:19.983334Z",
+    "collected_at_local": "2026-12-10T20:45:19.983334-03:30",
+    "fresh_until": "2026-12-11T04:15:19.983334Z",
+    "collection_run_id": "48679630046",
     "metrics": {
       "direct": 19,
       "indirect": 8,
@@ -189,7 +189,7 @@
       "matched_in_this_collection": 20,
       "last_known_only": 7,
       "online_confirmed": 7,
-      "population": 8,
+      "population": 4,
       "population_reporting_servers": 20,
       "capacity": 773,
       "capacity_reporting_servers": 20,
@@ -201,12 +201,12 @@
         "Czechia": 1
       },
       "maps": {
-        "chernarusplus": 9,
+        "chernarusplus": 8,
         "nasdara": 3,
         "banov": 1,
         "nyheim": 1,
         "namalsk": 1,
-        "enoch": 1,
+        "enoch": 2,
         "Banov": 1,
         "Nasdara": 4,
         "Chernarus": 5,
