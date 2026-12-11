@@ -1,23 +1,21 @@
 {
-  "primary_status": "stale_server",
-  "dataset_status": "stale_server",
-  "dataset_label": "Fresh direct/repack; server snapshot stale or unavailable (>4h)",
+  "primary_status": "stale",
+  "dataset_status": "stale",
+  "dataset_label": "Stale Workshop/repack collection (>2h)",
   "workflow_status": "in_progress",
-  "workflow_detail": "Run 48790566221 was generating this report. Its final conclusion was pending at render time",
+  "workflow_detail": "Run 48828940625 was generating this report. Its final conclusion was pending at render time",
   "no_new_snapshot": false,
-  "direct_stale": false,
+  "direct_stale": true,
   "server_stale": true,
   "server_older_than_direct": true,
-  "checked_at": "2026-12-11T13:17:51.142920Z",
+  "checked_at": "2026-12-11T16:47:37.166845Z",
   "decision": {
-    "send": true,
+    "send": false,
     "render": true,
-    "mode": "full_report",
-    "slot_id": null,
-    "reason": "manual_dispatch_always_reports",
-    "triggers": [
-      "manual_dispatch"
-    ],
+    "mode": "scheduled",
+    "slot_id": "2026-12-11T10:00-NST",
+    "reason": "stale_workshop_snapshot",
+    "triggers": [],
     "baseline_source": "verified_12h (2026-12-11T00:13:34.241238Z)"
   }
 }
