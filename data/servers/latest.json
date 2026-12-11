@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-11T00:15:19.983334Z",
-  "collected_at_local": "2026-12-10T20:45:19.983334-03:30",
-  "fresh_until": "2026-12-11T04:15:19.983334Z",
-  "collection_run_id": "48679630046",
-  "feed_attempt_at": "2026-12-11T00:13:41.389370Z",
+  "collected_at": "2026-12-11T20:08:07.830632Z",
+  "collected_at_local": "2026-12-11T16:38:07.830632-03:30",
+  "fresh_until": "2026-12-12T00:08:07.830632Z",
+  "collection_run_id": "48865238217",
+  "feed_attempt_at": "2026-12-11T20:06:27.847790Z",
   "retry_at": null,
   "tracked_ids": [
     "3760914787",
@@ -34,7 +34,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "208.115.216.242:27207",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "208.115.216.242",
       "game_port": 27207,
@@ -43,7 +43,7 @@
       "country": null,
       "map": "nyheim",
       "online": null,
-      "players": 0,
+      "players": 1,
       "max_players": 101,
       "peak_players": null,
       "peak_window": null,
@@ -87,6 +87,14 @@
         {
           "id": "2879070654",
           "title": "RaG_Viking_Pack"
+        },
+        {
+          "id": "2931560672",
+          "title": "Forward Operator Gear"
+        },
+        {
+          "id": "2941533750",
+          "title": "KillAssets"
         },
         {
           "id": "3001555298",
@@ -210,23 +218,27 @@
       "source": "DayZMetrics",
       "source_id": "123927529",
       "source_url": "https://dayzmetrics.com/server/123927529/lost-paradise-za-pve-discord-https-discord-gg-tf8vrk5d2s",
-      "retrieved_at": "2026-12-11T00:14:45.643439Z",
+      "retrieved_at": "2026-12-11T20:07:36.101635Z",
       "inventory_observed_at": null,
       "name": "Lost Paradise ZA PVE // Discord: https://discord.gg/tF8vrK5d2s",
       "ip": null,
       "game_port": null,
       "map": "Livonia",
       "country": "South Africa",
-      "rank": 1629,
+      "rank": 1595,
       "password": null,
       "online": true,
-      "players": 0,
+      "players": 1,
       "max_players": 30,
       "perspective": "3PP",
       "mods": [
         {
           "id": "3827514401",
           "title": "Lost Paradise Assets"
+        },
+        {
+          "id": "3824329772",
+          "title": "BZG Corvette"
         },
         {
           "id": "3832493754",
@@ -415,14 +427,14 @@
       "source": "DayZMetrics",
       "source_id": "1393458",
       "source_url": "https://dayzmetrics.com/server/1393458/eu-pl-raw-instinct-pvp",
-      "retrieved_at": "2026-12-11T00:14:49.934091Z",
+      "retrieved_at": "2026-12-11T20:07:40.482109Z",
       "inventory_observed_at": null,
       "name": "|EU||PL| RAW INSTINCT PVP",
       "ip": null,
       "game_port": null,
       "map": "Nasdara",
       "country": "United Kingdom",
-      "rank": 9665,
+      "rank": 9645,
       "password": null,
       "online": true,
       "players": 0,
@@ -532,14 +544,14 @@
       "source": "DayZMetrics",
       "source_id": "187072",
       "source_url": "https://dayzmetrics.com/server/187072/ua-your-nasdara-story",
-      "retrieved_at": "2026-12-11T00:14:54.192450Z",
+      "retrieved_at": "2026-12-11T20:07:44.787310Z",
       "inventory_observed_at": null,
       "name": "[UA] Your Nasdara Story",
       "ip": null,
       "game_port": null,
       "map": "Nasdara",
       "country": "Germany",
-      "rank": 7546,
+      "rank": 7549,
       "password": null,
       "online": true,
       "players": 0,
@@ -605,14 +617,14 @@
       "source": "DayZMetrics",
       "source_id": "277442178",
       "source_url": "https://dayzmetrics.com/server/277442178/test-snow",
-      "retrieved_at": "2026-12-11T00:14:56.323491Z",
+      "retrieved_at": "2026-12-11T20:07:46.917957Z",
       "inventory_observed_at": null,
       "name": "Test_snow",
       "ip": null,
       "game_port": null,
       "map": "Chernarus",
       "country": "Germany",
-      "rank": 5425,
+      "rank": 5415,
       "password": null,
       "online": true,
       "players": 0,
@@ -722,14 +734,14 @@
       "source": "DayZMetrics",
       "source_id": "284760226",
       "source_url": "https://dayzmetrics.com/server/284760226/iris-namalsk",
-      "retrieved_at": "2026-12-11T00:14:58.449969Z",
+      "retrieved_at": "2026-12-11T20:07:49.046702Z",
       "inventory_observed_at": null,
       "name": "IRIS Namalsk",
       "ip": null,
       "game_port": null,
       "map": "Namalsk",
       "country": "United States",
-      "rank": 5519,
+      "rank": 5510,
       "password": null,
       "online": true,
       "players": 0,
@@ -795,17 +807,17 @@
       "source": "DayZMetrics",
       "source_id": "313623642",
       "source_url": "https://dayzmetrics.com/server/313623642/theluxe-forever",
-      "retrieved_at": "2026-12-11T00:15:00.595891Z",
+      "retrieved_at": "2026-12-11T20:07:51.206023Z",
       "inventory_observed_at": null,
       "name": "THELUXE FOREVER",
       "ip": null,
       "game_port": null,
       "map": "Chernarus",
       "country": "United States",
-      "rank": 6480,
+      "rank": 6468,
       "password": null,
       "online": true,
-      "players": 0,
+      "players": 1,
       "max_players": 10,
       "perspective": "3PP",
       "mods": [
@@ -976,20 +988,40 @@
       "source": "DayZMetrics",
       "source_id": "363679316",
       "source_url": "https://dayzmetrics.com/server/363679316/emerson5-nasdara-pve-pvp",
-      "retrieved_at": "2026-12-11T00:15:04.908703Z",
+      "retrieved_at": "2026-12-11T20:07:55.487211Z",
       "inventory_observed_at": null,
       "name": "Emerson5 Nasdara PvE / PVP",
       "ip": null,
       "game_port": null,
       "map": "Nasdara",
       "country": "Australia",
-      "rank": 10276,
+      "rank": 10262,
       "password": null,
       "online": true,
-      "players": 3,
+      "players": 0,
       "max_players": 60,
       "perspective": "3PP",
       "mods": [
+        {
+          "id": "3838332372",
+          "title": "QoL_Furniture"
+        },
+        {
+          "id": "3157957412",
+          "title": "Furniture Kits [ROGUEZXC EDIT]"
+        },
+        {
+          "id": "3208358133",
+          "title": "Furniture Pack"
+        },
+        {
+          "id": "3849943746",
+          "title": "Keybros Kiwi Kai"
+        },
+        {
+          "id": "3840990211",
+          "title": "Simply's Dogs"
+        },
         {
           "id": "3848897597",
           "title": "BBP Digital Code Lock"
@@ -1209,22 +1241,6 @@
         {
           "id": "1663971788",
           "title": "InventoryPlusPlus"
-        },
-        {
-          "id": "2636079630",
-          "title": "LegendaryArtifacts"
-        },
-        {
-          "id": "3820974643",
-          "title": "Sentinel"
-        },
-        {
-          "id": "2545327648",
-          "title": "Dabs Framework"
-        },
-        {
-          "id": "1559212036",
-          "title": "Community Framework"
         }
       ],
       "inventory_complete": false
@@ -1233,17 +1249,17 @@
       "source": "DayZMetrics",
       "source_id": "367632941",
       "source_url": "https://dayzmetrics.com/server/367632941/ru-dayz-lite-pve",
-      "retrieved_at": "2026-12-11T00:15:09.268663Z",
+      "retrieved_at": "2026-12-11T20:07:59.761342Z",
       "inventory_observed_at": null,
       "name": "[RU] DayZ Lite PVE.[Охота,Рыбалка,Мутанты]",
       "ip": null,
       "game_port": null,
       "map": "Chernarus",
       "country": "Russia",
-      "rank": 592,
+      "rank": 589,
       "password": null,
       "online": true,
-      "players": 4,
+      "players": 9,
       "max_players": 30,
       "perspective": "3PP",
       "mods": [
@@ -1374,14 +1390,14 @@
       "source": "DayZMetrics",
       "source_id": "395928358",
       "source_url": "https://dayzmetrics.com/server/395928358/vanilla-reimagined-keys-cards-bank-trader",
-      "retrieved_at": "2026-12-11T00:15:11.415922Z",
+      "retrieved_at": "2026-12-11T20:08:03.560532Z",
       "inventory_observed_at": null,
       "name": "Vanilla Reimagined (keys/cards/bank/trader)",
       "ip": null,
       "game_port": null,
       "map": "Chernarus",
       "country": "United States",
-      "rank": 10846,
+      "rank": 10835,
       "password": null,
       "online": true,
       "players": 0,
@@ -1591,17 +1607,17 @@
       "source": "DayZMetrics",
       "source_id": "404832226",
       "source_url": "https://dayzmetrics.com/server/404832226/valhalla-fast-pvp-koth-keycards-kill-pay",
-      "retrieved_at": "2026-12-11T00:15:13.563685Z",
+      "retrieved_at": "2026-12-11T20:08:05.688203Z",
       "inventory_observed_at": null,
       "name": "VALHALLA | Fast PvP | KOTH | Keycards | Kill Pay",
       "ip": null,
       "game_port": null,
       "map": "Nyheim",
       "country": "United States",
-      "rank": 10969,
+      "rank": 10951,
       "password": null,
       "online": true,
-      "players": 0,
+      "players": 1,
       "max_players": 101,
       "perspective": "3PP",
       "mods": [
@@ -1616,6 +1632,14 @@
         {
           "id": "3838868821",
           "title": "FREE_SHOTSx3_Promo_Codes"
+        },
+        {
+          "id": "2941533750",
+          "title": "KillAssets"
+        },
+        {
+          "id": "2931560672",
+          "title": "Forward Operator Gear"
         },
         {
           "id": "3831262991",
@@ -1764,14 +1788,14 @@
       "source": "DayZMetrics",
       "source_id": "412672430",
       "source_url": "https://dayzmetrics.com/server/412672430/cbcdayz",
-      "retrieved_at": "2026-12-11T00:15:17.834542Z",
+      "retrieved_at": "2026-12-11T20:08:09.963308Z",
       "inventory_observed_at": null,
       "name": "cbcdayz",
       "ip": null,
       "game_port": null,
       "map": "Chernarus",
       "country": "United States",
-      "rank": 11148,
+      "rank": 11129,
       "password": null,
       "online": true,
       "players": 0,
@@ -1955,107 +1979,109 @@
       "status": "partial",
       "source_url": "https://dayzmetrics.com",
       "retry_at": null,
-      "retrieved_at": "2026-12-11T00:15:19.983334Z",
+      "retrieved_at": "2026-12-11T20:08:09.963308Z",
       "scans": {
         "3760914787": {
           "source_url": "https://dayzmetrics.com/mod/3760914787/m-pak-weapons",
-          "retrieved_at": "2026-12-11T00:13:45.624458Z",
+          "retrieved_at": "2026-12-11T20:06:32.171231Z",
           "links": 1
         },
         "3818579618": {
           "source_url": "https://dayzmetrics.com/mod/3818579618/budget-rifle-pack",
-          "retrieved_at": "2026-12-11T00:13:47.582162Z",
+          "retrieved_at": "2026-12-11T20:06:34.125980Z",
           "links": 3
         },
         "3827514401": {
           "source_url": "https://dayzmetrics.com/mod/3827514401/lost-paradise-assets",
-          "retrieved_at": "2026-12-11T00:13:49.595947Z",
+          "retrieved_at": "2026-12-11T20:06:36.082134Z",
           "links": 1
         },
         "3832533759": {
           "source_url": "https://dayzmetrics.com/mod/3832533759/houses-loaded-guns-loading-screen",
-          "retrieved_at": "2026-12-11T00:13:51.509252Z",
+          "retrieved_at": "2026-12-11T20:06:38.021022Z",
           "links": 1
         },
         "3833235363": {
           "source_url": "https://dayzmetrics.com/mod/3833235363/yns-nasdara-v2",
-          "retrieved_at": "2026-12-11T00:13:53.691247Z",
+          "retrieved_at": "2026-12-11T20:06:39.931494Z",
           "links": 1
         },
         "3838704760": {
           "source_url": "https://dayzmetrics.com/mod/3838704760/e5",
-          "retrieved_at": "2026-12-11T00:13:55.652168Z",
+          "retrieved_at": "2026-12-11T20:06:41.894839Z",
           "links": 1
         },
         "3842230025": {
           "source_url": "https://dayzmetrics.com/mod/3842230025/mtvm50-50-bmg-anti-materiel-expansion",
-          "retrieved_at": "2026-12-11T00:14:00.263879Z",
+          "retrieved_at": "2026-12-11T20:06:46.460918Z",
           "links": 2
         },
         "3842450523": {
           "source_url": "https://dayzmetrics.com/mod/3842450523/mtvm408-408-cheytac-expansion",
-          "retrieved_at": "2026-12-11T00:14:02.240365Z",
+          "retrieved_at": "2026-12-11T20:06:48.529004Z",
           "links": 2
         },
         "3842661346": {
           "source_url": "https://dayzmetrics.com/mod/3842661346/mtvm308-308-win-expansion",
-          "retrieved_at": "2026-12-11T00:14:04.137868Z",
+          "retrieved_at": "2026-12-11T20:06:50.428275Z",
           "links": 4
         },
         "3842684301": {
           "source_url": "https://dayzmetrics.com/mod/3842684301/mtvm-attachments",
-          "retrieved_at": "2026-12-11T00:14:06.131539Z",
+          "retrieved_at": "2026-12-11T20:06:52.345731Z",
           "links": 1
         },
         "3843276988": {
           "source_url": "https://dayzmetrics.com/mod/3843276988/mtvmiles-ammunition",
-          "retrieved_at": "2026-12-11T00:14:08.095844Z",
+          "retrieved_at": "2026-12-11T20:06:54.352384Z",
           "links": 4
         },
         "3843587482": {
           "source_url": "https://dayzmetrics.com/mod/3843587482/mtvm338-338-lapua-magnum-expansion",
-          "retrieved_at": "2026-12-11T00:14:10.300009Z",
+          "retrieved_at": "2026-12-11T20:06:56.518508Z",
           "links": 4
         },
         "3843754734": {
           "source_url": "https://dayzmetrics.com/mod/3843754734/cob-weaponpack",
-          "retrieved_at": "2026-12-11T00:14:12.237250Z",
+          "retrieved_at": "2026-12-11T20:06:58.440932Z",
           "links": 1
         },
         "3843872999": {
           "source_url": "https://dayzmetrics.com/mod/3843872999/mtvm300prc-300-prc-precision-rifle-expansion",
-          "retrieved_at": "2026-12-11T00:14:14.392162Z",
+          "retrieved_at": "2026-12-11T20:07:00.609878Z",
           "links": 5
         },
         "3845419090": {
           "source_url": "https://dayzmetrics.com/mod/3845419090/mtvm3006-30-06-springfield-sporter-rifle-pack",
-          "retrieved_at": "2026-12-11T00:14:17.112140Z",
+          "retrieved_at": "2026-12-11T20:07:03.404390Z",
           "links": 1
         },
         "3845419659": {
           "source_url": "https://dayzmetrics.com/mod/3845419659/mtvm300wm-300-winchester-magnum-sporter-rifle-pack",
-          "retrieved_at": "2026-12-11T00:14:19.913339Z",
+          "retrieved_at": "2026-12-11T20:07:06.090908Z",
           "links": 1
         },
         "3846225397": {
           "source_url": "https://dayzmetrics.com/mod/3846225397/mtvmbevs",
-          "retrieved_at": "2026-12-11T00:14:22.602884Z",
+          "retrieved_at": "2026-12-11T20:07:08.789371Z",
           "links": 1
         },
         "3847135921": {
           "source_url": "https://dayzmetrics.com/mod/3847135921/mtvm-ulr-scopes",
-          "retrieved_at": "2026-12-11T00:14:24.499904Z",
+          "retrieved_at": "2026-12-11T20:07:10.706134Z",
           "links": 1
         },
         "3848417110": {
           "source_url": "https://dayzmetrics.com/mod/3848417110/mtvmwarbird-lazzeroni-7-82-warbird",
-          "retrieved_at": "2026-12-11T00:14:27.098716Z",
-          "links": 1
+          "retrieved_at": "2026-12-11T20:07:13.306938Z",
+          "links": 2
         }
       },
       "errors": [
         "3839315696: HTTP Error 404: Not Found",
-        "3850086943: HTTP Error 404: Not Found"
+        "3850086943: HTTP Error 404: Not Found",
+        "/server/415567974/the-long-winter-hardcore-survival: Public scan budget exhausted",
+        "/server/444736271/frostline-namalsk: Public scan budget exhausted"
       ],
       "requested": 21,
       "scope": "Public mod lists and known server pages. Offline and hidden listings may be omitted."
@@ -2066,56 +2092,72 @@
     },
     "DZSA Launcher": {
       "status": "partial",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
-      "inventories_scanned": 9877,
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
+      "inventories_scanned": 8776,
       "incomplete_rows": 1,
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz"
     }
   },
   "changes": {
-    "new_servers": [],
+    "new_servers": [
+      "95.70.201.157:2302"
+    ],
     "returning_servers": [],
-    "added_installations": [],
+    "added_installations": [
+      {
+        "server": "95.70.201.157:2302",
+        "workshop_id": "3848417110"
+      }
+    ],
     "removed_installations": [],
     "population_changes": [
       {
+        "server": "109.230.238.164:2320",
+        "before": 0,
+        "after": 1
+      },
+      {
         "server": "41.76.213.221:2555",
+        "before": 0,
+        "after": 2
+      },
+      {
+        "server": "109.248.4.85:2302",
+        "before": 2,
+        "after": 8
+      },
+      {
+        "server": "173.234.137.181:33001",
         "before": 1,
         "after": 0
       },
       {
-        "server": "109.248.4.85:2302",
-        "before": 5,
-        "after": 2
+        "server": "DayZMetrics:124734717",
+        "before": 1,
+        "after": 0
       },
       {
-        "server": "54.37.197.50:27810",
+        "server": "DayZMetrics:366600781",
         "before": 0,
-        "after": 1
+        "after": 2
       }
     ],
-    "capacity_changes": [
-      {
-        "server": "54.37.197.50:27810",
-        "before": 10,
-        "after": 8
-      }
-    ]
+    "capacity_changes": []
   },
   "metrics": {
-    "direct": 19,
+    "direct": 20,
     "indirect": 8,
-    "either": 27,
+    "either": 28,
     "both": 0,
-    "matched_in_this_collection": 20,
-    "last_known_only": 7,
+    "matched_in_this_collection": 18,
+    "last_known_only": 10,
     "online_confirmed": 7,
-    "population": 4,
-    "population_reporting_servers": 20,
-    "capacity": 773,
-    "capacity_reporting_servers": 20,
+    "population": 16,
+    "population_reporting_servers": 18,
+    "capacity": 728,
+    "capacity_reporting_servers": 18,
     "countries": {
-      "Unknown": 16,
+      "Unknown": 17,
       "United Kingdom": 1,
       "Germany": 2,
       "United States": 7,
@@ -2126,7 +2168,7 @@
       "nasdara": 3,
       "banov": 1,
       "nyheim": 1,
-      "namalsk": 1,
+      "namalsk": 2,
       "enoch": 2,
       "Banov": 1,
       "Nasdara": 4,
@@ -2208,9 +2250,9 @@
     {
       "id": "3848417110",
       "name": "MTVM - 7.82 Warbird",
-      "direct": 1,
+      "direct": 2,
       "indirect": 0,
-      "either": 1
+      "either": 2
     },
     {
       "id": "3843872999",
@@ -2893,7 +2935,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "109.230.238.164:2320",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "109.230.238.164",
       "game_port": 2320,
@@ -2902,7 +2944,7 @@
       "country": null,
       "map": "chernarusplus",
       "online": null,
-      "players": 0,
+      "players": 1,
       "max_players": 100,
       "peak_players": null,
       "peak_window": null,
@@ -2971,7 +3013,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "109.230.238.164:2320",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "109.230.238.164",
           "game_port": 2320,
@@ -2980,7 +3022,7 @@
           "country": null,
           "map": "chernarusplus",
           "online": null,
-          "players": 0,
+          "players": 1,
           "max_players": 100,
           "peak_players": null,
           "peak_window": null,
@@ -3050,7 +3092,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "109.230.238.164:2320",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "109.230.238.164",
           "game_port": 2320,
@@ -3059,7 +3101,7 @@
           "country": null,
           "map": "chernarusplus",
           "online": null,
-          "players": 0,
+          "players": 1,
           "max_players": 100,
           "peak_players": null,
           "peak_window": null,
@@ -3125,7 +3167,7 @@
         }
       },
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "unknown",
       "matched_this_collection": [
@@ -3143,7 +3185,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "109.248.4.85:2302",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "109.248.4.85",
       "game_port": 2302,
@@ -3152,7 +3194,7 @@
       "country": null,
       "map": "chernarusplus",
       "online": null,
-      "players": 2,
+      "players": 8,
       "max_players": 30,
       "peak_players": null,
       "peak_window": null,
@@ -3289,7 +3331,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "109.248.4.85:2302",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "109.248.4.85",
           "game_port": 2302,
@@ -3298,7 +3340,7 @@
           "country": null,
           "map": "chernarusplus",
           "online": null,
-          "players": 2,
+          "players": 8,
           "max_players": 30,
           "peak_players": null,
           "peak_window": null,
@@ -3436,7 +3478,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "109.248.4.85:2302",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "109.248.4.85",
           "game_port": 2302,
@@ -3445,7 +3487,7 @@
           "country": null,
           "map": "chernarusplus",
           "online": null,
-          "players": 2,
+          "players": 8,
           "max_players": 30,
           "peak_players": null,
           "peak_window": null,
@@ -3579,7 +3621,7 @@
         }
       },
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "unknown",
       "matched_this_collection": [
@@ -4409,7 +4451,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "15.204.215.165:9415",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "15.204.215.165",
       "game_port": 9415,
@@ -4631,7 +4673,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "15.204.215.165:9415",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "15.204.215.165",
           "game_port": 9415,
@@ -4854,7 +4896,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "15.204.215.165:9415",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "15.204.215.165",
           "game_port": 9415,
@@ -5073,7 +5115,7 @@
         }
       },
       "first_observed_at": "2026-12-10T03:35:26.389620Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "unknown",
       "matched_this_collection": [
@@ -5091,7 +5133,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "173.234.137.181:33001",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "173.234.137.181",
       "game_port": 33001,
@@ -5100,7 +5142,7 @@
       "country": null,
       "map": "banov",
       "online": null,
-      "players": 1,
+      "players": 0,
       "max_players": 40,
       "peak_players": null,
       "peak_window": null,
@@ -5265,7 +5307,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "173.234.137.181:33001",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "173.234.137.181",
           "game_port": 33001,
@@ -5274,7 +5316,7 @@
           "country": null,
           "map": "banov",
           "online": null,
-          "players": 1,
+          "players": 0,
           "max_players": 40,
           "peak_players": null,
           "peak_window": null,
@@ -5440,7 +5482,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "173.234.137.181:33001",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "173.234.137.181",
           "game_port": 33001,
@@ -5449,7 +5491,7 @@
           "country": null,
           "map": "banov",
           "online": null,
-          "players": 1,
+          "players": 0,
           "max_players": 40,
           "peak_players": null,
           "peak_window": null,
@@ -5611,7 +5653,7 @@
         }
       },
       "first_observed_at": "2026-11-29T23:19:43.617546Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "unknown",
       "matched_this_collection": [
@@ -5854,7 +5896,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "188.40.137.144:2302",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "188.40.137.144",
       "game_port": 2302,
@@ -5976,7 +6018,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "188.40.137.144:2302",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "188.40.137.144",
           "game_port": 2302,
@@ -6099,7 +6141,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "188.40.137.144:2302",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "188.40.137.144",
           "game_port": 2302,
@@ -6218,7 +6260,7 @@
         }
       },
       "first_observed_at": "2026-12-07T01:31:19.669354Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "unknown",
       "matched_this_collection": [
@@ -6236,7 +6278,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "194.50.234.107:2680",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "194.50.234.107",
       "game_port": 2680,
@@ -6358,7 +6400,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "194.50.234.107:2680",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "194.50.234.107",
           "game_port": 2680,
@@ -6481,7 +6523,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "194.50.234.107:2680",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "194.50.234.107",
           "game_port": 2680,
@@ -6600,7 +6642,7 @@
         }
       },
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "unknown",
       "matched_this_collection": [
@@ -7175,11 +7217,9 @@
       },
       "first_observed_at": "2026-12-02T17:09:21.323542Z",
       "latest_observed_at": "2026-12-11T00:13:42.551511Z",
-      "observed_this_collection": true,
-      "adoption_state": "unknown",
-      "matched_this_collection": [
-        "3818579618"
-      ],
+      "observed_this_collection": false,
+      "adoption_state": "historical",
+      "matched_this_collection": [],
       "installed_ids": [
         "3818579618"
       ],
@@ -7192,7 +7232,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "208.115.219.250:27120",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "208.115.219.250",
       "game_port": 27120,
@@ -7386,7 +7426,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "208.115.219.250:27120",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "208.115.219.250",
           "game_port": 27120,
@@ -7581,7 +7621,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "208.115.219.250:27120",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "208.115.219.250",
           "game_port": 27120,
@@ -7772,7 +7812,7 @@
         }
       },
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "unknown",
       "matched_this_collection": [
@@ -7790,7 +7830,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "216.173.114.6:2302",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "216.173.114.6",
       "game_port": 2302,
@@ -7944,7 +7984,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "216.173.114.6:2302",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "216.173.114.6",
           "game_port": 2302,
@@ -8099,7 +8139,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "216.173.114.6:2302",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "216.173.114.6",
           "game_port": 2302,
@@ -8250,7 +8290,7 @@
         }
       },
       "first_observed_at": "2026-12-01T07:17:39.899424Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "historical",
       "matched_this_collection": [],
@@ -8266,7 +8306,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "38.103.248.74:27593",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "38.103.248.74",
       "game_port": 27593,
@@ -8344,7 +8384,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "38.103.248.74:27593",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "38.103.248.74",
           "game_port": 27593,
@@ -8423,7 +8463,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "38.103.248.74:27593",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "38.103.248.74",
           "game_port": 27593,
@@ -8498,7 +8538,7 @@
         }
       },
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "unknown",
       "matched_this_collection": [
@@ -8516,7 +8556,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "41.76.213.221:2555",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "41.76.213.221",
       "game_port": 2555,
@@ -8525,7 +8565,7 @@
       "country": null,
       "map": "enoch",
       "online": null,
-      "players": 0,
+      "players": 2,
       "max_players": 30,
       "peak_players": null,
       "peak_window": null,
@@ -8643,6 +8683,10 @@
           "title": "VanillaCodelockPlus"
         },
         {
+          "id": "3824329772",
+          "title": "BZG_Corvette_Updated"
+        },
+        {
           "id": "3825336705",
           "title": "Wombat Motorbike Passenger"
         },
@@ -8726,7 +8770,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "41.76.213.221:2555",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "41.76.213.221",
           "game_port": 2555,
@@ -8735,7 +8779,7 @@
           "country": null,
           "map": "enoch",
           "online": null,
-          "players": 0,
+          "players": 2,
           "max_players": 30,
           "peak_players": null,
           "peak_window": null,
@@ -8851,6 +8895,10 @@
             {
               "id": "3821062028",
               "title": "VanillaCodelockPlus"
+            },
+            {
+              "id": "3824329772",
+              "title": "BZG_Corvette_Updated"
             },
             {
               "id": "3825336705",
@@ -8937,7 +8985,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "41.76.213.221:2555",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "41.76.213.221",
           "game_port": 2555,
@@ -8946,7 +8994,7 @@
           "country": null,
           "map": "enoch",
           "online": null,
-          "players": 0,
+          "players": 2,
           "max_players": 30,
           "peak_players": null,
           "peak_window": null,
@@ -9064,6 +9112,10 @@
               "title": "VanillaCodelockPlus"
             },
             {
+              "id": "3824329772",
+              "title": "BZG_Corvette_Updated"
+            },
+            {
               "id": "3825336705",
               "title": "Wombat Motorbike Passenger"
             },
@@ -9144,7 +9196,7 @@
         }
       },
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "unknown",
       "matched_this_collection": [
@@ -9395,11 +9447,9 @@
       },
       "first_observed_at": "2026-11-29T18:03:01.447Z",
       "latest_observed_at": "2026-12-11T00:13:42.551511Z",
-      "observed_this_collection": true,
-      "adoption_state": "unknown",
-      "matched_this_collection": [
-        "3833235363"
-      ],
+      "observed_this_collection": false,
+      "adoption_state": "historical",
+      "matched_this_collection": [],
       "installed_ids": [
         "3833235363"
       ],
@@ -9412,7 +9462,7 @@
       "source": "DZSA Launcher",
       "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
       "source_id": "54.37.197.50:27810",
-      "retrieved_at": "2026-12-11T00:13:42.551511Z",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
       "inventory_observed_at": null,
       "ip": "54.37.197.50",
       "game_port": 27810,
@@ -9470,7 +9520,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "54.37.197.50:27810",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "54.37.197.50",
           "game_port": 27810,
@@ -9529,7 +9579,7 @@
           "source": "DZSA Launcher",
           "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
           "source_id": "54.37.197.50:27810",
-          "retrieved_at": "2026-12-11T00:13:42.551511Z",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
           "inventory_observed_at": null,
           "ip": "54.37.197.50",
           "game_port": 27810,
@@ -9584,7 +9634,7 @@
         }
       },
       "first_observed_at": "2026-11-29T18:20:41.071202Z",
-      "latest_observed_at": "2026-12-11T00:13:42.551511Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
       "observed_this_collection": true,
       "adoption_state": "historical",
       "matched_this_collection": [],
@@ -9597,20 +9647,510 @@
       "matched_repack_ids": []
     },
     {
+      "source": "DZSA Launcher",
+      "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
+      "source_id": "95.70.201.157:2302",
+      "retrieved_at": "2026-12-11T20:06:28.904158Z",
+      "inventory_observed_at": null,
+      "ip": "95.70.201.157",
+      "game_port": 2302,
+      "query_port": 27016,
+      "name": "Frostline : Namalsk",
+      "country": null,
+      "map": "namalsk",
+      "online": null,
+      "players": 3,
+      "max_players": 5,
+      "peak_players": null,
+      "peak_window": null,
+      "rank": null,
+      "password": true,
+      "perspective": "1PP/3PP",
+      "inventory_complete": true,
+      "mods": [
+        {
+          "id": "1559212036",
+          "title": "CF"
+        },
+        {
+          "id": "1646187754",
+          "title": "Code Lock"
+        },
+        {
+          "id": "1648967877",
+          "title": "GoreZ"
+        },
+        {
+          "id": "1816010715",
+          "title": "No Sprinting Zombies"
+        },
+        {
+          "id": "1828439124",
+          "title": "VPPAdminTools"
+        },
+        {
+          "id": "1994915839",
+          "title": "StraatMultiCaliberSuppressor"
+        },
+        {
+          "id": "2109234570",
+          "title": "Truly Unlimited Stamina"
+        },
+        {
+          "id": "2289456201",
+          "title": "Namalsk Island"
+        },
+        {
+          "id": "2289461232",
+          "title": "Namalsk Survival"
+        },
+        {
+          "id": "2303554682",
+          "title": "Dogtags"
+        },
+        {
+          "id": "2315833790",
+          "title": "Namalsk Tourist Map"
+        },
+        {
+          "id": "2621103156",
+          "title": "GasMasksOnly"
+        },
+        {
+          "id": "2676755750",
+          "title": "BulletStacksPlusPlusEnhanced"
+        },
+        {
+          "id": "2852243529",
+          "title": "CJ187-ImmersiveNVG"
+        },
+        {
+          "id": "2889783501",
+          "title": "GhillieFix"
+        },
+        {
+          "id": "2904783428",
+          "title": "Mavericks infinite 9v battery"
+        },
+        {
+          "id": "3011130373",
+          "title": "Remove LEHS Icon"
+        },
+        {
+          "id": "3208358133",
+          "title": "Furniture Pack"
+        },
+        {
+          "id": "3249404546",
+          "title": "Repair_Kits"
+        },
+        {
+          "id": "3279662973",
+          "title": "Smoking_A_Cigarette_WTeamT"
+        },
+        {
+          "id": "3356686549",
+          "title": "MordorTac Winter Balaclava Vader"
+        },
+        {
+          "id": "3368044554",
+          "title": "Filter Bottle Belt Attachment"
+        },
+        {
+          "id": "3431208074",
+          "title": "More Durable Clothing"
+        },
+        {
+          "id": "3589337216",
+          "title": "ArmorPlates"
+        },
+        {
+          "id": "3628006769",
+          "title": "AI Bandits"
+        },
+        {
+          "id": "3643119261",
+          "title": "Redbull Energy Drinks (Free)"
+        },
+        {
+          "id": "3720357446",
+          "title": "NVG All Scope Support"
+        },
+        {
+          "id": "3818752519",
+          "title": "Persistent Bodies"
+        },
+        {
+          "id": "3820457083",
+          "title": "ThermalVision"
+        },
+        {
+          "id": "3821153341",
+          "title": "Exodus Pristine Repair"
+        },
+        {
+          "id": "3828483166",
+          "title": "REAP-IR Thermal"
+        },
+        {
+          "id": "3848417110",
+          "title": "MTVM - 7.82 Warbird"
+        },
+        {
+          "id": "3849912120",
+          "title": "Realistic Weapons and Suppressors Pack"
+        }
+      ],
+      "key": "95.70.201.157:2302",
+      "removal_evidence": false,
+      "evidence": [
+        {
+          "source": "DZSA Launcher",
+          "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
+          "source_id": "95.70.201.157:2302",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
+          "inventory_observed_at": null,
+          "ip": "95.70.201.157",
+          "game_port": 2302,
+          "query_port": 27016,
+          "name": "Frostline : Namalsk",
+          "country": null,
+          "map": "namalsk",
+          "online": null,
+          "players": 3,
+          "max_players": 5,
+          "peak_players": null,
+          "peak_window": null,
+          "rank": null,
+          "password": true,
+          "perspective": "1PP/3PP",
+          "inventory_complete": true,
+          "mods": [
+            {
+              "id": "1559212036",
+              "title": "CF"
+            },
+            {
+              "id": "1646187754",
+              "title": "Code Lock"
+            },
+            {
+              "id": "1648967877",
+              "title": "GoreZ"
+            },
+            {
+              "id": "1816010715",
+              "title": "No Sprinting Zombies"
+            },
+            {
+              "id": "1828439124",
+              "title": "VPPAdminTools"
+            },
+            {
+              "id": "1994915839",
+              "title": "StraatMultiCaliberSuppressor"
+            },
+            {
+              "id": "2109234570",
+              "title": "Truly Unlimited Stamina"
+            },
+            {
+              "id": "2289456201",
+              "title": "Namalsk Island"
+            },
+            {
+              "id": "2289461232",
+              "title": "Namalsk Survival"
+            },
+            {
+              "id": "2303554682",
+              "title": "Dogtags"
+            },
+            {
+              "id": "2315833790",
+              "title": "Namalsk Tourist Map"
+            },
+            {
+              "id": "2621103156",
+              "title": "GasMasksOnly"
+            },
+            {
+              "id": "2676755750",
+              "title": "BulletStacksPlusPlusEnhanced"
+            },
+            {
+              "id": "2852243529",
+              "title": "CJ187-ImmersiveNVG"
+            },
+            {
+              "id": "2889783501",
+              "title": "GhillieFix"
+            },
+            {
+              "id": "2904783428",
+              "title": "Mavericks infinite 9v battery"
+            },
+            {
+              "id": "3011130373",
+              "title": "Remove LEHS Icon"
+            },
+            {
+              "id": "3208358133",
+              "title": "Furniture Pack"
+            },
+            {
+              "id": "3249404546",
+              "title": "Repair_Kits"
+            },
+            {
+              "id": "3279662973",
+              "title": "Smoking_A_Cigarette_WTeamT"
+            },
+            {
+              "id": "3356686549",
+              "title": "MordorTac Winter Balaclava Vader"
+            },
+            {
+              "id": "3368044554",
+              "title": "Filter Bottle Belt Attachment"
+            },
+            {
+              "id": "3431208074",
+              "title": "More Durable Clothing"
+            },
+            {
+              "id": "3589337216",
+              "title": "ArmorPlates"
+            },
+            {
+              "id": "3628006769",
+              "title": "AI Bandits"
+            },
+            {
+              "id": "3643119261",
+              "title": "Redbull Energy Drinks (Free)"
+            },
+            {
+              "id": "3720357446",
+              "title": "NVG All Scope Support"
+            },
+            {
+              "id": "3818752519",
+              "title": "Persistent Bodies"
+            },
+            {
+              "id": "3820457083",
+              "title": "ThermalVision"
+            },
+            {
+              "id": "3821153341",
+              "title": "Exodus Pristine Repair"
+            },
+            {
+              "id": "3828483166",
+              "title": "REAP-IR Thermal"
+            },
+            {
+              "id": "3848417110",
+              "title": "MTVM - 7.82 Warbird"
+            },
+            {
+              "id": "3849912120",
+              "title": "Realistic Weapons and Suppressors Pack"
+            }
+          ],
+          "key": "95.70.201.157:2302"
+        }
+      ],
+      "provider_evidence": {
+        "DZSA Launcher": {
+          "source": "DZSA Launcher",
+          "source_url": "https://dayzsalauncher.com/api/v1/launcher/servers/dayz",
+          "source_id": "95.70.201.157:2302",
+          "retrieved_at": "2026-12-11T20:06:28.904158Z",
+          "inventory_observed_at": null,
+          "ip": "95.70.201.157",
+          "game_port": 2302,
+          "query_port": 27016,
+          "name": "Frostline : Namalsk",
+          "country": null,
+          "map": "namalsk",
+          "online": null,
+          "players": 3,
+          "max_players": 5,
+          "peak_players": null,
+          "peak_window": null,
+          "rank": null,
+          "password": true,
+          "perspective": "1PP/3PP",
+          "inventory_complete": true,
+          "mods": [
+            {
+              "id": "1559212036",
+              "title": "CF"
+            },
+            {
+              "id": "1646187754",
+              "title": "Code Lock"
+            },
+            {
+              "id": "1648967877",
+              "title": "GoreZ"
+            },
+            {
+              "id": "1816010715",
+              "title": "No Sprinting Zombies"
+            },
+            {
+              "id": "1828439124",
+              "title": "VPPAdminTools"
+            },
+            {
+              "id": "1994915839",
+              "title": "StraatMultiCaliberSuppressor"
+            },
+            {
+              "id": "2109234570",
+              "title": "Truly Unlimited Stamina"
+            },
+            {
+              "id": "2289456201",
+              "title": "Namalsk Island"
+            },
+            {
+              "id": "2289461232",
+              "title": "Namalsk Survival"
+            },
+            {
+              "id": "2303554682",
+              "title": "Dogtags"
+            },
+            {
+              "id": "2315833790",
+              "title": "Namalsk Tourist Map"
+            },
+            {
+              "id": "2621103156",
+              "title": "GasMasksOnly"
+            },
+            {
+              "id": "2676755750",
+              "title": "BulletStacksPlusPlusEnhanced"
+            },
+            {
+              "id": "2852243529",
+              "title": "CJ187-ImmersiveNVG"
+            },
+            {
+              "id": "2889783501",
+              "title": "GhillieFix"
+            },
+            {
+              "id": "2904783428",
+              "title": "Mavericks infinite 9v battery"
+            },
+            {
+              "id": "3011130373",
+              "title": "Remove LEHS Icon"
+            },
+            {
+              "id": "3208358133",
+              "title": "Furniture Pack"
+            },
+            {
+              "id": "3249404546",
+              "title": "Repair_Kits"
+            },
+            {
+              "id": "3279662973",
+              "title": "Smoking_A_Cigarette_WTeamT"
+            },
+            {
+              "id": "3356686549",
+              "title": "MordorTac Winter Balaclava Vader"
+            },
+            {
+              "id": "3368044554",
+              "title": "Filter Bottle Belt Attachment"
+            },
+            {
+              "id": "3431208074",
+              "title": "More Durable Clothing"
+            },
+            {
+              "id": "3589337216",
+              "title": "ArmorPlates"
+            },
+            {
+              "id": "3628006769",
+              "title": "AI Bandits"
+            },
+            {
+              "id": "3643119261",
+              "title": "Redbull Energy Drinks (Free)"
+            },
+            {
+              "id": "3720357446",
+              "title": "NVG All Scope Support"
+            },
+            {
+              "id": "3818752519",
+              "title": "Persistent Bodies"
+            },
+            {
+              "id": "3820457083",
+              "title": "ThermalVision"
+            },
+            {
+              "id": "3821153341",
+              "title": "Exodus Pristine Repair"
+            },
+            {
+              "id": "3828483166",
+              "title": "REAP-IR Thermal"
+            },
+            {
+              "id": "3848417110",
+              "title": "MTVM - 7.82 Warbird"
+            },
+            {
+              "id": "3849912120",
+              "title": "Realistic Weapons and Suppressors Pack"
+            }
+          ],
+          "key": "95.70.201.157:2302"
+        }
+      },
+      "first_observed_at": "2026-12-11T20:06:28.904158Z",
+      "latest_observed_at": "2026-12-11T20:06:28.904158Z",
+      "observed_this_collection": true,
+      "adoption_state": "unknown",
+      "matched_this_collection": [
+        "3848417110"
+      ],
+      "installed_ids": [
+        "3848417110"
+      ],
+      "matched_original_ids": [
+        "3848417110"
+      ],
+      "matched_repack_ids": []
+    },
+    {
       "source": "DayZMetrics",
       "source_id": "124734717",
       "source_url": "https://dayzmetrics.com/server/124734717/warclaim-banov-trader-pvp-24-7-raids-events-koth",
-      "retrieved_at": "2026-12-11T00:14:47.795804Z",
+      "retrieved_at": "2026-12-11T20:07:38.285043Z",
       "inventory_observed_at": null,
       "name": "WARCLAIM | Banov | Trader | PvP | 24/7 Raids | Events | KOTH |",
       "ip": null,
       "game_port": null,
       "map": "Banov",
       "country": "United Kingdom",
-      "rank": 4108,
+      "rank": 4096,
       "password": null,
       "online": true,
-      "players": 1,
+      "players": 0,
       "max_players": 40,
       "perspective": "3PP",
       "mods": [
@@ -9773,17 +10313,17 @@
           "source": "DayZMetrics",
           "source_id": "124734717",
           "source_url": "https://dayzmetrics.com/server/124734717/warclaim-banov-trader-pvp-24-7-raids-events-koth",
-          "retrieved_at": "2026-12-11T00:14:47.795804Z",
+          "retrieved_at": "2026-12-11T20:07:38.285043Z",
           "inventory_observed_at": null,
           "name": "WARCLAIM | Banov | Trader | PvP | 24/7 Raids | Events | KOTH |",
           "ip": null,
           "game_port": null,
           "map": "Banov",
           "country": "United Kingdom",
-          "rank": 4108,
+          "rank": 4096,
           "password": null,
           "online": true,
-          "players": 1,
+          "players": 0,
           "max_players": 40,
           "perspective": "3PP",
           "mods": [
@@ -9945,17 +10485,17 @@
           "source": "DayZMetrics",
           "source_id": "124734717",
           "source_url": "https://dayzmetrics.com/server/124734717/warclaim-banov-trader-pvp-24-7-raids-events-koth",
-          "retrieved_at": "2026-12-11T00:14:47.795804Z",
+          "retrieved_at": "2026-12-11T20:07:38.285043Z",
           "inventory_observed_at": null,
           "name": "WARCLAIM | Banov | Trader | PvP | 24/7 Raids | Events | KOTH |",
           "ip": null,
           "game_port": null,
           "map": "Banov",
           "country": "United Kingdom",
-          "rank": 4108,
+          "rank": 4096,
           "password": null,
           "online": true,
-          "players": 1,
+          "players": 0,
           "max_players": 40,
           "perspective": "3PP",
           "mods": [
@@ -10113,7 +10653,7 @@
         }
       },
       "first_observed_at": "2026-12-07T01:32:27.484405Z",
-      "latest_observed_at": "2026-12-11T00:14:47.795804Z",
+      "latest_observed_at": "2026-12-11T20:07:38.285043Z",
       "observed_this_collection": true,
       "adoption_state": "online",
       "matched_this_collection": [
@@ -10131,14 +10671,14 @@
       "source": "DayZMetrics",
       "source_id": "129695671",
       "source_url": "https://dayzmetrics.com/server/129695671/peaceland-adventure",
-      "retrieved_at": "2026-12-11T00:14:31.877979Z",
+      "retrieved_at": "2026-12-11T20:07:22.509281Z",
       "inventory_observed_at": null,
       "name": "Peaceland Adventure",
       "ip": null,
       "game_port": null,
       "map": "Nasdara",
       "country": "Germany",
-      "rank": 4170,
+      "rank": 4157,
       "password": null,
       "online": true,
       "players": 0,
@@ -10232,14 +10772,14 @@
           "source": "DayZMetrics",
           "source_id": "129695671",
           "source_url": "https://dayzmetrics.com/server/129695671/peaceland-adventure",
-          "retrieved_at": "2026-12-11T00:14:31.877979Z",
+          "retrieved_at": "2026-12-11T20:07:22.509281Z",
           "inventory_observed_at": null,
           "name": "Peaceland Adventure",
           "ip": null,
           "game_port": null,
           "map": "Nasdara",
           "country": "Germany",
-          "rank": 4170,
+          "rank": 4157,
           "password": null,
           "online": true,
           "players": 0,
@@ -10332,14 +10872,14 @@
           "source": "DayZMetrics",
           "source_id": "129695671",
           "source_url": "https://dayzmetrics.com/server/129695671/peaceland-adventure",
-          "retrieved_at": "2026-12-11T00:14:31.877979Z",
+          "retrieved_at": "2026-12-11T20:07:22.509281Z",
           "inventory_observed_at": null,
           "name": "Peaceland Adventure",
           "ip": null,
           "game_port": null,
           "map": "Nasdara",
           "country": "Germany",
-          "rank": 4170,
+          "rank": 4157,
           "password": null,
           "online": true,
           "players": 0,
@@ -10428,7 +10968,7 @@
         }
       },
       "first_observed_at": "2026-12-06T20:42:08.098953Z",
-      "latest_observed_at": "2026-12-11T00:14:31.877979Z",
+      "latest_observed_at": "2026-12-11T20:07:22.509281Z",
       "observed_this_collection": true,
       "adoption_state": "online",
       "matched_this_collection": [
@@ -10452,7 +10992,7 @@
       "source": "DayZMetrics",
       "source_id": "150175200",
       "source_url": "https://dayzmetrics.com/server/150175200/1st-lone-star-pvp-ai-raiding-solo-duo-trio",
-      "retrieved_at": "2026-12-11T00:14:52.060142Z",
+      "retrieved_at": "2026-12-11T20:07:42.662959Z",
       "inventory_observed_at": null,
       "name": "~[1st] Lone Star PVP AI Raiding solo/duo/trio",
       "ip": null,
@@ -10645,7 +11185,7 @@
           "source": "DayZMetrics",
           "source_id": "150175200",
           "source_url": "https://dayzmetrics.com/server/150175200/1st-lone-star-pvp-ai-raiding-solo-duo-trio",
-          "retrieved_at": "2026-12-11T00:14:52.060142Z",
+          "retrieved_at": "2026-12-11T20:07:42.662959Z",
           "inventory_observed_at": null,
           "name": "~[1st] Lone Star PVP AI Raiding solo/duo/trio",
           "ip": null,
@@ -10835,7 +11375,7 @@
           "source": "DayZMetrics",
           "source_id": "150175200",
           "source_url": "https://dayzmetrics.com/server/150175200/1st-lone-star-pvp-ai-raiding-solo-duo-trio",
-          "retrieved_at": "2026-12-11T00:14:34.704809Z",
+          "retrieved_at": "2026-12-11T20:07:25.411952Z",
           "inventory_observed_at": null,
           "name": "~[1st] Lone Star PVP AI Raiding solo/duo/trio",
           "ip": null,
@@ -11027,7 +11567,7 @@
           "source": "DayZMetrics",
           "source_id": "150175200",
           "source_url": "https://dayzmetrics.com/server/150175200/1st-lone-star-pvp-ai-raiding-solo-duo-trio",
-          "retrieved_at": "2026-12-11T00:14:34.704809Z",
+          "retrieved_at": "2026-12-11T20:07:25.411952Z",
           "inventory_observed_at": null,
           "name": "~[1st] Lone Star PVP AI Raiding solo/duo/trio",
           "ip": null,
@@ -11215,7 +11755,7 @@
         }
       },
       "first_observed_at": "2026-12-06T20:42:24.266863Z",
-      "latest_observed_at": "2026-12-11T00:14:52.060142Z",
+      "latest_observed_at": "2026-12-11T20:07:42.662959Z",
       "observed_this_collection": true,
       "adoption_state": "unknown",
       "matched_this_collection": [
@@ -11233,14 +11773,14 @@
       "source": "DayZMetrics",
       "source_id": "293848472",
       "source_url": "https://dayzmetrics.com/server/293848472/dab-bros",
-      "retrieved_at": "2026-12-11T00:14:36.849324Z",
+      "retrieved_at": "2026-12-11T20:07:27.554658Z",
       "inventory_observed_at": null,
       "name": "Dab Bros",
       "ip": null,
       "game_port": null,
       "map": "Nasdara",
       "country": "United States",
-      "rank": 6016,
+      "rank": 6001,
       "password": null,
       "online": true,
       "players": 0,
@@ -11490,14 +12030,14 @@
           "source": "DayZMetrics",
           "source_id": "293848472",
           "source_url": "https://dayzmetrics.com/server/293848472/dab-bros",
-          "retrieved_at": "2026-12-11T00:14:36.849324Z",
+          "retrieved_at": "2026-12-11T20:07:27.554658Z",
           "inventory_observed_at": null,
           "name": "Dab Bros",
           "ip": null,
           "game_port": null,
           "map": "Nasdara",
           "country": "United States",
-          "rank": 6016,
+          "rank": 6001,
           "password": null,
           "online": true,
           "players": 0,
@@ -11746,14 +12286,14 @@
           "source": "DayZMetrics",
           "source_id": "293848472",
           "source_url": "https://dayzmetrics.com/server/293848472/dab-bros",
-          "retrieved_at": "2026-12-11T00:14:36.849324Z",
+          "retrieved_at": "2026-12-11T20:07:27.554658Z",
           "inventory_observed_at": null,
           "name": "Dab Bros",
           "ip": null,
           "game_port": null,
           "map": "Nasdara",
           "country": "United States",
-          "rank": 6016,
+          "rank": 6001,
           "password": null,
           "online": true,
           "players": 0,
@@ -11998,7 +12538,7 @@
         }
       },
       "first_observed_at": "2026-12-06T20:42:12.551712Z",
-      "latest_observed_at": "2026-12-11T00:14:36.849324Z",
+      "latest_observed_at": "2026-12-11T20:07:27.554658Z",
       "observed_this_collection": true,
       "adoption_state": "online",
       "matched_this_collection": [
@@ -12016,14 +12556,14 @@
       "source": "DayZMetrics",
       "source_id": "353207",
       "source_url": "https://dayzmetrics.com/server/353207/server4me",
-      "retrieved_at": "2026-12-11T00:15:02.751178Z",
+      "retrieved_at": "2026-12-11T20:07:53.331887Z",
       "inventory_observed_at": null,
       "name": "server4me",
       "ip": null,
       "game_port": null,
       "map": "Nasdara",
       "country": "United States",
-      "rank": 8954,
+      "rank": 8944,
       "password": null,
       "online": true,
       "players": 0,
@@ -12093,14 +12633,14 @@
           "source": "DayZMetrics",
           "source_id": "353207",
           "source_url": "https://dayzmetrics.com/server/353207/server4me",
-          "retrieved_at": "2026-12-11T00:15:02.751178Z",
+          "retrieved_at": "2026-12-11T20:07:53.331887Z",
           "inventory_observed_at": null,
           "name": "server4me",
           "ip": null,
           "game_port": null,
           "map": "Nasdara",
           "country": "United States",
-          "rank": 8954,
+          "rank": 8944,
           "password": null,
           "online": true,
           "players": 0,
@@ -12169,14 +12709,14 @@
           "source": "DayZMetrics",
           "source_id": "353207",
           "source_url": "https://dayzmetrics.com/server/353207/server4me",
-          "retrieved_at": "2026-12-11T00:15:02.751178Z",
+          "retrieved_at": "2026-12-11T20:07:53.331887Z",
           "inventory_observed_at": null,
           "name": "server4me",
           "ip": null,
           "game_port": null,
           "map": "Nasdara",
           "country": "United States",
-          "rank": 8954,
+          "rank": 8944,
           "password": null,
           "online": true,
           "players": 0,
@@ -12241,7 +12781,7 @@
         }
       },
       "first_observed_at": "2026-12-06T20:42:32.126147Z",
-      "latest_observed_at": "2026-12-11T00:15:02.751178Z",
+      "latest_observed_at": "2026-12-11T20:07:53.331887Z",
       "observed_this_collection": true,
       "adoption_state": "online",
       "matched_this_collection": [
@@ -12259,17 +12799,17 @@
       "source": "DayZMetrics",
       "source_id": "366600781",
       "source_url": "https://dayzmetrics.com/server/366600781/hlg-vanilla-increased-loot-pvp-loot-bunker-helis",
-      "retrieved_at": "2026-12-11T00:15:07.136639Z",
+      "retrieved_at": "2026-12-11T20:07:57.614113Z",
       "inventory_observed_at": null,
       "name": "HLG VANILLA+ | INCREASED LOOT | PVP | LOOT BUNKER | HELIS",
       "ip": null,
       "game_port": null,
       "map": "Chernarus",
       "country": "Germany",
-      "rank": 2021,
+      "rank": 2035,
       "password": null,
       "online": true,
-      "players": 0,
+      "players": 2,
       "max_players": 100,
       "perspective": "3PP",
       "mods": [
@@ -12336,17 +12876,17 @@
           "source": "DayZMetrics",
           "source_id": "366600781",
           "source_url": "https://dayzmetrics.com/server/366600781/hlg-vanilla-increased-loot-pvp-loot-bunker-helis",
-          "retrieved_at": "2026-12-11T00:15:07.136639Z",
+          "retrieved_at": "2026-12-11T20:07:57.614113Z",
           "inventory_observed_at": null,
           "name": "HLG VANILLA+ | INCREASED LOOT | PVP | LOOT BUNKER | HELIS",
           "ip": null,
           "game_port": null,
           "map": "Chernarus",
           "country": "Germany",
-          "rank": 2021,
+          "rank": 2035,
           "password": null,
           "online": true,
-          "players": 0,
+          "players": 2,
           "max_players": 100,
           "perspective": "3PP",
           "mods": [
@@ -12412,17 +12952,17 @@
           "source": "DayZMetrics",
           "source_id": "366600781",
           "source_url": "https://dayzmetrics.com/server/366600781/hlg-vanilla-increased-loot-pvp-loot-bunker-helis",
-          "retrieved_at": "2026-12-11T00:15:07.136639Z",
+          "retrieved_at": "2026-12-11T20:07:57.614113Z",
           "inventory_observed_at": null,
           "name": "HLG VANILLA+ | INCREASED LOOT | PVP | LOOT BUNKER | HELIS",
           "ip": null,
           "game_port": null,
           "map": "Chernarus",
           "country": "Germany",
-          "rank": 2021,
+          "rank": 2035,
           "password": null,
           "online": true,
-          "players": 0,
+          "players": 2,
           "max_players": 100,
           "perspective": "3PP",
           "mods": [
@@ -12484,7 +13024,7 @@
         }
       },
       "first_observed_at": "2026-12-07T01:32:49.020783Z",
-      "latest_observed_at": "2026-12-11T00:15:07.136639Z",
+      "latest_observed_at": "2026-12-11T20:07:57.614113Z",
       "observed_this_collection": true,
       "adoption_state": "online",
       "matched_this_collection": [
@@ -12502,14 +13042,14 @@
       "source": "DayZMetrics",
       "source_id": "401385409",
       "source_url": "https://dayzmetrics.com/server/401385409/stonik-jan",
-      "retrieved_at": "2026-12-11T00:14:41.213237Z",
+      "retrieved_at": "2026-12-11T20:07:31.810738Z",
       "inventory_observed_at": null,
       "name": "Stonik-Jan",
       "ip": null,
       "game_port": null,
       "map": "Chernarus",
       "country": "Czechia",
-      "rank": 10922,
+      "rank": 10909,
       "password": null,
       "online": true,
       "players": 0,
@@ -12619,14 +13159,14 @@
           "source": "DayZMetrics",
           "source_id": "401385409",
           "source_url": "https://dayzmetrics.com/server/401385409/stonik-jan",
-          "retrieved_at": "2026-12-11T00:14:41.213237Z",
+          "retrieved_at": "2026-12-11T20:07:31.810738Z",
           "inventory_observed_at": null,
           "name": "Stonik-Jan",
           "ip": null,
           "game_port": null,
           "map": "Chernarus",
           "country": "Czechia",
-          "rank": 10922,
+          "rank": 10909,
           "password": null,
           "online": true,
           "players": 0,
@@ -12735,14 +13275,14 @@
           "source": "DayZMetrics",
           "source_id": "401385409",
           "source_url": "https://dayzmetrics.com/server/401385409/stonik-jan",
-          "retrieved_at": "2026-12-11T00:14:41.213237Z",
+          "retrieved_at": "2026-12-11T20:07:31.810738Z",
           "inventory_observed_at": null,
           "name": "Stonik-Jan",
           "ip": null,
           "game_port": null,
           "map": "Chernarus",
           "country": "Czechia",
-          "rank": 10922,
+          "rank": 10909,
           "password": null,
           "online": true,
           "players": 0,
@@ -12847,7 +13387,7 @@
         }
       },
       "first_observed_at": "2026-12-06T20:42:16.440982Z",
-      "latest_observed_at": "2026-12-11T00:14:41.213237Z",
+      "latest_observed_at": "2026-12-11T20:07:31.810738Z",
       "observed_this_collection": true,
       "adoption_state": "online",
       "matched_this_collection": [
@@ -13341,14 +13881,14 @@
       "source": "DayZMetrics",
       "source_id": "406822882",
       "source_url": "https://dayzmetrics.com/server/406822882/narps-server",
-      "retrieved_at": "2026-12-11T00:15:15.693812Z",
+      "retrieved_at": "2026-12-11T20:08:07.830632Z",
       "inventory_observed_at": null,
       "name": "Narps Server",
       "ip": null,
       "game_port": null,
       "map": "Chernarus",
       "country": "United States",
-      "rank": 11002,
+      "rank": 10985,
       "password": null,
       "online": true,
       "players": 0,
@@ -13538,14 +14078,14 @@
           "source": "DayZMetrics",
           "source_id": "406822882",
           "source_url": "https://dayzmetrics.com/server/406822882/narps-server",
-          "retrieved_at": "2026-12-11T00:15:15.693812Z",
+          "retrieved_at": "2026-12-11T20:08:07.830632Z",
           "inventory_observed_at": null,
           "name": "Narps Server",
           "ip": null,
           "game_port": null,
           "map": "Chernarus",
           "country": "United States",
-          "rank": 11002,
+          "rank": 10985,
           "password": null,
           "online": true,
           "players": 0,
@@ -13734,14 +14274,14 @@
           "source": "DayZMetrics",
           "source_id": "406822882",
           "source_url": "https://dayzmetrics.com/server/406822882/narps-server",
-          "retrieved_at": "2026-12-11T00:15:15.693812Z",
+          "retrieved_at": "2026-12-11T20:08:07.830632Z",
           "inventory_observed_at": null,
           "name": "Narps Server",
           "ip": null,
           "game_port": null,
           "map": "Chernarus",
           "country": "United States",
-          "rank": 11002,
+          "rank": 10985,
           "password": null,
           "online": true,
           "players": 0,
@@ -13926,7 +14466,7 @@
         }
       },
       "first_observed_at": "2026-12-06T20:42:41.854885Z",
-      "latest_observed_at": "2026-12-11T00:15:15.693812Z",
+      "latest_observed_at": "2026-12-11T20:08:07.830632Z",
       "observed_this_collection": true,
       "adoption_state": "online",
       "matched_this_collection": [
@@ -14518,11 +15058,9 @@
       },
       "first_observed_at": "2026-12-07T02:57:38.525588Z",
       "latest_observed_at": "2026-12-11T00:15:19.983334Z",
-      "observed_this_collection": true,
-      "adoption_state": "unknown",
-      "matched_this_collection": [
-        "3818579618"
-      ],
+      "observed_this_collection": false,
+      "adoption_state": "historical",
+      "matched_this_collection": [],
       "installed_ids": [
         "3818579618"
       ],
@@ -15498,37 +16036,47 @@
       ],
       "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3822518839",
       "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+    },
+    {
+      "id": "3849912120",
+      "title": "Realistic Weapons and Suppressors Pack",
+      "server_keys": [
+        "95.70.201.157:2302"
+      ],
+      "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849912120",
+      "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
     }
   ],
   "growth": {
     "previous": {
-      "from": "2026-12-10T19:58:54.112200Z",
-      "direct": 0,
+      "from": "2026-12-11T00:15:19.983334Z",
+      "direct": 1,
       "indirect": 0,
-      "either": 0,
+      "either": 1,
       "both": 0,
-      "population": -4,
-      "capacity": 0,
-      "countries": {},
+      "population": 12,
+      "capacity": -45,
+      "countries": {
+        "Unknown": 1
+      },
       "maps": {
-        "chernarusplus": -1,
-        "enoch": 1
+        "namalsk": 1
       }
     },
     "all_time": {
       "from": "2026-12-03T16:36:55.068138Z",
-      "direct": 11,
+      "direct": 12,
       "indirect": 2,
-      "either": 13,
+      "either": 14,
       "both": 0,
-      "population": -10,
-      "capacity": 345,
+      "population": 2,
+      "capacity": 300,
       "countries": {
         "Czechia": 1,
         "Germany": 2,
         "United Kingdom": 1,
         "United States": 7,
-        "Unknown": 2
+        "Unknown": 3
       },
       "maps": {
         "Banov": 1,
@@ -15536,11 +16084,52 @@
         "Nasdara": 4,
         "Nyheim": 1,
         "chernarusplus": 1,
-        "enoch": 1
+        "enoch": 1,
+        "namalsk": 1
       }
     },
-    "24h": null,
-    "7d": null,
+    "24h": {
+      "from": "2026-12-10T19:58:54.112200Z",
+      "direct": 1,
+      "indirect": 0,
+      "either": 1,
+      "both": 0,
+      "population": 8,
+      "capacity": -45,
+      "countries": {
+        "Unknown": 1
+      },
+      "maps": {
+        "chernarusplus": -1,
+        "enoch": 1,
+        "namalsk": 1
+      }
+    },
+    "7d": {
+      "from": "2026-12-04T19:43:14.413166Z",
+      "direct": 12,
+      "indirect": 2,
+      "either": 14,
+      "both": 0,
+      "population": -4,
+      "capacity": 310,
+      "countries": {
+        "Czechia": 1,
+        "Germany": 2,
+        "United Kingdom": 1,
+        "United States": 7,
+        "Unknown": 3
+      },
+      "maps": {
+        "Banov": 1,
+        "Chernarus": 5,
+        "Nasdara": 4,
+        "Nyheim": 1,
+        "chernarusplus": 1,
+        "enoch": 1,
+        "namalsk": 1
+      }
+    },
     "30d": null
   }
 }
