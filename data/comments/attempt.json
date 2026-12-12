@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-11T20:07:20.102090Z",
-  "run_id": "48865238217",
+  "attempted_at": "2026-12-12T02:24:08.922826Z",
+  "run_id": "48918827640",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
@@ -9,10 +9,11 @@
     "3845419659: No verified public thread",
     "3842230025: No verified public thread",
     "3842661346: No verified public thread",
-    "3843276988: No verified public thread",
     "3847135921: No verified public thread",
+    "3843276988: No verified public thread",
     "3843872999: No verified public thread",
     "3845419090: No verified public thread",
-    "3842888540: No verified public thread"
-  ]
+    "3842888540: HTTP Error 429: Too Many Requests"
+  ],
+  "retry_at": "2026-12-12T05:24:08.922826Z"
 }
