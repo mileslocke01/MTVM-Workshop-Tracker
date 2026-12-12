@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-12T02:24:08.922826Z",
-  "run_id": "48918827640",
+  "attempted_at": "2026-12-12T07:43:02.152893Z",
+  "run_id": "48948324186",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
@@ -11,9 +11,10 @@
     "3842661346: No verified public thread",
     "3847135921: No verified public thread",
     "3843276988: No verified public thread",
-    "3843872999: No verified public thread",
-    "3845419090: No verified public thread",
-    "3842888540: HTTP Error 429: Too Many Requests"
+    "3843872999: HTTP Error 429: Too Many Requests",
+    "3845419090: Public scan budget exhausted",
+    "3846225397: Public scan budget exhausted",
+    "3842888540: Public scan budget exhausted"
   ],
-  "retry_at": "2026-12-12T05:24:08.922826Z"
+  "retry_at": "2026-12-12T10:43:02.152893Z"
 }
