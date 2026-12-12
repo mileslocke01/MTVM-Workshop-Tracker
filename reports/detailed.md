@@ -8,11 +8,11 @@
 Treat direct/repack snapshot as stale after **Dec 12, 2026 06:12:09 AM NST** (UTC `2026-12-12T09:42:09.111687Z`).
 **Pipeline status** · `stale` — Stale Workshop/repack collection (>2h)
 
-> **STALE DATA WARNING:** This Workshop snapshot expired at **Dec 12, 2026 06:12:09 AM NST** (older than 2 hours as of Dec 12, 2026 12:18:48 PM NST).
+> **STALE DATA WARNING:** This Workshop snapshot expired at **Dec 12, 2026 06:12:09 AM NST** (older than 2 hours as of Dec 12, 2026 12:18:51 PM NST).
 
 ## 1. Overview
 
-![Subscription, visitor, favorite, conversion and tracked mod cards](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/overview.svg)
+![Subscription, visitor, favorite, conversion and tracked mod cards](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/overview.svg)
 
 | Metric | Current | vs Previous | Scope |
 |---|---:|---:|---|
@@ -47,7 +47,7 @@ Sorted by cumulative unique item visitors descending. Deltas compare against Dec
 
 ## 3. Conversion bands
 
-![Horizontal ratio chart using conversion bands](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/conversion.svg)
+![Horizontal ratio chart using conversion bands](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/conversion.svg)
 
 Bands classify current subscriptions ÷ cumulative unique item visitors (`Green ≥ 40%`, `Blue 30–39.9%`, `Yellow 25–29.9%`, `Red < 25%`).
 
@@ -60,7 +60,7 @@ Bands classify current subscriptions ÷ cumulative unique item visitors (`Green 
 
 ## 4. Historical tracker growth
 
-![Combined subscriptions, visitors, favorites and individual subscriber history](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
+![Combined subscriptions, visitors, favorites and individual subscriber history](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/growth.svg)
 
 Comparison baseline for delivery gating: `nearest_earlier (2026-12-11T20:06:22.791009Z, ~11.6h)`. Tracker windows preserve the **Nov 27, 2026** automated baseline separately from the **Nov 23, 2026** author-supplied baseline.
 
@@ -160,7 +160,7 @@ Subscriber growth came from **+281 on existing mods (70.4%)** and **+118 on new 
 
 **Server snapshot collected** · Dec 12, 2026 04:13:53 AM NST · **Fresh until** Dec 12, 2026 08:13:53 AM NST · Status: **STALE (>4h)**
 
-![Server adoption](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/server_adoption.svg)
+![Server adoption](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/server_adoption.svg)
 
 | Direct servers | Indirect (repack) servers | Either | Both | Online confirmed | Players | Capacity |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -315,7 +315,7 @@ Subscriber growth came from **+281 on existing mods (70.4%)** and **+118 on new 
 
 ## 10. Milestones
 
-![Progress bars for subscriber milestones](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/milestones.svg)
+![Progress bars for subscriber milestones](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/milestones.svg)
 
 - Closest to **100** individual subscribers: **BRP** at **77** (23 to go).
 - Next direct portfolio target: **1,000 direct** subscriptions.
@@ -343,8 +343,8 @@ Subscriber growth came from **+281 on existing mods (70.4%)** and **+118 on new 
 
 ## 13. Pinned snapshot & report links
 
-- [Full Growth Report (`reports/growth_details.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md)
-- [Combined Portfolio (`reports/combined.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/combined.md)
-- [Confirmed Repacks (`reports/repacks.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/repacks.md)
-- [Server Adoption (`reports/servers.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/servers.md)
-- Commit-pinned charts (`main`): [overview.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/overview.svg) · [conversion.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/conversion.svg) · [growth.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg) · [milestones.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/milestones.svg)
+- [Full Growth Report (`reports/growth_details.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/growth_details.md)
+- [Combined Portfolio (`reports/combined.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/combined.md)
+- [Confirmed Repacks (`reports/repacks.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/repacks.md)
+- [Server Adoption (`reports/servers.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/servers.md)
+- Commit-pinned charts (`ad9c741e67aa`): [overview.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/overview.svg) · [conversion.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/conversion.svg) · [growth.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/growth.svg) · [milestones.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ad9c741e67aa53aee2285699059c24d5bdccc01b/reports/milestones.svg)
