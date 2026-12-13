@@ -1,34 +1,34 @@
 {
-  "collection_run_id": "49112185787",
-  "collection_slot": "2026-12-13T12:00:00Z",
-  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "49141108300",
+  "collection_slot": "2026-12-13T15:00:00Z",
+  "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-13T14:55:45.855682Z",
+  "fresh_until": "2026-12-13T19:32:58.068504Z",
   "direct": {
-    "collected_at": "2026-12-13T12:55:45.855682Z",
-    "collected_at_local": "2026-12-13T09:25:45.855682-03:30",
+    "collected_at": "2026-12-13T17:32:58.068504Z",
+    "collected_at_local": "2026-12-13T14:02:58.068504-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 548,
-      "visitors": 1561,
+      "subscribers": 550,
+      "visitors": 1579,
       "favorites": 94
     }
   },
   "indirect": {
-    "collected_at": "2026-12-13T12:55:45.855682Z",
-    "collected_at_local": "2026-12-13T09:25:45.855682-03:30",
+    "collected_at": "2026-12-13T17:32:58.068504Z",
+    "collected_at_local": "2026-12-13T14:02:58.068504-03:30",
     "listing_count": 6,
     "totals": {
-      "subscribers": 414,
-      "visitors": 178,
+      "subscribers": 415,
+      "visitors": 179,
       "favorites": 1
     },
     "coverage": "partial",
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-13T12:55:45.855682Z",
-        "confirmed_at": "2026-12-13T12:55:46.049759Z"
+        "first_check": "2026-12-13T17:32:58.068504Z",
+        "confirmed_at": "2026-12-13T17:32:58.203259Z"
       }
     }
   },
@@ -36,8 +36,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 962,
-      "visitors": 1739,
+      "subscribers": 965,
+      "visitors": 1758,
       "favorites": 95
     },
     "unique_people": null,
@@ -66,7 +66,7 @@
     {
       "id": "3843587482",
       "name": "MTVM338",
-      "direct_subscribers": 57,
+      "direct_subscribers": 56,
       "confirmed_pack_ids": [
         "3839315696"
       ],
@@ -85,6 +85,17 @@
       "indirect_subscribers": 365
     },
     {
+      "id": "3842661346",
+      "name": "MTVM308",
+      "direct_subscribers": 55,
+      "confirmed_pack_ids": [
+        "3832533759",
+        "3833235363",
+        "3839315696"
+      ],
+      "indirect_subscribers": 64
+    },
+    {
       "id": "3845419659",
       "name": "MTVM300WM",
       "direct_subscribers": 31,
@@ -94,27 +105,16 @@
       "indirect_subscribers": 0
     },
     {
-      "id": "3842661346",
-      "name": "MTVM308",
-      "direct_subscribers": 54,
-      "confirmed_pack_ids": [
-        "3832533759",
-        "3833235363",
-        "3839315696"
-      ],
-      "indirect_subscribers": 64
-    },
-    {
       "id": "3842230025",
       "name": "MTVM50",
-      "direct_subscribers": 40,
+      "direct_subscribers": 42,
       "confirmed_pack_ids": [
         "3760914787",
         "3827514401",
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 398
+      "indirect_subscribers": 399
     },
     {
       "id": "3850086943",
@@ -177,24 +177,24 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-13T12:57:33.552574Z",
-    "collected_at_local": "2026-12-13T09:27:33.552574-03:30",
-    "fresh_until": "2026-12-13T16:57:33.552574Z",
-    "collection_run_id": "49112185787",
+    "collected_at": "2026-12-13T17:34:44.233127Z",
+    "collected_at_local": "2026-12-13T14:04:44.233127-03:30",
+    "fresh_until": "2026-12-13T21:34:44.233127Z",
+    "collection_run_id": "49141108300",
     "metrics": {
-      "direct": 27,
+      "direct": 29,
       "indirect": 8,
-      "either": 35,
+      "either": 37,
       "both": 0,
-      "matched_in_this_collection": 20,
-      "last_known_only": 15,
+      "matched_in_this_collection": 21,
+      "last_known_only": 16,
       "online_confirmed": 7,
-      "population": 16,
-      "population_reporting_servers": 20,
+      "population": 19,
+      "population_reporting_servers": 21,
       "capacity": 763,
-      "capacity_reporting_servers": 20,
+      "capacity_reporting_servers": 21,
       "countries": {
-        "Unknown": 21,
+        "Unknown": 23,
         "United Kingdom": 1,
         "Germany": 3,
         "United States": 8,
@@ -202,11 +202,10 @@
         "France": 1
       },
       "maps": {
-        "chernarusplus": 11,
+        "chernarusplus": 14,
         "enoch": 3,
         "nasdara": 3,
         "banov": 1,
-        "nyheim": 1,
         "namalsk": 2,
         "Banov": 1,
         "Nasdara": 4,

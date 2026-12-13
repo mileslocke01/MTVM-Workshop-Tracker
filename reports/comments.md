@@ -1,6 +1,6 @@
 # Public Workshop comments
 
-2026-12-13T12:57:12.257137Z
+2026-12-13T17:34:02.638676Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
@@ -68,14 +68,20 @@ Developer replies require a verified creator identifier and an explicit parent c
 - [2026-11-26T15:08:26Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397&l=english) · dayzadminredapple · repack request, possible unanswered
   > Hello mtvmiles, you know that iam a fan of your Mods, so may i ask you if i can repack it also ? Best Regards
 
+## MTVM - 308
+
+- [2026-12-13T14:56:47Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english) · Billy Herrington · other
+  > This is really solid, my only wish is that there was a version with some wood furniture. I have a thing for civilian firearms, and there aren&#x27;t that many mods that add them for dayz.
+
 - 3818579618: No verified public thread
 - 3842684301: No verified public thread
-- 3845419659: No verified public thread
-- 3842661346: No verified public thread
-- 3842230025: No verified public thread
-- 3847135921: No verified public thread
-- 3843276988: No verified public thread
-- 3843872999: No verified public thread
-- 3845419090: No verified public thread
-- 3846225397: HTTP Error 429: Too Many Requests
+- 3845419659: HTTP Error 429: Too Many Requests
+- 3842230025: Public scan budget exhausted
+- 3850086943: Public scan budget exhausted
+- 3847135921: Public scan budget exhausted
+- 3843276988: Public scan budget exhausted
+- 3848417110: Public scan budget exhausted
+- 3843872999: Public scan budget exhausted
+- 3845419090: Public scan budget exhausted
+- 3846225397: Public scan budget exhausted
 - 3842888540: Public scan budget exhausted
