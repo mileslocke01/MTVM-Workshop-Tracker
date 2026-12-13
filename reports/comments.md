@@ -1,6 +1,6 @@
 # Public Workshop comments
 
-2026-12-13T17:34:02.638676Z
+2026-12-13T23:43:37.218317Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
@@ -75,13 +75,11 @@ Developer replies require a verified creator identifier and an explicit parent c
 
 - 3818579618: No verified public thread
 - 3842684301: No verified public thread
-- 3845419659: HTTP Error 429: Too Many Requests
-- 3842230025: Public scan budget exhausted
-- 3850086943: Public scan budget exhausted
-- 3847135921: Public scan budget exhausted
-- 3843276988: Public scan budget exhausted
-- 3848417110: Public scan budget exhausted
-- 3843872999: Public scan budget exhausted
+- 3845419659: No verified public thread
+- 3842230025: No verified public thread
+- 3847135921: No verified public thread
+- 3843276988: No verified public thread
+- 3843872999: HTTP Error 429: Too Many Requests
 - 3845419090: Public scan budget exhausted
 - 3846225397: Public scan budget exhausted
 - 3842888540: Public scan budget exhausted

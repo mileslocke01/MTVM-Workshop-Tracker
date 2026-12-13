@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "49150877077",
-  "collection_slot": "2026-12-13T18:00:00Z",
-  "collection_trigger": "schedule",
+  "collection_run_id": "49180324369",
+  "collection_slot": "2026-12-13T21:00:00Z",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-13T21:05:02.925288Z",
+  "fresh_until": "2026-12-14T01:42:21.433090Z",
   "direct": {
-    "collected_at": "2026-12-13T19:05:02.925288Z",
-    "collected_at_local": "2026-12-13T15:35:02.925288-03:30",
+    "collected_at": "2026-12-13T23:42:21.433090Z",
+    "collected_at_local": "2026-12-13T20:12:21.433090-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 551,
-      "visitors": 1581,
-      "favorites": 94
+      "subscribers": 552,
+      "visitors": 1589,
+      "favorites": 93
     }
   },
   "indirect": {
-    "collected_at": "2026-12-13T19:05:02.925288Z",
-    "collected_at_local": "2026-12-13T15:35:02.925288-03:30",
+    "collected_at": "2026-12-13T23:42:21.433090Z",
+    "collected_at_local": "2026-12-13T20:12:21.433090-03:30",
     "listing_count": 6,
     "totals": {
-      "subscribers": 416,
+      "subscribers": 414,
       "visitors": 179,
       "favorites": 1
     },
@@ -27,8 +27,8 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-13T19:05:02.925288Z",
-        "confirmed_at": "2026-12-13T19:05:03.161950Z"
+        "first_check": "2026-12-13T23:42:21.433090Z",
+        "confirmed_at": "2026-12-13T23:42:21.655485Z"
       }
     }
   },
@@ -36,9 +36,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 967,
-      "visitors": 1760,
-      "favorites": 95
+      "subscribers": 966,
+      "visitors": 1768,
+      "favorites": 94
     },
     "unique_people": null,
     "server_installations": null,
@@ -48,7 +48,7 @@
     {
       "id": "3818579618",
       "name": "BRP",
-      "direct_subscribers": 77,
+      "direct_subscribers": 76,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -82,12 +82,12 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 365
+      "indirect_subscribers": 363
     },
     {
       "id": "3842661346",
       "name": "MTVM308",
-      "direct_subscribers": 55,
+      "direct_subscribers": 56,
       "confirmed_pack_ids": [
         "3832533759",
         "3833235363",
@@ -114,7 +114,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 400
+      "indirect_subscribers": 398
     },
     {
       "id": "3850086943",
@@ -143,7 +143,7 @@
     {
       "id": "3848417110",
       "name": "MTVM - 7.82 Warbird",
-      "direct_subscribers": 29,
+      "direct_subscribers": 30,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -177,22 +177,22 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-13T17:34:44.233127Z",
-    "collected_at_local": "2026-12-13T14:04:44.233127-03:30",
-    "fresh_until": "2026-12-13T21:34:44.233127Z",
-    "collection_run_id": "49141108300",
+    "collected_at": "2026-12-13T23:42:27.950868Z",
+    "collected_at_local": "2026-12-13T20:12:27.950868-03:30",
+    "fresh_until": "2026-12-14T03:42:27.950868Z",
+    "collection_run_id": "49180324369",
     "metrics": {
       "direct": 29,
       "indirect": 8,
       "either": 37,
       "both": 0,
-      "matched_in_this_collection": 21,
-      "last_known_only": 16,
-      "online_confirmed": 7,
-      "population": 19,
-      "population_reporting_servers": 21,
-      "capacity": 763,
-      "capacity_reporting_servers": 21,
+      "matched_in_this_collection": 13,
+      "last_known_only": 24,
+      "online_confirmed": 0,
+      "population": 5,
+      "population_reporting_servers": 13,
+      "capacity": 443,
+      "capacity_reporting_servers": 13,
       "countries": {
         "Unknown": 23,
         "United Kingdom": 1,
@@ -202,11 +202,13 @@
         "France": 1
       },
       "maps": {
-        "chernarusplus": 14,
-        "enoch": 3,
+        "chernarusplus": 13,
+        "enoch": 2,
         "nasdara": 3,
         "banov": 1,
+        "nyheim": 1,
         "namalsk": 2,
+        "deerisle": 1,
         "Banov": 1,
         "Nasdara": 4,
         "Chernarus": 8,
