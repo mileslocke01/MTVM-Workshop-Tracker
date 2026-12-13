@@ -33,7 +33,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/7aa088e57961ffb8c32b09e1f285f7c38504d582/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
@@ -47,21 +47,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 3. Releases, updates and visibility
 
-- Budget Rifle Pack - 1.30.6 · Animation · Most Popular (One Week) · 54 → #57
-- MTVM - 308 · Animation · Most Popular (One Week) · 32 → #35
-- Budget Rifle Pack - 1.30.6 · Sound · Most Popular (One Week) · 43 → #45
-- MTVM - 300WM · Sound · Most Popular (One Week) · 48 → #49
-- MTVM - 7.82 Warbird · Sound · Most Popular (One Week) · 23 → #25
-- MTVM - 300PRC · Sound · Most Popular (One Week) · 25 → #27
-- MTVM - 3006 · Sound · Most Popular (One Week) · 41 → #43
-- Budget Rifle Pack - 1.30.6 · Weapon · Most Popular (One Week) · 46 → #50
-- MTVM - Attachments · Weapon · Most Popular (One Week) · 45 → #49
-- MTVM - 300WM · Weapon · Most Popular (One Week) · 51 → #55
-- MTVM - 308 · Weapon · Most Popular (One Week) · 31 → #35
-- MTVM - ULR Scopes · Weapon · Most Popular (One Week) · 29 → #33
-- MTVM - 7.82 Warbird · Weapon · Most Popular (One Week) · 28 → #32
-- MTVM - 300PRC · Weapon · Most Popular (One Week) · 30 → #34
-- MTVM - 3006 · Weapon · Most Popular (One Week) · 44 → #48
+No new verified events this collection.
 
 ## 4. Distribution and adoption
 
@@ -86,7 +72,7 @@ Population across 6 changed servers · +8
 - Direct · 548/500 · 109.6% · 0 remaining
 - Direct · 548/1000 · 54.8% · 452 remaining
 
-Workflow · in_progress at render time · Last completed #132 success
+Workflow · in_progress at render time · Last completed #133 success
 
 - Workshop expires Dec 13, 2026 11:25:45 AM NST
 - Server scan · Dec 13, 2026 09:27:33 AM NST · fresh
@@ -95,7 +81,7 @@ Workflow · in_progress at render time · Last completed #132 success
 - DZSA Launcher · partial
 - Candidates · ok · Dec 13, 2026 09:25:46 AM NST
 - Collections · ok · Dec 13, 2026 09:25:46 AM NST
-- Rankings · partial  · 0:01:08 · Tag Review trend page 1: Missing Workshop tag
-- Comments · partial  · 0:00:27 · 3818579618: No verified public thread
+- Rankings · partial  · 1:45:56 · Tag Review trend page 1: Missing Workshop tag
+- Comments · partial  · 1:45:16 · 3818579618: No verified public thread
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/7aa088e57961ffb8c32b09e1f285f7c38504d582/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/7aa088e57961ffb8c32b09e1f285f7c38504d582/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/7aa088e57961ffb8c32b09e1f285f7c38504d582/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)
