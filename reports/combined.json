@@ -1,34 +1,34 @@
 {
-  "collection_run_id": "49277018320",
-  "collection_slot": "2026-12-14T09:00:00Z",
+  "collection_run_id": "49369623952",
+  "collection_slot": "2026-12-14T18:00:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-14T13:35:28.472029Z",
+  "fresh_until": "2026-12-14T21:12:32.138909Z",
   "direct": {
-    "collected_at": "2026-12-14T11:35:28.472029Z",
-    "collected_at_local": "2026-12-14T08:05:28.472029-03:30",
+    "collected_at": "2026-12-14T19:12:32.138909Z",
+    "collected_at_local": "2026-12-14T15:42:32.138909-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 544,
-      "visitors": 1601,
+      "subscribers": 545,
+      "visitors": 1616,
       "favorites": 94
     }
   },
   "indirect": {
-    "collected_at": "2026-12-14T11:35:28.472029Z",
-    "collected_at_local": "2026-12-14T08:05:28.472029-03:30",
+    "collected_at": "2026-12-14T19:12:32.138909Z",
+    "collected_at_local": "2026-12-14T15:42:32.138909-03:30",
     "listing_count": 6,
     "totals": {
-      "subscribers": 415,
-      "visitors": 181,
+      "subscribers": 418,
+      "visitors": 182,
       "favorites": 1
     },
     "coverage": "partial",
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-14T11:35:28.472029Z",
-        "confirmed_at": "2026-12-14T11:35:28.599859Z"
+        "first_check": "2026-12-14T19:12:32.138909Z",
+        "confirmed_at": "2026-12-14T19:12:32.336809Z"
       }
     }
   },
@@ -36,8 +36,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 959,
-      "visitors": 1782,
+      "subscribers": 963,
+      "visitors": 1798,
       "favorites": 95
     },
     "unique_people": null,
@@ -48,7 +48,7 @@
     {
       "id": "3818579618",
       "name": "BRP",
-      "direct_subscribers": 76,
+      "direct_subscribers": 77,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -61,7 +61,7 @@
         "3833235363",
         "3839315696"
       ],
-      "indirect_subscribers": 63
+      "indirect_subscribers": 64
     },
     {
       "id": "3843587482",
@@ -82,7 +82,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 363
+      "indirect_subscribers": 365
     },
     {
       "id": "3842661346",
@@ -93,7 +93,7 @@
         "3833235363",
         "3839315696"
       ],
-      "indirect_subscribers": 63
+      "indirect_subscribers": 64
     },
     {
       "id": "3845419659",
@@ -114,7 +114,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 399
+      "indirect_subscribers": 402
     },
     {
       "id": "3850086943",
@@ -145,7 +145,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 57
+      "indirect_subscribers": 58
     },
     {
       "id": "3843872999",
@@ -172,27 +172,27 @@
       "confirmed_pack_ids": [
         "3832533759"
       ],
-      "indirect_subscribers": 57
+      "indirect_subscribers": 58
     }
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-14T11:37:15.816636Z",
-    "collected_at_local": "2026-12-14T08:07:15.816636-03:30",
-    "fresh_until": "2026-12-14T15:37:15.816636Z",
-    "collection_run_id": "49277018320",
+    "collected_at": "2026-12-14T19:14:22.948244Z",
+    "collected_at_local": "2026-12-14T15:44:22.948244-03:30",
+    "fresh_until": "2026-12-14T23:14:22.948244Z",
+    "collection_run_id": "49369623952",
     "metrics": {
       "direct": 29,
       "indirect": 8,
       "either": 37,
       "both": 0,
-      "matched_in_this_collection": 20,
-      "last_known_only": 17,
-      "online_confirmed": 7,
-      "population": 12,
-      "population_reporting_servers": 20,
-      "capacity": 758,
-      "capacity_reporting_servers": 20,
+      "matched_in_this_collection": 22,
+      "last_known_only": 15,
+      "online_confirmed": 6,
+      "population": 19,
+      "population_reporting_servers": 22,
+      "capacity": 773,
+      "capacity_reporting_servers": 22,
       "countries": {
         "Unknown": 23,
         "United Kingdom": 1,
