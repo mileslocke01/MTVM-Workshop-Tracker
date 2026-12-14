@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "49238637145",
-  "collection_slot": "2026-12-14T06:00:00Z",
-  "collection_trigger": "schedule",
+  "collection_run_id": "49277018320",
+  "collection_slot": "2026-12-14T09:00:00Z",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-14T09:50:31.916239Z",
+  "fresh_until": "2026-12-14T13:35:28.472029Z",
   "direct": {
-    "collected_at": "2026-12-14T07:50:31.916239Z",
-    "collected_at_local": "2026-12-14T04:20:31.916239-03:30",
+    "collected_at": "2026-12-14T11:35:28.472029Z",
+    "collected_at_local": "2026-12-14T08:05:28.472029-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 550,
-      "visitors": 1595,
+      "subscribers": 544,
+      "visitors": 1601,
       "favorites": 94
     }
   },
   "indirect": {
-    "collected_at": "2026-12-14T07:50:31.916239Z",
-    "collected_at_local": "2026-12-14T04:20:31.916239-03:30",
+    "collected_at": "2026-12-14T11:35:28.472029Z",
+    "collected_at_local": "2026-12-14T08:05:28.472029-03:30",
     "listing_count": 6,
     "totals": {
-      "subscribers": 414,
+      "subscribers": 415,
       "visitors": 181,
       "favorites": 1
     },
@@ -27,8 +27,8 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-14T07:50:31.916239Z",
-        "confirmed_at": "2026-12-14T07:50:32.222279Z"
+        "first_check": "2026-12-14T11:35:28.472029Z",
+        "confirmed_at": "2026-12-14T11:35:28.599859Z"
       }
     }
   },
@@ -36,8 +36,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 964,
-      "visitors": 1776,
+      "subscribers": 959,
+      "visitors": 1782,
       "favorites": 95
     },
     "unique_people": null,
@@ -55,7 +55,7 @@
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 63,
+      "direct_subscribers": 62,
       "confirmed_pack_ids": [
         "3832533759",
         "3833235363",
@@ -82,12 +82,12 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 362
+      "indirect_subscribers": 363
     },
     {
       "id": "3842661346",
       "name": "MTVM308",
-      "direct_subscribers": 56,
+      "direct_subscribers": 55,
       "confirmed_pack_ids": [
         "3832533759",
         "3833235363",
@@ -98,7 +98,7 @@
     {
       "id": "3845419659",
       "name": "MTVM300WM",
-      "direct_subscribers": 30,
+      "direct_subscribers": 29,
       "confirmed_pack_ids": [
         "3839315696"
       ],
@@ -114,7 +114,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 398
+      "indirect_subscribers": 399
     },
     {
       "id": "3850086943",
@@ -126,7 +126,14 @@
     {
       "id": "3847135921",
       "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 23,
+      "direct_subscribers": 22,
+      "confirmed_pack_ids": [],
+      "indirect_subscribers": 0
+    },
+    {
+      "id": "3848417110",
+      "name": "MTVM - 7.82 Warbird",
+      "direct_subscribers": 29,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -141,13 +148,6 @@
       "indirect_subscribers": 57
     },
     {
-      "id": "3848417110",
-      "name": "MTVM - 7.82 Warbird",
-      "direct_subscribers": 30,
-      "confirmed_pack_ids": [],
-      "indirect_subscribers": 0
-    },
-    {
       "id": "3843872999",
       "name": "MTVM300PRC",
       "direct_subscribers": 43,
@@ -159,7 +159,7 @@
     {
       "id": "3845419090",
       "name": "MTVM3006",
-      "direct_subscribers": 18,
+      "direct_subscribers": 17,
       "confirmed_pack_ids": [
         "3839315696"
       ],
@@ -177,10 +177,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-14T07:52:17.267201Z",
-    "collected_at_local": "2026-12-14T04:22:17.267201-03:30",
-    "fresh_until": "2026-12-14T11:52:17.267201Z",
-    "collection_run_id": "49238637145",
+    "collected_at": "2026-12-14T11:37:15.816636Z",
+    "collected_at_local": "2026-12-14T08:07:15.816636-03:30",
+    "fresh_until": "2026-12-14T15:37:15.816636Z",
+    "collection_run_id": "49277018320",
     "metrics": {
       "direct": 29,
       "indirect": 8,
@@ -189,7 +189,7 @@
       "matched_in_this_collection": 20,
       "last_known_only": 17,
       "online_confirmed": 7,
-      "population": 10,
+      "population": 12,
       "population_reporting_servers": 20,
       "capacity": 758,
       "capacity_reporting_servers": 20,
