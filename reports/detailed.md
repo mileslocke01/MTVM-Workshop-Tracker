@@ -3,93 +3,93 @@
 > **Partial coverage** - Steam could not provide counts for 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
 
-**Collected Dec 13, 2026 08:12:21 PM NST** · Steam Workshop API · Run `49180324369`
+**Collected Dec 14, 2026 04:20:31 AM NST** · Steam Workshop API · Run `49238637145`
 
-Treat direct/repack snapshot as stale after **Dec 13, 2026 10:12:21 PM NST** (UTC `2026-12-14T01:42:21.433090Z`).
+Treat direct/repack snapshot as stale after **Dec 14, 2026 06:20:31 AM NST** (UTC `2026-12-14T09:50:31.916239Z`).
 **Pipeline status** · `fresh_all` — Fresh direct, repack, and server snapshots
 
 
 ## 1. Overview
 
-![Subscription, visitor, favorite, conversion and tracked mod cards](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/44dc5a624f3b1930b27261ba5b9485b895370413/reports/overview.svg)
+![Subscription, visitor, favorite, conversion and tracked mod cards](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/overview.svg)
 
 | Metric | Current | vs Previous | Scope |
 |---|---:|---:|---|
-| Direct subscriptions | 552 | +1 | 14 original listings |
-| Unique item visitors | 1,589 | +8 | Sum across items (people may overlap) |
-| Favorites | 93 | −1 | Sum across items |
-| Conversion ratio | 34.7% | −0.2 pp | Subscriptions ÷ cumulative visitors |
-| Confirmed repack subscriptions | 414 | −2 | 6 verified third-party packs |
-| Combined subscriptions | 966 | −1 | 20 deduplicated IDs |
+| Direct subscriptions | 550 | −2 | 14 original listings |
+| Unique item visitors | 1,595 | +6 | Sum across items (people may overlap) |
+| Favorites | 94 | +1 | Sum across items |
+| Conversion ratio | 34.5% | −0.2 pp | Subscriptions ÷ cumulative visitors |
+| Confirmed repack subscriptions | 414 | 0 | 6 verified third-party packs |
+| Combined subscriptions | 964 | −2 | 20 deduplicated IDs |
 
 ## 2. Original mod statistics
 
-Sorted by cumulative unique item visitors descending. Deltas compare against Dec 13, 2026 03:35:02 PM NST. Ratios below `30` visitors are flagged as small samples.
+Sorted by cumulative unique item visitors descending. Deltas compare against Dec 13, 2026 08:12:21 PM NST. Ratios below `30` visitors are flagged as small samples.
 
 | Mod | Visitors | Subscribers | Favorites | Conversion |
 |---|---:|---:|---:|---:|
-| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 232 | 76 (−1) | 9 (−1) | 32.8% |
-| [Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 167 | 63 | 7 | 37.7% |
-| [338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 161 (+1) | 56 | 14 | 34.8% |
+| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 232 | 76 | 9 | 32.8% |
+| [Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 168 (+1) | 63 | 7 | 37.5% |
+| [338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 161 | 56 | 14 | 34.8% |
 | [408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 144 | 38 | 8 | 26.4% |
-| [308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 122 (+2) | 56 (+1) | 7 | 45.9% |
-| [300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 120 | 31 | 6 | 25.8% |
-| [50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 115 (+3) | 42 | 3 | 36.5% |
-| [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 100 | 15 | 5 | 15.0% |
-| [ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 90 (+1) | 23 | 7 | 25.6% |
-| [Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 83 | 49 | 6 | 59.0% |
-| [7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 83 (+1) | 30 (+1) | 8 | 36.1% |
-| [300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 76 | 44 | 6 | 57.9% |
+| [308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 126 (+4) | 56 | 8 (+1) | 44.4% |
+| [300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 120 | 30 (−1) | 6 | 25.0% |
+| [50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 115 | 42 | 3 | 36.5% |
+| [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 101 (+1) | 16 (+1) | 5 | 15.8% |
+| [ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 90 | 23 | 7 | 25.6% |
+| [Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 83 | 48 (−1) | 6 | 57.8% |
+| [7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 83 | 30 | 8 | 36.1% |
+| [300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 76 | 43 (−1) | 6 | 56.6% |
 | [3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 71 | 18 | 5 | 25.4% |
 | [Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) · <30 visitors | 25 | 11 | 2 | 44.0% |
-| **Combined · 14 mods** | **1,589 (+8)** | **552 (+1)** | **93 (−1)** | **34.7%** |
+| **Combined · 14 mods** | **1,595 (+6)** | **550 (−2)** | **94 (+1)** | **34.5%** |
 
 ## 3. Conversion bands
 
-![Horizontal ratio chart using conversion bands](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/44dc5a624f3b1930b27261ba5b9485b895370413/reports/conversion.svg)
+![Horizontal ratio chart using conversion bands](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/conversion.svg)
 
 Bands classify current subscriptions ÷ cumulative unique item visitors (`Green ≥ 40%`, `Blue 30–39.9%`, `Yellow 25–29.9%`, `Red < 25%`).
 
 | Band | Range | Mods | Sample note |
 |---|---|---|---|
-| **Green** | ≥ 40% | 308 (45.9%), Ammo (59.0%), 300PRC (57.9%), Bevs (44.0% · <30v) | 1 small sample (<30v) |
-| **Blue** | 30–39.9% | BRP (32.8%), Attachments (37.7%), 338 (34.8%), 50 (36.5%), 7.82 Warbird (36.1%) | All ≥30 visitors |
-| **Yellow** | 25–29.9% | 408 (26.4%), 300WM (25.8%), ULR Scopes (25.6%), 3006 (25.4%) | All ≥30 visitors |
-| **Red** | < 25% | Scaled Ragdolls (15.0%) | All ≥30 visitors |
+| **Green** | ≥ 40% | 308 (44.4%), Ammo (57.8%), 300PRC (56.6%), Bevs (44.0% · <30v) | 1 small sample (<30v) |
+| **Blue** | 30–39.9% | BRP (32.8%), Attachments (37.5%), 338 (34.8%), 50 (36.5%), 7.82 Warbird (36.1%) | All ≥30 visitors |
+| **Yellow** | 25–29.9% | 408 (26.4%), 300WM (25.0%), ULR Scopes (25.6%), 3006 (25.4%) | All ≥30 visitors |
+| **Red** | < 25% | Scaled Ragdolls (15.8%) | All ≥30 visitors |
 
 ## 4. Historical tracker growth
 
-![Combined subscriptions, visitors, favorites and individual subscriber history](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/44dc5a624f3b1930b27261ba5b9485b895370413/reports/growth.svg)
+![Combined subscriptions, visitors, favorites and individual subscriber history](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
-Comparison baseline for delivery gating: `nearest_earlier (2026-12-13T12:55:45.855682Z, ~10.8h)`. Tracker windows preserve the **Nov 27, 2026** automated baseline separately from the **Nov 23, 2026** author-supplied baseline.
+Comparison baseline for delivery gating: `verified_12h (2026-12-13T19:05:02.925288Z)`. Tracker windows preserve the **Nov 27, 2026** automated baseline separately from the **Nov 23, 2026** author-supplied baseline.
 
 | Window | Reference in Newfoundland | Net growth | Existing mods | Opening counts from new mods | Later growth of new mods |
 |---|---|---|---|---|---|
-| Previous collection | Dec 13, 2026 03:35 PM NST | +1 / +8 / −1 | +1 / +8 / −1 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Previous collection | Dec 13, 2026 08:12 PM NST | −2 / +6 / +1 | −2 / +6 / +1 | 0 / 0 / 0 | 0 / 0 / 0 |
 | Last 24 hours | Insufficient history | — | — | — | — |
-| Last 7 days | Dec 06, 2026 06:59 PM NST | +116 / +193 / +10 | +116 / +193 / +10 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Last 7 days | Insufficient history | — | — | — | — |
 | Last 30 days | Insufficient history | — | — | — | — |
-| Since first tracker snapshot | Nov 27, 2026 10:31 AM NST | +279 / +745 / +53 | +211 / +472 / +33 | +5 / +8 / +2 | +63 / +265 / +18 |
+| Since first tracker snapshot | Nov 27, 2026 10:31 AM NST | +277 / +751 / +54 | +208 / +477 / +34 | +5 / +8 / +2 | +64 / +266 / +18 |
 
 <details>
 <summary>Individual mod comparisons by tracker window</summary>
 
 | Mod | Previous | 24h | 7d | 30d | Since first tracker snapshot (Nov 27) |
 |---|---|---|---|---|---|
-| BRP | −1 / 0 / −1 | — | +8 / +11 / +1 | — | +21 / +33 / +4 |
-| Attachments | 0 / 0 / 0 | — | +9 / +24 / +1 | — | +19 / +48 / +1 |
-| 338 | 0 / +1 / 0 | — | +8 / +12 / 0 | — | +30 / +90 / +8 |
-| 408 | 0 / 0 / 0 | — | +5 / +4 / 0 | — | +14 / +25 / 0 |
-| 308 | +1 / +2 / 0 | — | +8 / +19 / +1 | — | +20 / +37 / +3 |
-| 300WM | 0 / 0 / 0 | — | +10 / +8 / +1 | — | +24 / +86 / +5 |
-| 50 | 0 / +3 / 0 | — | +6 / +5 / 0 | — | +20 / +36 / +1 |
-| Scaled Ragdolls | 0 / 0 / 0 | — | +7 / +37 / +1 | — | New |
-| ULR Scopes | 0 / +1 / 0 | — | +6 / +22 / +1 | — | New |
-| Ammo | 0 / 0 / 0 | — | +16 / +9 / +1 | — | +24 / +27 / +3 |
-| 7.82 Warbird | +1 / +1 / 0 | — | +14 / +20 / +1 | — | New |
-| 300PRC | 0 / 0 / 0 | — | +9 / +10 / +1 | — | +21 / +27 / +3 |
-| 3006 | 0 / 0 / 0 | — | +6 / +10 / +1 | — | +12 / +46 / +4 |
-| Bevs | 0 / 0 / 0 | — | +4 / +2 / 0 | — | +6 / +17 / +1 |
+| BRP | 0 / 0 / 0 | — | — | — | +21 / +33 / +4 |
+| Attachments | 0 / +1 / 0 | — | — | — | +19 / +49 / +1 |
+| 338 | 0 / 0 / 0 | — | — | — | +30 / +90 / +8 |
+| 408 | 0 / 0 / 0 | — | — | — | +14 / +25 / 0 |
+| 308 | 0 / +4 / +1 | — | — | — | +20 / +41 / +4 |
+| 300WM | −1 / 0 / 0 | — | — | — | +23 / +86 / +5 |
+| 50 | 0 / 0 / 0 | — | — | — | +20 / +36 / +1 |
+| Scaled Ragdolls | +1 / +1 / 0 | — | — | — | New |
+| ULR Scopes | 0 / 0 / 0 | — | — | — | New |
+| Ammo | −1 / 0 / 0 | — | — | — | +23 / +27 / +3 |
+| 7.82 Warbird | 0 / 0 / 0 | — | — | — | New |
+| 300PRC | −1 / 0 / 0 | — | — | — | +20 / +27 / +3 |
+| 3006 | 0 / 0 / 0 | — | — | — | +12 / +46 / +4 |
+| Bevs | 0 / 0 / 0 | — | — | — | +6 / +17 / +1 |
 
 </details>
 
@@ -97,17 +97,17 @@ Comparison baseline for delivery gating: `nearest_earlier (2026-12-13T12:55:45.8
 
 ### Growth since Nov 23, 2026 morning
 
-Baseline supplied by the author. The latest column uses the Dec 13, 2026 08:12:21 PM NST tracker snapshot.
+Baseline supplied by the author. The latest column uses the Dec 14, 2026 04:20:31 AM NST tracker snapshot.
 
 | Metric | Reported baseline | Latest | Net change | Growth |
 |---|---:|---:|---:|---:|
-| Subscriptions | 128 | 552 | +424 | +331.2% |
-| Item visitors | 529 | 1,589 | +1,060 | +200.4% |
-| Favorites | 28 | 93 | +65 | +232.1% |
+| Subscriptions | 128 | 550 | +422 | +329.7% |
+| Item visitors | 529 | 1,595 | +1,066 | +201.5% |
+| Favorites | 28 | 94 | +66 | +235.7% |
 | Published mods | 8 | 14 | +6 | +75.0% |
-| Conversion | 24.2% | 34.7% | +10.5 pp | — |
+| Conversion | 24.2% | 34.5% | +10.3 pp | — |
 
-Subscriber growth came from **+296 on existing mods (69.8%)** and **+128 on new releases (30.2%)**.
+Subscriber growth came from **+294 on existing mods (69.7%)** and **+128 on new releases (30.3%)**.
 
 <details>
 <summary>Reported observations and individual subscriber growth</summary>
@@ -128,13 +128,13 @@ Subscriber growth came from **+296 on existing mods (69.8%)** and **+128 on new 
 | 338 | 5 | 56 | +51 |
 | 408 | 12 | 38 | +26 |
 | 308 | 16 | 56 | +40 |
-| 300WM | Unreleased | 31 | +31 |
+| 300WM | Unreleased | 30 | +30 |
 | 50 | 11 | 42 | +31 |
-| Scaled Ragdolls | Unreleased | 15 | +15 |
+| Scaled Ragdolls | Unreleased | 16 | +16 |
 | ULR Scopes | Unreleased | 23 | +23 |
-| Ammo | 5 | 49 | +44 |
+| Ammo | 5 | 48 | +43 |
 | 7.82 Warbird | Unreleased | 30 | +30 |
-| 300PRC | 7 | 44 | +37 |
+| 300PRC | 7 | 43 | +36 |
 | 3006 | Unreleased | 18 | +18 |
 | Bevs | Unreleased | 11 | +11 |
 
@@ -142,13 +142,13 @@ Subscriber growth came from **+296 on existing mods (69.8%)** and **+128 on new 
 
 ## 6. Confirmed repacks
 
-**Confirmed repacks retrieved** · Dec 13, 2026 08:12:21 PM NST · **414 pack subscriptions** across **6 verified packs** (strictly separated from direct subscriptions and unverified candidates).
+**Confirmed repacks retrieved** · Dec 14, 2026 04:20:31 AM NST · **414 pack subscriptions** across **6 verified packs** (strictly separated from direct subscriptions and unverified candidates).
 
 | Workshop pack | MTVM mods covered | Subscribers | Visitors | Favorites |
 |---|---|---:|---:|---:|
 | [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | 50, 408 | 295 | 109 | 0 |
-| [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | 50, 408, 308, Attachments, Ammo, Bevs | 58 | 35 | 1 |
-| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | 50 | 45 | 2 | 0 |
+| [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | 50, 408, 308, Attachments, Ammo, Bevs | 57 | 36 | 1 |
+| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | 50 | 46 | 3 | 0 |
 | [COB_WeaponPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3843754734) | 408 | 10 | 23 | 0 |
 | [YNS_Nasdara_v2](https://steamcommunity.com/sharedfiles/filedetails/?id=3833235363) | 308, Attachments | 6 | 9 | 0 |
 | [CipherZ Server Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3839315696) | 50, 408, 308, Attachments, Ammo, 338, 300PRC, 3006, 300WM | 0 | 1 | 0 |
@@ -157,17 +157,17 @@ Subscriber growth came from **+296 on existing mods (69.8%)** and **+128 on new 
 
 ## 7. Server adoption (independently timestamped)
 
-**Server snapshot collected** · Dec 13, 2026 08:12:27 PM NST · **Fresh until** Dec 14, 2026 12:12:27 AM NST · Status: **Fresh (<4h)**
+**Server snapshot collected** · Dec 14, 2026 04:22:17 AM NST · **Fresh until** Dec 14, 2026 08:22:17 AM NST · Status: **Fresh (<4h)**
 
-![Server adoption](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/44dc5a624f3b1930b27261ba5b9485b895370413/reports/server_adoption.svg)
+![Server adoption](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/server_adoption.svg)
 
 | Direct servers | Indirect (repack) servers | Either | Both | Online confirmed | Players | Capacity |
 |---:|---:|---:|---:|---:|---:|---:|
-| 29 | 8 | 37 | 0 | 0 | 5 | 443 |
+| 29 | 8 | 37 | 0 | 7 | 10 | 758 |
 
 ## 8. Collection adoption (Tracker D)
 
-**Collections retrieved** · Dec 13, 2026 08:12:22 PM NST · Provider status: `ok` (tracked separately from repacks and subscription totals).
+**Collections retrieved** · Dec 14, 2026 04:20:32 AM NST · Provider status: `ok` (tracked separately from repacks and subscription totals).
 
 | Collection | Status / Source | Items | Matched MTVM mods |
 |---|---|---:|---|
@@ -177,6 +177,7 @@ Subscriber growth came from **+296 on existing mods (69.8%)** and **+128 on new 
 
 | Mod | Event | Newfoundland date and time | Evidence |
 |---|---|---|---|
+| ULR Scopes | Steam update · Workshop timestamp changed | Dec 13, 2026 11:56 PM NST | Steam timestamp |
 | 50 | Steam update · Workshop timestamp changed | Dec 13, 2026 05:33 PM NST | Steam timestamp |
 | 408 | Steam update · Workshop timestamp changed | Dec 06, 2026 05:55 PM NST | Steam timestamp |
 | 50 | Steam update · Workshop timestamp changed | Dec 06, 2026 05:53 PM NST | Steam timestamp |
@@ -208,6 +209,7 @@ Subscriber growth came from **+296 on existing mods (69.8%)** and **+128 on new 
 
 | Mod and update | Pre-update snapshot | Since baseline | 24h | 48h | 72h | 7d | 30d |
 |---|---|---|---|---|---|---|---|
+| ULR Scopes · Workshop timestamp changed | Dec 13, 2026 08:12:21 PM NST | 0 / 0 / 0 | — | — | — | — | — |
 | 50 · Workshop timestamp changed | Dec 13, 2026 03:35:02 PM NST | 0 / +3 / 0 | — | — | — | — | — |
 | 408 · Workshop timestamp changed | Dec 06, 2026 05:23:26 PM NST | +5 / +4 / 0 | — | — | +2 / +1 / 0 (+102.9 min late) | — | — |
 | 50 · Workshop timestamp changed | Dec 06, 2026 05:23:26 PM NST | +6 / +5 / 0 | — | — | +2 / +1 / 0 (+105.2 min late) | — | — |
@@ -217,7 +219,7 @@ Subscriber growth came from **+296 on existing mods (69.8%)** and **+128 on new 
 | 50 · Workshop timestamp changed | Dec 02, 2026 03:10:43 PM NST | +5 / +16 / +1 | — | −2 / +7 / 0 (+51.2 min late) | −3 / +7 / 0 (+3.2 min late) | — | — |
 | 408 · Workshop timestamp changed | Nov 28, 2026 01:25:07 AM NST | +14 / +21 / 0 | — | — | — | — | — |
 | BRP · v1.30.5 → v1.30.6 | Nov 27, 2026 08:54:43 PM NST | +21 / +31 / +4 | — | +2 / +7 / +2 (+67.8 min late) | — | — | — |
-| 300WM · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +24 / +86 / +5 | — | — | — | — | — |
+| 300WM · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +23 / +86 / +5 | — | — | — | — | — |
 | 3006 · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +12 / +46 / +4 | — | — | — | — | — |
 | 408 · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +14 / +25 / 0 | — | — | — | — | — |
 | 50 · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +20 / +36 / +1 | — | — | — | — | — |
@@ -318,36 +320,36 @@ Subscriber growth came from **+296 on existing mods (69.8%)** and **+128 on new 
 
 ## 10. Milestones
 
-![Progress bars for subscriber milestones](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/44dc5a624f3b1930b27261ba5b9485b895370413/reports/milestones.svg)
+![Progress bars for subscriber milestones](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/milestones.svg)
 
 - Closest to **100** individual subscribers: **BRP** at **76** (24 to go).
 - Next direct portfolio target: **1,000 direct** subscriptions.
-  - Portfolio **300**: 552 / 300 (184.0%) · First observed Nov 29, 2026 04:27 AM NST
-  - Portfolio **500**: 552 / 500 (110.4%) · First observed Dec 10, 2026 07:41 AM NST
-  - Portfolio **1,000**: 552 / 1,000 (55.2%) · 448 to go
+  - Portfolio **300**: 550 / 300 (183.3%) · First observed Nov 29, 2026 04:27 AM NST
+  - Portfolio **500**: 550 / 500 (110.0%) · First observed Dec 10, 2026 07:41 AM NST
+  - Portfolio **1,000**: 550 / 1,000 (55.0%) · 450 to go
 
 ## 11. Performance highlights
 
-- **Biggest subscriber gains** · 308 +1, 7.82 Warbird +1.
-- **Biggest visitor gains** · 50 +3, 308 +2, 338 +1, ULR Scopes +1, 7.82 Warbird +1.
-- **Subscriber losses** · BRP −1.
-- **New all-time subscriber peaks** · 308 56, 7.82 Warbird 30.
-- **Highest ratios on 30+ visitors** · Ammo 59.0%, 300PRC 57.9%, 308 45.9%.
-- **Below 25% on 30+ visitors** · Scaled Ragdolls 15.0%.
+- **Biggest subscriber gains** · Scaled Ragdolls +1.
+- **Biggest visitor gains** · 308 +4, Attachments +1, Scaled Ragdolls +1.
+- **Subscriber losses** · Ammo −1, 300PRC −1, 300WM −1.
+- **New all-time subscriber peaks** · Scaled Ragdolls 16.
+- **Highest ratios on 30+ visitors** · Ammo 57.8%, 300PRC 56.6%, 308 44.4%.
+- **Below 25% on 30+ visitors** · Scaled Ragdolls 15.8%.
 - **Small samples (<30 visitors)** · Bevs 25 visitors.
 
 ## 12. Coverage & verification status
 
 - **Identity & scope verified**: SteamID64 `76561198255759143`, DayZ AppID `221100`, unique IDs (`14` direct + `6` repacks), row sums verified (`True`).
-- **Run classification**: `fresh_all` (`workflow=in_progress`, `dataset=fresh_all`). Detail: Run 49180324369 was generating this report. Its final conclusion was pending at render time.
-- **Delivery rule evaluation**: mode=`full_report`, send=`True`, reason=`manual_dispatch_always_reports`, baseline=`nearest_earlier (2026-12-13T12:55:45.855682Z, ~10.8h)`.
+- **Run classification**: `fresh_all` (`workflow=in_progress`, `dataset=fresh_all`). Detail: Run 49238637145 was generating this report. Its final conclusion was pending at render time.
+- **Delivery rule evaluation**: mode=`scheduled`, send=`False`, reason=`outside_scheduled_window`, baseline=`verified_12h (2026-12-13T19:05:02.925288Z)`.
 - **Candidate queue (`repack_candidates.json`) provider**: `ok` (7 candidates, excluded from totals).
 - **Collection tracker (`collections.json`) provider**: `ok` (1 tracked collections, excluded from totals).
 
 ## 13. Pinned snapshot & report links
 
-- [Full Growth Report (`reports/growth_details.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/44dc5a624f3b1930b27261ba5b9485b895370413/reports/growth_details.md)
-- [Combined Portfolio (`reports/combined.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/44dc5a624f3b1930b27261ba5b9485b895370413/reports/combined.md)
-- [Confirmed Repacks (`reports/repacks.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/44dc5a624f3b1930b27261ba5b9485b895370413/reports/repacks.md)
-- [Server Adoption (`reports/servers.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/44dc5a624f3b1930b27261ba5b9485b895370413/reports/servers.md)
-- Commit-pinned charts (`44dc5a624f3b`): [overview.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/44dc5a624f3b1930b27261ba5b9485b895370413/reports/overview.svg) · [conversion.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/44dc5a624f3b1930b27261ba5b9485b895370413/reports/conversion.svg) · [growth.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/44dc5a624f3b1930b27261ba5b9485b895370413/reports/growth.svg) · [milestones.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/44dc5a624f3b1930b27261ba5b9485b895370413/reports/milestones.svg)
+- [Full Growth Report (`reports/growth_details.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md)
+- [Combined Portfolio (`reports/combined.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/combined.md)
+- [Confirmed Repacks (`reports/repacks.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/repacks.md)
+- [Server Adoption (`reports/servers.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/servers.md)
+- Commit-pinned charts (`main`): [overview.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/overview.svg) · [conversion.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/conversion.svg) · [growth.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg) · [milestones.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/milestones.svg)
