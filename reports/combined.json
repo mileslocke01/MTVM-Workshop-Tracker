@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "49369623952",
-  "collection_slot": "2026-12-14T18:00:00Z",
+  "collection_run_id": "49425317988",
+  "collection_slot": "2026-12-15T00:00:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-14T21:12:32.138909Z",
+  "fresh_until": "2026-12-15T02:03:09.193399Z",
   "direct": {
-    "collected_at": "2026-12-14T19:12:32.138909Z",
-    "collected_at_local": "2026-12-14T15:42:32.138909-03:30",
+    "collected_at": "2026-12-15T00:03:09.193399Z",
+    "collected_at_local": "2026-12-14T20:33:09.193399-03:30",
     "listing_count": 14,
     "totals": {
-      "subscribers": 545,
-      "visitors": 1616,
-      "favorites": 94
+      "subscribers": 544,
+      "visitors": 1620,
+      "favorites": 95
     }
   },
   "indirect": {
-    "collected_at": "2026-12-14T19:12:32.138909Z",
-    "collected_at_local": "2026-12-14T15:42:32.138909-03:30",
+    "collected_at": "2026-12-15T00:03:09.193399Z",
+    "collected_at_local": "2026-12-14T20:33:09.193399-03:30",
     "listing_count": 6,
     "totals": {
-      "subscribers": 418,
+      "subscribers": 420,
       "visitors": 182,
       "favorites": 1
     },
@@ -27,8 +27,8 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-14T19:12:32.138909Z",
-        "confirmed_at": "2026-12-14T19:12:32.336809Z"
+        "first_check": "2026-12-15T00:03:09.193399Z",
+        "confirmed_at": "2026-12-15T00:03:09.503433Z"
       }
     }
   },
@@ -36,9 +36,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 963,
-      "visitors": 1798,
-      "favorites": 95
+      "subscribers": 964,
+      "visitors": 1802,
+      "favorites": 96
     },
     "unique_people": null,
     "server_installations": null,
@@ -82,7 +82,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 365
+      "indirect_subscribers": 366
     },
     {
       "id": "3842661346",
@@ -114,7 +114,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 402
+      "indirect_subscribers": 404
     },
     {
       "id": "3850086943",
@@ -133,7 +133,7 @@
     {
       "id": "3848417110",
       "name": "MTVM - 7.82 Warbird",
-      "direct_subscribers": 29,
+      "direct_subscribers": 28,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -176,7 +176,7 @@
     }
   ],
   "server_adoption": {
-    "status": "partial",
+    "status": "stale",
     "collected_at": "2026-12-14T19:14:22.948244Z",
     "collected_at_local": "2026-12-14T15:44:22.948244-03:30",
     "fresh_until": "2026-12-14T23:14:22.948244Z",
