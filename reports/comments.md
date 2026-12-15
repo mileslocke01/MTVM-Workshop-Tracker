@@ -1,6 +1,6 @@
 # Public Workshop comments
 
-2026-12-15T06:36:56.603002Z
+2026-12-15T10:35:19.605002Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
@@ -80,6 +80,5 @@ Developer replies require a verified creator identifier and an explicit parent c
 - 3847135921: No verified public thread
 - 3843276988: No verified public thread
 - 3843872999: No verified public thread
-- 3845419090: HTTP Error 429: Too Many Requests
-- 3846225397: Public scan budget exhausted
-- 3842888540: Public scan budget exhausted
+- 3845419090: No verified public thread
+- 3842888540: HTTP Error 429: Too Many Requests
