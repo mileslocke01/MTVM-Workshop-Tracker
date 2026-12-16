@@ -1,22 +1,22 @@
 {
-  "collection_run_id": "49703684670",
-  "collection_slot": "2026-12-16T00:00:00Z",
+  "collection_run_id": "49710211204",
+  "collection_slot": "2026-12-16T03:00:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-16T04:41:31.908347Z",
+  "fresh_until": "2026-12-16T05:28:04.900946Z",
   "direct": {
-    "collected_at": "2026-12-16T02:41:31.908347Z",
-    "collected_at_local": "2026-12-15T23:11:31.908347-03:30",
-    "listing_count": 14,
+    "collected_at": "2026-12-16T03:28:04.900946Z",
+    "collected_at_local": "2026-12-15T23:58:04.900946-03:30",
+    "listing_count": 15,
     "totals": {
-      "subscribers": 548,
-      "visitors": 1649,
-      "favorites": 94
+      "subscribers": 549,
+      "visitors": 1650,
+      "favorites": 95
     }
   },
   "indirect": {
-    "collected_at": "2026-12-16T02:41:31.908347Z",
-    "collected_at_local": "2026-12-15T23:11:31.908347-03:30",
+    "collected_at": "2026-12-16T03:28:04.900946Z",
+    "collected_at_local": "2026-12-15T23:58:04.900946-03:30",
     "listing_count": 6,
     "totals": {
       "subscribers": 418,
@@ -27,18 +27,18 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-16T02:41:31.908347Z",
-        "confirmed_at": "2026-12-16T02:41:32.071982Z"
+        "first_check": "2026-12-16T03:28:04.900946Z",
+        "confirmed_at": "2026-12-16T03:28:05.194936Z"
       }
     }
   },
   "deduplicated_combined": {
     "deduplication_key": "workshop_listing_id",
-    "listing_count": 20,
+    "listing_count": 21,
     "totals": {
-      "subscribers": 966,
-      "visitors": 1834,
-      "favorites": 95
+      "subscribers": 967,
+      "visitors": 1835,
+      "favorites": 96
     },
     "unique_people": null,
     "server_installations": null,
@@ -173,26 +173,33 @@
         "3832533759"
       ],
       "indirect_subscribers": 57
+    },
+    {
+      "id": "3856996783",
+      "name": "MTVM - MRP",
+      "direct_subscribers": 1,
+      "confirmed_pack_ids": [],
+      "indirect_subscribers": 0
     }
   ],
   "server_adoption": {
-    "status": "stale",
-    "collected_at": "2026-12-15T21:22:27.074652Z",
-    "collected_at_local": "2026-12-15T17:52:27.074652-03:30",
-    "fresh_until": "2026-12-16T01:22:27.074652Z",
-    "collection_run_id": "49650228647",
+    "status": "partial",
+    "collected_at": "2026-12-16T03:29:43.946812Z",
+    "collected_at_local": "2026-12-15T23:59:43.946812-03:30",
+    "fresh_until": "2026-12-16T07:29:43.946812Z",
+    "collection_run_id": "49710211204",
     "metrics": {
       "direct": 30,
       "indirect": 8,
       "either": 38,
       "both": 0,
-      "matched_in_this_collection": 20,
-      "last_known_only": 18,
-      "online_confirmed": 8,
-      "population": 10,
-      "population_reporting_servers": 20,
-      "capacity": 768,
-      "capacity_reporting_servers": 20,
+      "matched_in_this_collection": 19,
+      "last_known_only": 19,
+      "online_confirmed": 7,
+      "population": 5,
+      "population_reporting_servers": 19,
+      "capacity": 704,
+      "capacity_reporting_servers": 19,
       "countries": {
         "Unknown": 23,
         "United Kingdom": 1,
