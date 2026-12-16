@@ -1,6 +1,6 @@
 # MTVM Workshop
 
-**Dec 16, 2026 12:47:55 AM NST** · [Run #152](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/runs/49717070250) · schedule · **Fresh** · Validated
+**Dec 16, 2026 12:47:55 AM NST** · [Run #152](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/runs/49717070250) · schedule · **STALE DATA WARNING** · Validated
 
 > **Partial coverage** - Steam could not provide counts for 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
@@ -34,7 +34,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/93cf908d5dbeeefd67a7fc82272741bf46d62e01/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
@@ -71,16 +71,16 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 - Direct · 549/500 · 109.8% · 0 remaining
 - Direct · 549/1000 · 54.9% · 451 remaining
 
-Workflow · in_progress at render time · Last completed #151 success
+Workflow · in_progress at render time · Last completed #153 success
 
 - Workshop expires Dec 16, 2026 02:47:55 AM NST
-- Server scan · Dec 15, 2026 11:59:43 PM NST · fresh
+- Server scan · Dec 15, 2026 11:59:43 PM NST · stale or unavailable
 - DayZMetrics · partial 3839315696: HTTP Error 404: Not Found
 - DayZ Beans · public_lookup_only
 - DZSA Launcher · partial
 - Candidates · ok · Dec 16, 2026 12:47:56 AM NST
 - Collections · ok · Dec 16, 2026 12:47:56 AM NST
-- Rankings · partial  · 0:49:15 · Tag Review trend page 1: Missing Workshop tag
-- Comments · partial  · 0:48:39 · 3818579618: No verified public thread
+- Rankings · partial stale · 9:11:49 · Tag Review trend page 1: Missing Workshop tag
+- Comments · partial stale · 9:11:13 · 3818579618: No verified public thread
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/93cf908d5dbeeefd67a7fc82272741bf46d62e01/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/93cf908d5dbeeefd67a7fc82272741bf46d62e01/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/93cf908d5dbeeefd67a7fc82272741bf46d62e01/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)
