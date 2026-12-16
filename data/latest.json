@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-16T03:28:04.900946Z",
-  "collected_at_local": "2026-12-15T23:58:04.900946-03:30",
+  "collected_at": "2026-12-16T04:17:55.819387Z",
+  "collected_at_local": "2026-12-16T00:47:55.819387-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
   "collection_slot": "2026-12-16T03:00:00Z",
-  "collection_trigger": "workflow_dispatch",
-  "collection_run_id": "49710211204",
+  "collection_trigger": "schedule",
+  "collection_run_id": "49717070250",
   "discovery": {
     "status": "ok",
     "listed_items": 15,
@@ -259,7 +259,7 @@
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-19T01:31:32Z",
-      "steam_updated_at": "2026-12-15T10:12:22Z",
+      "steam_updated_at": "2026-12-16T03:47:57Z",
       "changes": {
         "24h": null,
         "7d": {
@@ -286,12 +286,12 @@
         "Mod"
       ],
       "subscribers": 16,
-      "visitors": 104,
+      "visitors": 105,
       "favorites": 5,
-      "conversion_pct": 15.4,
+      "conversion_pct": 15.2,
       "subscriber_peak": 16,
       "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
       "is_new": false,
@@ -301,7 +301,7 @@
         "24h": null,
         "7d": {
           "subscribers": 6,
-          "visitors": 18,
+          "visitors": 19,
           "favorites": 1
         },
         "30d": null
@@ -544,15 +544,15 @@
         "Mod"
       ],
       "subscribers": 1,
-      "visitors": 1,
+      "visitors": 3,
       "favorites": 1,
-      "conversion_pct": 100.0,
+      "conversion_pct": 33.3,
       "subscriber_peak": 1,
-      "delta_subscribers": null,
-      "delta_visitors": null,
-      "delta_favorites": null,
+      "delta_subscribers": 0,
+      "delta_visitors": 2,
+      "delta_favorites": 0,
       "first_seen_at": "2026-12-16T03:28:04.900946Z",
-      "is_new": true,
+      "is_new": false,
       "published_at": "2026-12-16T03:17:41Z",
       "steam_updated_at": "2026-12-16T03:17:41Z",
       "changes": {
@@ -569,9 +569,9 @@
   ],
   "totals": {
     "subscribers": 549,
-    "visitors": 1650,
+    "visitors": 1653,
     "favorites": 95,
-    "conversion_pct": 33.3
+    "conversion_pct": 33.2
   },
   "goals": {
     "individual_target": 100,
@@ -582,20 +582,18 @@
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-16T02:41:31.908347Z",
-      "comparable_items": 14,
+      "reference_collected_at": "2026-12-16T03:28:04.900946Z",
+      "comparable_items": 15,
       "comparable_delta": {
+        "subscribers": 0,
+        "visitors": 3,
+        "favorites": 0
+      },
+      "new_item_ids": [],
+      "new_item_initial_counts": {
         "subscribers": 0,
         "visitors": 0,
         "favorites": 0
-      },
-      "new_item_ids": [
-        "3856996783"
-      ],
-      "new_item_initial_counts": {
-        "subscribers": 1,
-        "visitors": 1,
-        "favorites": 1
       },
       "new_item_change_since_first_seen": {
         "subscribers": 0,
@@ -603,9 +601,9 @@
         "favorites": 0
       },
       "total_delta": {
-        "subscribers": 1,
-        "visitors": 1,
-        "favorites": 1
+        "subscribers": 0,
+        "visitors": 3,
+        "favorites": 0
       }
     },
     "24h": null,
@@ -614,7 +612,7 @@
       "comparable_items": 14,
       "comparable_delta": {
         "subscribers": 79,
-        "visitors": 208,
+        "visitors": 209,
         "favorites": 11
       },
       "new_item_ids": [
@@ -627,12 +625,12 @@
       },
       "new_item_change_since_first_seen": {
         "subscribers": 0,
-        "visitors": 0,
+        "visitors": 2,
         "favorites": 0
       },
       "total_delta": {
         "subscribers": 80,
-        "visitors": 209,
+        "visitors": 212,
         "favorites": 12
       }
     },
@@ -710,8 +708,6 @@
       }
     }
   },
-  "new_items": [
-    "3856996783"
-  ],
+  "new_items": [],
   "renamed_items": []
 }
