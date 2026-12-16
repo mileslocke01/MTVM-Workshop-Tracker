@@ -2,29 +2,29 @@
 
 > **Partial coverage** - Steam could not provide counts for 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
-**Originals retrieved** · December 15, 2026 at 17:50:38 NST
+**Originals retrieved** · December 15, 2026 at 23:11:31 NST
 
-**Repacks retrieved** · December 15, 2026 at 17:50:38 NST
+**Repacks retrieved** · December 15, 2026 at 23:11:31 NST
 
-Treat this report as stale after December 15, 2026 at 19:50:38 NST.
+Treat this report as stale after December 16, 2026 at 01:11:31 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 14 | 549 | 1,644 | 94 |
-| Confirmed repacks | 6 | 417 | 185 | 1 |
-| All unique listings | 20 | 966 | 1,829 | 95 |
+| Original listings | 14 | 548 | 1,649 | 94 |
+| Confirmed repacks | 6 | 418 | 185 | 1 |
+| All unique listings | 20 | 966 | 1,834 | 95 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
 | Original mod | Direct subscriptions | Confirmed packs | Pack subscriptions |
 |---|---:|---:|---:|
-| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 76 | 0 | 0 |
+| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 75 | 0 | 0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 63 | 3 | 63 |
-| [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 55 | 1 | 0 |
-| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 37 | 4 | 364 |
+| [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 53 | 1 | 0 |
+| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 37 | 4 | 365 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 58 | 3 | 63 |
-| [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 28 | 1 | 0 |
-| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 43 | 4 | 401 |
+| [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 29 | 1 | 0 |
+| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 44 | 4 | 402 |
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 16 | 0 | 0 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 22 | 0 | 0 |
 | [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 30 | 0 | 0 |
@@ -39,6 +39,6 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 **38 servers with inventory evidence** · 30 direct · 8 indirect · 0 both · 8 confirmed online.
 
-**Server data** · partial · 2026-12-15T17:52:27.074652-03:30
+**Server data** · stale · 2026-12-15T17:52:27.074652-03:30
 
 [Server inventory, coverage and charts](servers.md)
