@@ -1,6 +1,6 @@
 # Public Workshop comments
 
-2026-12-17T03:05:05.726777Z
+2026-12-17T07:19:41.930037Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
@@ -73,14 +73,24 @@ Developer replies require a verified creator identifier and an explicit parent c
 - [2026-12-13T14:56:47Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english) · Billy Herrington · other
   > This is really solid, my only wish is that there was a version with some wood furniture. I have a thing for civilian firearms, and there aren&#x27;t that many mods that add them for dayz.
 
+## MTVM - MRP
+
+- [2026-12-16T17:33:51Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · KakTyc · feedback
+  > Thank you very much
+
+- [2026-12-16T14:31:19Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · mtvmiles · other, developer
+  > Yes you may, I have a few more models almost ready and will update soon. @​mtvmiles on Discord if you run into any issues.
+
+- [2026-12-16T12:33:44Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · KakTyc · other, possible unanswered
+  > Hello, can I use your mod in my mod pack?
+
 - 3818579618: No verified public thread
 - 3842684301: No verified public thread
 - 3845419659: No verified public thread
 - 3842230025: No verified public thread
 - 3847135921: No verified public thread
 - 3843276988: No verified public thread
-- 3843872999: HTTP Error 429: Too Many Requests
-- 3856996783: Public scan budget exhausted
-- 3845419090: Public scan budget exhausted
+- 3843872999: No verified public thread
+- 3845419090: HTTP Error 429: Too Many Requests
 - 3846225397: Public scan budget exhausted
 - 3842888540: Public scan budget exhausted
