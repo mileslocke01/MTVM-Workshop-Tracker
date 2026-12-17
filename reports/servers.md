@@ -2,15 +2,15 @@
 
 **Coverage** · Partial
 
-**Collected in Newfoundland** · 2026-12-16T23:33:48.107270-03:30
+**Collected in Newfoundland** · 2026-12-17T02:18:30.430022-03:30
 
-**Fresh until** · 2026-12-17T07:03:48.107270Z UTC
+**Fresh until** · 2026-12-17T09:48:30.430022Z UTC
 
 Counts cover servers with exact Workshop IDs in a public inventory. Last-known or offline matches can be included and are identified below. Provider coverage can be incomplete. Player totals describe advertised server population.
 
 | Direct | Indirect | Either | Both | Online verified | Players | Capacity |
 |---:|---:|---:|---:|---:|---:|---:|
-| 31 | 8 | 39 | 0 | 0 | 1 | 418 |
+| 31 | 8 | 39 | 0 | 8 | 3 | 824 |
 
 ![Direct and indirect server adoption](server_adoption.svg)
 
@@ -35,8 +35,8 @@ Counts cover servers with exact Workshop IDs in a public inventory. Last-known o
 | MTVM - ULR Scopes | 1 | 0 | 1 |
 | MTVM - 7.82 Warbird | 3 | 0 | 3 |
 | MTVM Ammo | 6 | 3 | 9 |
-| MTVM300PRC | 5 | 1 | 6 |
 | MTVM - MRP | 0 | 0 | 0 |
+| MTVM300PRC | 5 | 1 | 6 |
 | MTVM3006 | 1 | 1 | 2 |
 | MTVM Bevs | 0 | 2 | 2 |
 
@@ -45,39 +45,39 @@ Counts cover servers with exact Workshop IDs in a public inventory. Last-known o
 | Server | Game endpoint | Country | Map | Status | Players | Capacity | 24h peak or reported peak | Rank | Password | Perspective | Originals | Repacks | First observed | Latest observed |
 |---|---|---|---|---|---:|---:|---:|---:|---|---|---|---|---|---|
 | [绿茵联邦车臣/极限生存PVE/QQ群1103486348](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 103.45.143.71:2302 | — | chernarusplus | Last known | 0 | 60 | — | — | False | 1PP/3PP | 3842230025, 3842450523, 3842661346, 3842684301, 3843587482, 3847135921 |  | 2026-12-01T07:17:39.899424Z | 2026-12-16T16:56:46.624494Z |
-| [HLG](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.230.238.164:2320 | — | chernarusplus | Listed, status unknown | 0 | 100 | — | — | False | 1PP/3PP |  | 3832533759 | 2026-11-29T18:20:41.071202Z | 2026-12-17T03:03:48.107270Z |
+| [HLG](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.230.238.164:2320 | — | chernarusplus | Listed, status unknown | 0 | 100 | — | — | False | 1PP/3PP |  | 3832533759 | 2026-11-29T18:20:41.071202Z | 2026-12-17T05:46:51.251810Z |
 | [ComedozPlay Vanilla 1pp](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.248.4.180:2314 | — | enoch | Last known | 0 | 60 | — | — | False | 1PP | 3848417110 |  | 2026-12-12T07:42:14.376338Z | 2026-12-15T10:34:08.191537Z |
-| [&#91;RU&#93; DayZ Lite PVE.&#91;Охота,Рыбалка,Мутанты&#93;](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.248.4.85:2302 | — | chernarusplus | Listed, status unknown | 1 | 30 | — | — | False | 1PP/3PP |  | 3760914787 | 2026-11-29T18:20:41.071202Z | 2026-12-17T03:03:48.107270Z |
+| [&#91;RU&#93; DayZ Lite PVE.&#91;Охота,Рыбалка,Мутанты&#93;](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 109.248.4.85:2302 | — | chernarusplus | Listed, status unknown | 1 | 30 | — | — | False | 1PP/3PP |  | 3760914787 | 2026-11-29T18:20:41.071202Z | 2026-12-17T05:46:51.251810Z |
 | [Emerson5 Nasdara PvE / PVP](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 117.120.10.149:30748 | — | nasdara | Last known | 0 | 60 | — | — | True | 1PP |  | 3838704760 | 2026-11-29T23:19:43.617546Z | 2026-12-08T02:32:52.500291Z |
 | [Dooms_Gate](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 145.40.40.13:2302 | — | chernarusplus | Last known | 0 | 10 | — | — | True | 1PP/3PP | 3842230025 |  | 2026-12-13T17:33:03.488907Z | 2026-12-16T21:26:26.789818Z |
-| [Vanilla Reimagined (keys/cards/bank/trader)](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 15.204.215.165:9415 | — | chernarusplus | Listed, status unknown | 0 | 40 | — | — | False | 1PP | 3843872999 |  | 2026-12-10T03:35:26.389620Z | 2026-12-17T03:03:48.107270Z |
-| [WARCLAIM &#124; Banov &#124; Trader &#124; PvP &#124; 24/7 Raids &#124; Events &#124; KOTH &#124;](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 173.234.137.181:33001 | — | banov | Listed, status unknown | 0 | 40 | — | — | False | 1PP/3PP |  | 3843754734 | 2026-11-29T23:19:43.617546Z | 2026-12-17T03:03:48.107270Z |
+| [Vanilla Reimagined (keys/cards/bank/trader)](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 15.204.215.165:9415 | — | chernarusplus | Listed, status unknown | 0 | 40 | — | — | False | 1PP | 3843872999 |  | 2026-12-10T03:35:26.389620Z | 2026-12-17T05:46:51.251810Z |
+| [WARCLAIM &#124; Banov &#124; Trader &#124; PvP &#124; 24/7 Raids &#124; Events &#124; KOTH &#124;](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 173.234.137.181:33001 | — | banov | Listed, status unknown | 0 | 40 | — | — | False | 1PP/3PP |  | 3843754734 | 2026-11-29T23:19:43.617546Z | 2026-12-17T05:46:51.251810Z |
 | [PVE-LosLagos](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 181.161.70.95:2302 | — | chernarusplus | Last known | 0 | 30 | — | — | False | 1PP/3PP | 3842230025 |  | 2026-11-29T21:09:34.301529Z | 2026-11-30T04:30:36.385071Z |
-| [Test_snow](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 188.40.137.144:2302 | — | chernarusplus | Last known | 0 | 5 | — | — | False | 1PP | 3843276988 |  | 2026-12-07T01:31:19.669354Z | 2026-12-17T03:03:48.107270Z |
-| [FEW DAYS LATER &#124; Winter &#124; VANILLA+ &#124; NoRaid &#124; Codelock &#124; Sleepi](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 188.40.137.144:3202 | — | chernarusplus | Last known | 0 | 60 | — | — | False | 1PP | 3843276988 |  | 2026-12-12T02:23:17.439461Z | 2026-12-17T03:03:48.107270Z |
-| [&#124;EU&#124;&#124;PL&#124; RAW INSTINCT PVP](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 194.50.234.107:2680 | — | nasdara | Listed, status unknown | 0 | 10 | — | — | False | 1PP/3PP | 3842661346 |  | 2026-11-29T18:20:41.071202Z | 2026-12-17T03:03:48.107270Z |
+| [Test_snow](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 188.40.137.144:2302 | — | chernarusplus | Last known | 0 | 5 | — | — | False | 1PP | 3843276988 |  | 2026-12-07T01:31:19.669354Z | 2026-12-17T05:46:51.251810Z |
+| [FEW DAYS LATER &#124; Winter &#124; VANILLA+ &#124; NoRaid &#124; Codelock &#124; Sleepi](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 188.40.137.144:3202 | — | chernarusplus | Last known | 0 | 60 | — | — | False | 1PP | 3843276988 |  | 2026-12-12T02:23:17.439461Z | 2026-12-17T05:46:51.251810Z |
+| [&#124;EU&#124;&#124;PL&#124; RAW INSTINCT PVP](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 194.50.234.107:2680 | — | nasdara | Listed, status unknown | 0 | 10 | — | — | False | 1PP/3PP | 3842661346 |  | 2026-11-29T18:20:41.071202Z | 2026-12-17T05:46:51.251810Z |
 | [THELUXE FOREVER](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 208.115.196.12:2680 | — | chernarusplus | Last known | 0 | 10 | — | — | False | 1PP/3PP | 3818579618 |  | 2026-12-02T17:09:21.323542Z | 2026-12-12T07:42:14.376338Z |
-| [cbcdayz](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 208.115.219.250:27120 | — | chernarusplus | Listed, status unknown | 0 | 64 | — | — | True | 1PP/3PP | 3843872999 |  | 2026-11-29T18:20:41.071202Z | 2026-12-17T03:03:48.107270Z |
-| [AM TEST2](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 216.173.114.6:2302 | — | nyheim | Last known | 0 | 10 | — | — | True | 1PP/3PP | 3843587482 |  | 2026-12-01T07:17:39.899424Z | 2026-12-17T03:03:48.107270Z |
-| [IRIS Namalsk](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 38.103.248.74:27593 | — | namalsk | Listed, status unknown | 0 | 64 | — | — | True | 1PP/3PP | 3818579618 |  | 2026-11-29T18:20:41.071202Z | 2026-12-17T03:03:48.107270Z |
-| [Lost Paradise ZA PVE // Discord: https://discord.gg/tF8vrK5d2s](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 41.76.213.221:2555 | — | deerisle | Listed, status unknown | 0 | 30 | — | — | False | 1PP/3PP |  | 3827514401 | 2026-11-29T18:20:41.071202Z | 2026-12-17T03:03:48.107270Z |
-| [&#91;UA&#93; Your Nasdara Story](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 46.4.107.80:2491 | — | nasdara | Last known | 0 | 20 | — | — | False | 1PP |  | 3833235363 | 2026-11-29T18:03:01.447Z | 2026-12-14T19:12:41.090184Z |
-| [Hosted by GTXGaming.co.uk](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 51.195.74.64:2491 | — | chernarusplus | Listed, status unknown | 0 | 10 | — | — | True | 1PP/3PP | 3843587482 |  | 2026-12-12T16:24:27.112407Z | 2026-12-17T03:03:48.107270Z |
-| [DayZ Hunters](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 54.37.197.50:27810 | — | enoch | Last known | 0 | 8 | — | — | True | 1PP/3PP | 3842230025 |  | 2026-11-29T18:20:41.071202Z | 2026-12-17T03:03:48.107270Z |
-| [All Elite: Zero Hour](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 66.151.242.114:2312 | — | chernarusplus | Listed, status unknown | 0 | 20 | — | — | False | 1PP/3PP | 3842230025, 3845419659 |  | 2026-12-13T12:55:53.289545Z | 2026-12-17T03:03:48.107270Z |
-| [Task Force Marauder - DayZ test server](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 66.45.242.252:2491 | — | chernarusplus | Listed, status unknown | 0 | 10 | — | — | True | 1PP/3PP | 3842661346 |  | 2026-12-13T17:33:03.488907Z | 2026-12-17T03:03:48.107270Z |
+| [cbcdayz](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 208.115.219.250:27120 | — | chernarusplus | Listed, status unknown | 0 | 64 | — | — | True | 1PP/3PP | 3843872999 |  | 2026-11-29T18:20:41.071202Z | 2026-12-17T05:46:51.251810Z |
+| [AM TEST2](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 216.173.114.6:2302 | — | nyheim | Last known | 0 | 10 | — | — | True | 1PP/3PP | 3843587482 |  | 2026-12-01T07:17:39.899424Z | 2026-12-17T05:46:51.251810Z |
+| [IRIS Namalsk](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 38.103.248.74:27593 | — | namalsk | Listed, status unknown | 0 | 64 | — | — | True | 1PP/3PP | 3818579618 |  | 2026-11-29T18:20:41.071202Z | 2026-12-17T05:46:51.251810Z |
+| [Lost Paradise ZA PVE // Discord: https://discord.gg/tF8vrK5d2s](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 41.76.213.221:2555 | — | deerisle | Listed, status unknown | 1 | 30 | — | — | False | 1PP/3PP |  | 3827514401 | 2026-11-29T18:20:41.071202Z | 2026-12-17T05:46:51.251810Z |
+| [&#91;UA&#93; Your Nasdara Story](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 46.4.107.80:2491 | — | nasdara | Listed, status unknown | 0 | 20 | — | — | False | 1PP |  | 3833235363 | 2026-11-29T18:03:01.447Z | 2026-12-17T05:46:51.251810Z |
+| [Hosted by GTXGaming.co.uk](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 51.195.74.64:2491 | — | chernarusplus | Listed, status unknown | 0 | 10 | — | — | True | 1PP/3PP | 3843587482 |  | 2026-12-12T16:24:27.112407Z | 2026-12-17T05:46:51.251810Z |
+| [DayZ Hunters](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 54.37.197.50:27810 | — | enoch | Last known | 0 | 8 | — | — | True | 1PP/3PP | 3842230025 |  | 2026-11-29T18:20:41.071202Z | 2026-12-17T05:46:51.251810Z |
+| [All Elite: Zero Hour](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 66.151.242.114:2312 | — | chernarusplus | Listed, status unknown | 0 | 20 | — | — | False | 1PP/3PP | 3842230025, 3845419659 |  | 2026-12-13T12:55:53.289545Z | 2026-12-17T05:46:51.251810Z |
+| [Task Force Marauder - DayZ test server](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 66.45.242.252:2491 | — | chernarusplus | Listed, status unknown | 0 | 10 | — | — | True | 1PP/3PP | 3842661346 |  | 2026-12-13T17:33:03.488907Z | 2026-12-17T05:46:51.251810Z |
 | [Frostline : Namalsk](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | 95.70.201.157:2302 | — | namalsk | Last known | 3 | 5 | — | — | True | 1PP/3PP | 3848417110 |  | 2026-12-11T20:06:28.904158Z | 2026-12-16T16:56:46.624494Z |
-| [WARCLAIM &#124; Banov &#124; Trader &#124; PvP &#124; 24/7 Raids &#124; Events &#124; KOTH &#124;](https://dayzmetrics.com/server/124734717/warclaim-banov-trader-pvp-24-7-raids-events-koth) | DayZMetrics:124734717 | United Kingdom | Banov | Last known | 0 | 40 | — | 4,097 | — | 3PP |  | 3843754734 | 2026-12-07T01:32:27.484405Z | 2026-12-16T16:57:53.306714Z |
-| [Peaceland Adventure](https://dayzmetrics.com/server/129695671/peaceland-adventure) | DayZMetrics:129695671 | Germany | Nasdara | Last known | 0 | 8 | — | 4,152 | — | 3PP | 3842661346, 3843276988, 3843587482 |  | 2026-12-06T20:42:08.098953Z | 2026-12-16T16:57:39.100776Z |
-| [~&#91;1st&#93; Lone Star PVP AI Raiding solo/duo/trio](https://dayzmetrics.com/server/150175200/1st-lone-star-pvp-ai-raiding-solo-duo-trio) | DayZMetrics:150175200 | United States | Nasdara | Last known | 0 | 100 | — | 4,281 | — | 3PP | 3842450523 |  | 2026-12-06T20:42:24.266863Z | 2026-12-16T16:57:57.200077Z |
-| [Dab Bros](https://dayzmetrics.com/server/293848472/dab-bros) | DayZMetrics:293848472 | United States | Nasdara | Last known | 0 | 10 | — | 5,927 | — | 1PP | 3818579618 |  | 2026-12-06T20:42:12.551712Z | 2026-12-16T16:57:43.562628Z |
-| [THELUXEFOREVER &#124; discord.gg/tCju7QkFhK](https://dayzmetrics.com/server/313623642/theluxeforever-discord-gg-tcju7qkfhk) | DayZMetrics:313623642 | United States | Chernarus | Last known | 0 | 10 | — | 6,376 | — | 3PP | 3818579618 |  | 2026-12-15T21:22:03.181171Z | 2026-12-16T16:58:03.055082Z |
+| [WARCLAIM &#124; Banov &#124; Trader &#124; PvP &#124; 24/7 Raids &#124; Events &#124; KOTH &#124;](https://dayzmetrics.com/server/124734717/warclaim-banov-trader-pvp-24-7-raids-events-koth) | DayZMetrics:124734717 | United Kingdom | Banov | Online | 0 | 40 | — | 4,090 | — | 3PP |  | 3843754734 | 2026-12-07T01:32:27.484405Z | 2026-12-17T05:47:59.289564Z |
+| [Peaceland Adventure](https://dayzmetrics.com/server/129695671/peaceland-adventure) | DayZMetrics:129695671 | Germany | Nasdara | Online | 0 | 8 | — | 4,143 | — | 3PP | 3842661346, 3843276988, 3843587482 |  | 2026-12-06T20:42:08.098953Z | 2026-12-17T05:47:43.410280Z |
+| [~&#91;1st&#93; Lone Star PVP AI Raiding solo/duo/trio](https://dayzmetrics.com/server/150175200/1st-lone-star-pvp-ai-raiding-solo-duo-trio) | DayZMetrics:150175200 | United States | Nasdara | Online | 0 | 100 | — | 4,267 | — | 3PP | 3842450523 |  | 2026-12-06T20:42:24.266863Z | 2026-12-17T05:48:03.667468Z |
+| [Dab Bros](https://dayzmetrics.com/server/293848472/dab-bros) | DayZMetrics:293848472 | United States | Nasdara | Online | 0 | 10 | — | 5,908 | — | 1PP | 3818579618 |  | 2026-12-06T20:42:12.551712Z | 2026-12-17T05:47:48.444513Z |
+| [THELUXEFOREVER &#124; discord.gg/tCju7QkFhK](https://dayzmetrics.com/server/313623642/theluxeforever-discord-gg-tcju7qkfhk) | DayZMetrics:313623642 | United States | Chernarus | Online | 0 | 10 | — | 6,349 | — | 3PP | 3818579618 |  | 2026-12-15T21:22:03.181171Z | 2026-12-17T05:48:10.214429Z |
 | [FRIZK DISK](https://dayzmetrics.com/server/315224677/frizk-disk) | DayZMetrics:315224677 | United States | Chernarus | Last known | 1 | 10 | — | 6,481 | — | 3PP | 3850086943 |  | 2026-12-13T03:16:17.253218Z | 2026-12-13T03:16:17.253218Z |
-| [server4me](https://dayzmetrics.com/server/353207/server4me) | DayZMetrics:353207 | United States | Nasdara | Last known | 0 | 8 | — | 9,034 | — | 3PP | 3843587482 |  | 2026-12-06T20:42:32.126147Z | 2026-12-16T16:58:08.896247Z |
-| [HLG VANILLA+ &#124; INCREASED LOOT &#124; PVP &#124; LOOT BUNKER &#124; HELIS](https://dayzmetrics.com/server/366600781/hlg-vanilla-increased-loot-pvp-loot-bunker-helis) | DayZMetrics:366600781 | Germany | Chernarus | Last known | 1 | 100 | — | 1,972 | — | 3PP |  | 3832533759 | 2026-12-07T01:32:49.020783Z | 2026-12-16T16:58:15.227666Z |
+| [server4me](https://dayzmetrics.com/server/353207/server4me) | DayZMetrics:353207 | United States | Nasdara | Online | 0 | 8 | — | 8,986 | — | 3PP | 3843587482 |  | 2026-12-06T20:42:32.126147Z | 2026-12-17T05:48:16.678006Z |
+| [HLG VANILLA+ &#124; INCREASED LOOT &#124; PVP &#124; LOOT BUNKER &#124; HELIS](https://dayzmetrics.com/server/366600781/hlg-vanilla-increased-loot-pvp-loot-bunker-helis) | DayZMetrics:366600781 | Germany | Chernarus | Online | 0 | 100 | — | 1,967 | — | 3PP |  | 3832533759 | 2026-12-07T01:32:49.020783Z | 2026-12-17T05:48:23.246081Z |
 | [FEW DAYS LATER &#124; Early Winter &#124; VANILLA+ &#124; NoRaid &#124; Codelock &#124;](https://dayzmetrics.com/server/386647198/few-days-later-early-winter-vanilla-noraid-codelock) | DayZMetrics:386647198 | Germany | Chernarus | Last known | 0 | 60 | — | 1,488 | — | 1PP | 3843276988 |  | 2026-12-12T02:24:44.134576Z | 2026-12-12T02:24:44.134576Z |
-| [THE CROSSING](https://dayzmetrics.com/server/390668614/the-crossing) | DayZMetrics:390668614 | United States | Chernarus | Last known | 0 | 100 | — | 10,542 | — | 3PP | 3842661346 |  | 2026-12-16T12:57:28.976147Z | 2026-12-16T16:58:21.626359Z |
-| [Stonik-Jan](https://dayzmetrics.com/server/401385409/stonik-jan) | DayZMetrics:401385409 | Czechia | Chernarus | Last known | 0 | 10 | — | — | — | 3PP | 3842230025, 3842450523, 3842661346, 3843276988, 3843587482, 3843872999 |  | 2026-12-06T20:42:16.440982Z | 2026-12-16T16:57:47.454553Z |
+| [THE CROSSING](https://dayzmetrics.com/server/390668614/the-crossing) | DayZMetrics:390668614 | United States | Chernarus | Online | 1 | 100 | — | 10,468 | — | 3PP | 3842661346 |  | 2026-12-16T12:57:28.976147Z | 2026-12-17T05:48:30.430022Z |
+| [Stonik-Jan](https://dayzmetrics.com/server/401385409/stonik-jan) | DayZMetrics:401385409 | Czechia | Chernarus | Listed, status unknown | 0 | 10 | — | — | — | 3PP | 3842230025, 3842450523, 3842661346, 3843276988, 3843587482, 3843872999 |  | 2026-12-06T20:42:16.440982Z | 2026-12-17T05:47:52.809661Z |
 | [VALHALLA &#124; Fast PvP &#124; KOTH &#124; Keycards &#124; Kill Pay](https://dayzmetrics.com/server/404832226/valhalla-fast-pvp-koth-keycards-kill-pay) | DayZMetrics:404832226 | United States | Nyheim | Last known | 0 | 101 | — | 11,380 | — | 3PP | 3842230025, 3842450523, 3842661346, 3843276988, 3843587482, 3843872999, 3845419090, 3845419659, 3848417110 |  | 2026-12-06T20:42:39.909182Z | 2026-12-06T20:42:39.909182Z |
 | [Narps Server](https://dayzmetrics.com/server/406822882/narps-server) | DayZMetrics:406822882 | United States | Chernarus | Last known | 0 | 64 | — | 10,753 | — | 1PP | 3843872999 |  | 2026-12-06T20:42:41.854885Z | 2026-12-16T16:58:27.776451Z |
 | [The Long Winter &#124; Hardcore Survival](https://dayzmetrics.com/server/415567974/the-long-winter-hardcore-survival) | DayZMetrics:415567974 | United States | Chernarus | Last known | 0 | 20 | — | — | — | 1PP | 3818579618 |  | 2026-12-07T02:57:38.525588Z | 2026-12-16T12:57:38.957186Z |
@@ -90,26 +90,35 @@ The [machine-readable report](servers_summary.json) contains complete visible in
 
 | Window | Direct | Indirect | Either | Both | Population | Capacity |
 |---|---:|---:|---:|---:|---:|---:|
-| Previous | +0 | +0 | +0 | +0 | -5 | +20 |
-| 24H | — | — | — | — | — | — |
+| Previous | +0 | +0 | +0 | +0 | +2 | +406 |
+| 24H | +1 | +0 | +1 | +0 | -2 | +120 |
 | 7D | — | — | — | — | — | — |
 | 30D | — | — | — | — | — | — |
-| All Time | +1 | +0 | +1 | +0 | -4 | -286 |
+| All Time | +1 | +0 | +1 | +0 | -2 | +120 |
 
 - **New servers** · 0
-- **Returning servers** · 1
+- **Returning servers** · 10
 - **New installations** · 0
 - **Confirmed removals** · 0
 
 | Source | Status |
 |---|---|
-| [DayZMetrics](https://dayzmetrics.com/) | unavailable |
+| [DayZMetrics](https://dayzmetrics.com) | partial |
 | [DayZ Beans](https://dayzbeanslauncher.com/metrics) | public lookup only |
 | [DZSA Launcher](https://dayzsalauncher.com/api/v1/launcher/servers/dayz) | partial |
 
 ## Provisional observations excluded from totals
 
-- VALHALLA &#124; Fast PvP &#124; KOTH &#124; Keycards &#124; Kill Pay · DZSA Launcher · 2026-12-17T03:03:48.107270Z
+- VALHALLA &#124; Fast PvP &#124; KOTH &#124; Keycards &#124; Kill Pay · DZSA Launcher · 2026-12-17T05:46:51.251810Z
+- Lost Paradise ZA PVE // Discord: https://discord.gg/tF8vrK5d2s · DayZMetrics · 2026-12-17T05:47:57.136289Z
+- &#124;EU&#124;&#124;PL&#124; RAW INSTINCT PVP · DayZMetrics · 2026-12-17T05:48:01.449136Z
+- &#91;UA&#93; Your Nasdara Story · DayZMetrics · 2026-12-17T05:48:05.823513Z
+- IRIS Namalsk · DayZMetrics · 2026-12-17T05:48:08.007594Z
+- Task Force Marauder - DayZ test server · DayZMetrics · 2026-12-17T05:48:14.517461Z
+- All Elite: Zero Hour · DayZMetrics · 2026-12-17T05:48:18.840282Z
+- Emerson5 Nasdara PvE / PVP · DayZMetrics · 2026-12-17T05:48:21.054957Z
+- &#91;RU&#93; DayZ Lite PVE.&#91;Охота,Рыбалка,Мутанты&#93; · DayZMetrics · 2026-12-17T05:48:25.403452Z
+- Vanilla Reimagined (keys/cards/bank/trader) · DayZMetrics · 2026-12-17T05:48:32.587814Z
 
 <details>
 <summary>Look up the full tracked Workshop ID set</summary>
@@ -127,8 +136,8 @@ The [machine-readable report](servers_summary.json) contains complete visible in
 | MTVM - ULR Scopes | 3847135921 | [Filter](https://dayzmetrics.com/mod/3847135921/mtvm-ulr-scopes) | [Filter](https://dayzbeanslauncher.com/metrics?mods=3847135921) |
 | MTVM - 7.82 Warbird | 3848417110 | [Filter](https://dayzmetrics.com/mod/3848417110/mtvm-7-82-warbird) | [Filter](https://dayzbeanslauncher.com/metrics?mods=3848417110) |
 | MTVM Ammo | 3843276988 | [Filter](https://dayzmetrics.com/mod/3843276988/mtvm-ammo) | [Filter](https://dayzbeanslauncher.com/metrics?mods=3843276988) |
-| MTVM300PRC | 3843872999 | [Filter](https://dayzmetrics.com/mod/3843872999/mtvm300prc) | [Filter](https://dayzbeanslauncher.com/metrics?mods=3843872999) |
 | MTVM - MRP | 3856996783 | [Filter](https://dayzmetrics.com/mod/3856996783/mtvm-mrp) | [Filter](https://dayzbeanslauncher.com/metrics?mods=3856996783) |
+| MTVM300PRC | 3843872999 | [Filter](https://dayzmetrics.com/mod/3843872999/mtvm300prc) | [Filter](https://dayzbeanslauncher.com/metrics?mods=3843872999) |
 | MTVM3006 | 3845419090 | [Filter](https://dayzmetrics.com/mod/3845419090/mtvm3006) | [Filter](https://dayzbeanslauncher.com/metrics?mods=3845419090) |
 | MTVM Bevs | 3846225397 | [Filter](https://dayzmetrics.com/mod/3846225397/mtvm-bevs) | [Filter](https://dayzbeanslauncher.com/metrics?mods=3846225397) |
 | M_Pak_Weapons | 3760914787 | [Filter](https://dayzmetrics.com/mod/3760914787/m-pak-weapons) | [Filter](https://dayzbeanslauncher.com/metrics?mods=3760914787) |
