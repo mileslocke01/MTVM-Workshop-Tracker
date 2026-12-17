@@ -1,22 +1,22 @@
 {
-  "collection_run_id": "50141435169",
+  "collection_run_id": "50150770680",
   "collection_slot": "2026-12-17T18:00:00Z",
-  "collection_trigger": "schedule",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-17T21:43:28.405789Z",
+  "fresh_until": "2026-12-17T22:30:58.178474Z",
   "direct": {
-    "collected_at": "2026-12-17T19:43:28.405789Z",
-    "collected_at_local": "2026-12-17T16:13:28.405789-03:30",
+    "collected_at": "2026-12-17T20:30:58.178474Z",
+    "collected_at_local": "2026-12-17T17:00:58.178474-03:30",
     "listing_count": 15,
     "totals": {
       "subscribers": 570,
-      "visitors": 1874,
+      "visitors": 1883,
       "favorites": 102
     }
   },
   "indirect": {
-    "collected_at": "2026-12-17T19:43:28.405789Z",
-    "collected_at_local": "2026-12-17T16:13:28.405789-03:30",
+    "collected_at": "2026-12-17T20:30:58.178474Z",
+    "collected_at_local": "2026-12-17T17:00:58.178474-03:30",
     "listing_count": 6,
     "totals": {
       "subscribers": 418,
@@ -27,8 +27,8 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-17T19:43:28.405789Z",
-        "confirmed_at": "2026-12-17T19:43:28.581127Z"
+        "first_check": "2026-12-17T20:30:58.178474Z",
+        "confirmed_at": "2026-12-17T20:30:58.404076Z"
       }
     }
   },
@@ -37,7 +37,7 @@
     "listing_count": 21,
     "totals": {
       "subscribers": 988,
-      "visitors": 2061,
+      "visitors": 2070,
       "favorites": 103
     },
     "unique_people": null,
@@ -184,10 +184,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-17T19:34:57.626463Z",
-    "collected_at_local": "2026-12-17T16:04:57.626463-03:30",
-    "fresh_until": "2026-12-17T23:34:57.626463Z",
-    "collection_run_id": "50139379403",
+    "collected_at": "2026-12-17T20:32:44.675905Z",
+    "collected_at_local": "2026-12-17T17:02:44.675905-03:30",
+    "fresh_until": "2026-12-18T00:32:44.675905Z",
+    "collection_run_id": "50150770680",
     "metrics": {
       "direct": 33,
       "indirect": 8,
@@ -196,7 +196,7 @@
       "matched_in_this_collection": 23,
       "last_known_only": 18,
       "online_confirmed": 8,
-      "population": 12,
+      "population": 22,
       "population_reporting_servers": 23,
       "capacity": 864,
       "capacity_reporting_servers": 23,

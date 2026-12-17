@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-17T19:43:28.405789Z",
-  "collected_at_local": "2026-12-17T16:13:28.405789-03:30",
+  "collected_at": "2026-12-17T20:30:58.178474Z",
+  "collected_at_local": "2026-12-17T17:00:58.178474-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
   "collection_slot": "2026-12-17T18:00:00Z",
-  "collection_trigger": "schedule",
-  "collection_run_id": "50141435169",
+  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "50150770680",
   "discovery": {
     "status": "ok",
     "listed_items": 15,
@@ -43,7 +43,11 @@
       "steam_updated_at": "2026-11-28T01:59:37Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 2,
+          "visitors": 11,
+          "favorites": 0
+        },
         "30d": null
       },
       "initial_counts": {
@@ -75,7 +79,11 @@
       "steam_updated_at": "2026-11-20T00:01:27Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 8,
+          "visitors": 25,
+          "favorites": 0
+        },
         "30d": null
       },
       "initial_counts": {
@@ -100,7 +108,7 @@
       "favorites": 15,
       "conversion_pct": 32.1,
       "subscriber_peak": 57,
-      "delta_subscribers": 1,
+      "delta_subscribers": 0,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
@@ -109,7 +117,11 @@
       "steam_updated_at": "2026-11-23T14:42:58Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 3,
+          "visitors": 9,
+          "favorites": 1
+        },
         "30d": null
       },
       "initial_counts": {
@@ -131,12 +143,12 @@
         "Mod"
       ],
       "subscribers": 7,
-      "visitors": 151,
+      "visitors": 160,
       "favorites": 4,
-      "conversion_pct": 4.6,
+      "conversion_pct": 4.4,
       "subscriber_peak": 7,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 9,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-16T03:28:04.900946Z",
       "is_new": false,
@@ -177,7 +189,11 @@
       "steam_updated_at": "2026-12-16T01:56:17Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 2,
+          "visitors": 8,
+          "favorites": -1
+        },
         "30d": null
       },
       "initial_counts": {
@@ -209,7 +225,11 @@
       "steam_updated_at": "2026-11-23T14:44:18Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 9,
+          "visitors": 39,
+          "favorites": 1
+        },
         "30d": null
       },
       "initial_counts": {
@@ -238,10 +258,14 @@
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-24T20:06:52Z",
-      "steam_updated_at": "2026-11-27T14:48:40Z",
+      "steam_updated_at": "2026-12-17T20:03:47Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 1,
+          "visitors": 7,
+          "favorites": 0
+        },
         "30d": null
       },
       "initial_counts": {
@@ -273,7 +297,11 @@
       "steam_updated_at": "2026-12-16T03:47:57Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 5,
+          "visitors": 10,
+          "favorites": 1
+        },
         "30d": null
       },
       "initial_counts": {
@@ -306,7 +334,11 @@
       "steam_updated_at": "2026-12-03T13:32:28Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 5,
+          "visitors": 18,
+          "favorites": 2
+        },
         "30d": null
       },
       "initial_counts": {
@@ -339,7 +371,11 @@
       "steam_updated_at": "2026-12-17T13:21:00Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 2,
+          "visitors": 31,
+          "favorites": 1
+        },
         "30d": null
       },
       "initial_counts": {
@@ -372,7 +408,11 @@
       "steam_updated_at": "2026-11-30T10:58:13Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 12,
+          "visitors": 34,
+          "favorites": 0
+        },
         "30d": null
       },
       "initial_counts": {
@@ -404,7 +444,11 @@
       "steam_updated_at": "2026-12-16T02:10:58Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 7,
+          "visitors": 21,
+          "favorites": 0
+        },
         "30d": null
       },
       "initial_counts": {
@@ -437,7 +481,11 @@
       "steam_updated_at": "2026-11-23T14:46:04Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 7,
+          "visitors": 15,
+          "favorites": 0
+        },
         "30d": null
       },
       "initial_counts": {
@@ -466,10 +514,14 @@
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-24T20:05:16Z",
-      "steam_updated_at": "2026-11-27T14:47:40Z",
+      "steam_updated_at": "2026-12-17T20:04:22Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 1,
+          "visitors": 9,
+          "favorites": 0
+        },
         "30d": null
       },
       "initial_counts": {
@@ -501,7 +553,11 @@
       "steam_updated_at": "2026-11-26T13:44:14Z",
       "changes": {
         "24h": null,
-        "7d": null,
+        "7d": {
+          "subscribers": 2,
+          "visitors": 3,
+          "favorites": 0
+        },
         "30d": null
       },
       "initial_counts": {
@@ -513,9 +569,9 @@
   ],
   "totals": {
     "subscribers": 570,
-    "visitors": 1874,
+    "visitors": 1883,
     "favorites": 102,
-    "conversion_pct": 30.4
+    "conversion_pct": 30.3
   },
   "goals": {
     "individual_target": 100,
@@ -526,11 +582,11 @@
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-17T19:33:11.732281Z",
+      "reference_collected_at": "2026-12-17T19:43:28.405789Z",
       "comparable_items": 15,
       "comparable_delta": {
-        "subscribers": 1,
-        "visitors": 1,
+        "subscribers": 0,
+        "visitors": 9,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -545,13 +601,39 @@
         "favorites": 0
       },
       "total_delta": {
-        "subscribers": 1,
-        "visitors": 1,
+        "subscribers": 0,
+        "visitors": 9,
         "favorites": 0
       }
     },
     "24h": null,
-    "7d": null,
+    "7d": {
+      "reference_collected_at": "2026-12-10T19:57:12.867934Z",
+      "comparable_items": 14,
+      "comparable_delta": {
+        "subscribers": 66,
+        "visitors": 240,
+        "favorites": 5
+      },
+      "new_item_ids": [
+        "3856996783"
+      ],
+      "new_item_initial_counts": {
+        "subscribers": 1,
+        "visitors": 1,
+        "favorites": 1
+      },
+      "new_item_change_since_first_seen": {
+        "subscribers": 6,
+        "visitors": 159,
+        "favorites": 3
+      },
+      "total_delta": {
+        "subscribers": 73,
+        "visitors": 400,
+        "favorites": 9
+      }
+    },
     "30d": null
   },
   "milestones": {

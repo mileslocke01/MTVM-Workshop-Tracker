@@ -2,13 +2,13 @@
 
 **570 direct subscriptions** · **418 confirmed-pack subscriptions** · **6 measured packs**
 
-**Direct collection** · December 17, 2026 at 16:13:28 NST · Steam Workshop API
+**Direct collection** · December 17, 2026 at 17:00:58 NST · Steam Workshop API
 
-**Repack collection** · December 17, 2026 at 16:13:28 NST · Steam Workshop API
+**Repack collection** · December 17, 2026 at 17:00:58 NST · Steam Workshop API
 
-**Repack comparison** · December 17, 2026 at 16:03:11 NST · Steam Workshop API
+**Repack comparison** · December 17, 2026 at 16:13:28 NST · Steam Workshop API
 
-**Portfolio repack change** · -1 subscriptions
+**Portfolio repack change** · +0 subscriptions
 
 > **Partial coverage** - Steam could not provide counts for 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
@@ -22,10 +22,10 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 66 | 3 | 64 | +0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 53 | 1 | 0 | +0 |
 | [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 7 | 0 | 0 | +0 |
-| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 37 | 4 | 364 | -1 |
+| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 37 | 4 | 364 | +0 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 61 | 3 | 64 | +0 |
 | [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 29 | 1 | 0 | +0 |
-| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 43 | 4 | 402 | -1 |
+| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 43 | 4 | 402 | +0 |
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 19 | 0 | 0 | +0 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 22 | 0 | 0 | +0 |
 | [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 32 | 0 | 0 | +0 |
@@ -38,7 +38,7 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 
 | Workshop pack | MTVM mods included | Subscribers | Change | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|
-| [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 296 | -1 | 109 | 0 |
+| [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 296 | +0 | 109 | 0 |
 | [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM Bevs | 58 | +0 | 39 | 1 |
 | [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | MTVM50 | 48 | +0 | 3 | 0 |
 | [COB_WeaponPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3843754734) | MTVM408 | 10 | +0 | 26 | 0 |
