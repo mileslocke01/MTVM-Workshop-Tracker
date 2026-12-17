@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-17T07:19:23.423831Z",
-  "run_id": "49999498044",
+  "attempted_at": "2026-12-17T12:33:24.532104Z",
+  "run_id": "50053561601",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
@@ -9,14 +9,14 @@
     "3845419659: No verified public thread",
     "3842230025: No verified public thread",
     "3847135921: No verified public thread",
-    "3843276988: No verified public thread",
-    "3843872999: No verified public thread",
-    "3845419090: HTTP Error 429: Too Many Requests",
+    "3843276988: HTTP Error 429: Too Many Requests",
+    "3843872999: Public scan budget exhausted",
+    "3845419090: Public scan budget exhausted",
     "3846225397: Public scan budget exhausted",
     "3842888540: Public scan budget exhausted"
   ],
-  "collected_at": "2026-12-17T07:19:41.930037Z",
-  "fresh_until": "2026-12-17T10:19:41.930037Z",
+  "collected_at": "2026-12-17T12:33:42.180744Z",
+  "fresh_until": "2026-12-17T15:33:42.180744Z",
   "items": {
     "3818579618": {
       "title": "Budget Rifle Pack - 1.30.6",
@@ -46,6 +46,10 @@
       "title": "MTVM - 50",
       "collection": false
     },
+    "3856996783": {
+      "title": "MTVM - MRP",
+      "collection": false
+    },
     "3850086943": {
       "title": "MTVM - Scaled Ragdolls",
       "collection": false
@@ -60,10 +64,6 @@
     },
     "3843276988": {
       "title": "MTVM - Ammo",
-      "collection": false
-    },
-    "3856996783": {
-      "title": "MTVM - MRP",
       "collection": false
     },
     "3843872999": {
@@ -87,44 +87,44 @@
     {
       "id": "3843587482",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
-      "retrieved_at": "2026-12-17T07:19:29.271083Z",
+      "retrieved_at": "2026-12-17T12:33:30.453737Z",
       "scope": "visible item page",
       "visible": 2
     },
     {
       "id": "3842450523",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
-      "retrieved_at": "2026-12-17T07:19:30.694146Z",
+      "retrieved_at": "2026-12-17T12:33:31.935891Z",
       "scope": "visible item page",
       "visible": 7
     },
     {
       "id": "3842661346",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
-      "retrieved_at": "2026-12-17T07:19:32.122316Z",
+      "retrieved_at": "2026-12-17T12:33:33.379546Z",
       "scope": "visible item page",
       "visible": 1
     },
     {
+      "id": "3856996783",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
+      "retrieved_at": "2026-12-17T12:33:37.799796Z",
+      "scope": "visible item page",
+      "visible": 3
+    },
+    {
       "id": "3850086943",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943&l=english",
-      "retrieved_at": "2026-12-17T07:19:36.296708Z",
+      "retrieved_at": "2026-12-17T12:33:39.262914Z",
       "scope": "visible item page",
       "visible": 1
     },
     {
       "id": "3848417110",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
-      "retrieved_at": "2026-12-17T07:19:39.141800Z",
+      "retrieved_at": "2026-12-17T12:33:42.180744Z",
       "scope": "visible item page",
       "visible": 5
-    },
-    {
-      "id": "3856996783",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
-      "retrieved_at": "2026-12-17T07:19:41.930037Z",
-      "scope": "visible item page",
-      "visible": 3
     }
   ],
   "comments": [
@@ -140,7 +140,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:37.284093Z",
-      "last_observed": "2026-12-17T07:19:29.271083Z",
+      "last_observed": "2026-12-17T12:33:30.453737Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -156,7 +156,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:37.284093Z",
-      "last_observed": "2026-12-17T07:19:29.271083Z",
+      "last_observed": "2026-12-17T12:33:30.453737Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -172,7 +172,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "compatibility question",
       "first_observed": "2026-12-07T01:33:56.740752Z",
-      "last_observed": "2026-12-17T07:19:30.694146Z",
+      "last_observed": "2026-12-17T12:33:31.935891Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -188,7 +188,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-17T07:19:30.694146Z",
+      "last_observed": "2026-12-17T12:33:31.935891Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -204,7 +204,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-17T07:19:30.694146Z",
+      "last_observed": "2026-12-17T12:33:31.935891Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -220,7 +220,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-17T07:19:30.694146Z",
+      "last_observed": "2026-12-17T12:33:31.935891Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -236,7 +236,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-17T07:19:30.694146Z",
+      "last_observed": "2026-12-17T12:33:31.935891Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -252,7 +252,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-17T07:19:30.694146Z",
+      "last_observed": "2026-12-17T12:33:31.935891Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -268,7 +268,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-17T07:19:30.694146Z",
+      "last_observed": "2026-12-17T12:33:31.935891Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -284,105 +284,9 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-13T17:34:02.638676Z",
-      "last_observed": "2026-12-17T07:19:32.122316Z",
+      "last_observed": "2026-12-17T12:33:33.379546Z",
       "developer_reply": false,
       "possible_unanswered": false
-    },
-    {
-      "comment_id": "574934148152898238",
-      "author": "dayzadminredapple",
-      "text": "Hi MTVM, looks like all of your Products Promising.. Best Regards",
-      "developer": false,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-05T11:16:48Z",
-      "workshop_id": "3850086943",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943&l=english",
-      "classification": "other",
-      "first_observed": "2026-12-07T01:34:06.971792Z",
-      "last_observed": "2026-12-17T07:19:36.296708Z",
-      "developer_reply": false,
-      "possible_unanswered": false
-    },
-    {
-      "comment_id": "565927582465412098",
-      "author": "mtvmiles",
-      "text": "Permission is granted to repack any MTVM-prefixed mod into non-monetized server packs with credit. Reach out on Discord (@mtvmiles) if you run into any issues.",
-      "developer": true,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-10T11:30:09Z",
-      "workshop_id": "3848417110",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
-      "classification": "repack request",
-      "first_observed": "2026-12-10T19:58:34.562927Z",
-      "last_observed": "2026-12-17T07:19:39.141800Z",
-      "developer_reply": false,
-      "possible_unanswered": false
-    },
-    {
-      "comment_id": "574934467727142943",
-      "author": "odin actual",
-      "text": "i would like to repack permission with full cradit going to mod creator",
-      "developer": false,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-06T05:20:00Z",
-      "workshop_id": "3848417110",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
-      "classification": "repack request",
-      "first_observed": "2026-12-06T20:43:49.753713Z",
-      "last_observed": "2026-12-17T07:19:39.141800Z",
-      "developer_reply": false,
-      "possible_unanswered": false
-    },
-    {
-      "comment_id": "574934148152859334",
-      "author": "Kentovckий",
-      "text": "hello! May I use your weapon mod?) I like your work!))",
-      "developer": false,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-05T01:07:29Z",
-      "workshop_id": "3848417110",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
-      "classification": "other",
-      "first_observed": "2026-12-06T20:43:49.753713Z",
-      "last_observed": "2026-12-17T07:19:39.141800Z",
-      "developer_reply": false,
-      "possible_unanswered": true
-    },
-    {
-      "comment_id": "574934148152606633",
-      "author": "mtvmiles",
-      "text": "Hey, you have permission to repack any of my \"MTVM\" prefixed mods. You can contact me @mtvmiles on discord. :)",
-      "developer": true,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-02T12:39:55Z",
-      "workshop_id": "3848417110",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
-      "classification": "repack request",
-      "first_observed": "2026-12-06T20:43:49.753713Z",
-      "last_observed": "2026-12-17T07:19:39.141800Z",
-      "developer_reply": false,
-      "possible_unanswered": false
-    },
-    {
-      "comment_id": "574934148152561050",
-      "author": "payoutrivals",
-      "text": "Hello!\n\nFirst of all, thank you for your work on this mod. I really appreciate the time and effort you put into creating it.\n\nI'm currently working on a DayZ server called **REDPILL**, and I would like to ask for your permission to repack your mod into our server pack so that our players can use it without having to subscribe to it separately.\n\nWould you be willing to grant us permission to do so?\n\nAlso, if possible, could you share your Discord username or a Discord invitation link? It would be great to have a way to contact you directly in case we have any questions or need to discuss anything related to your mod.\n\nThank you for your time, and keep up the great work!\n\nBest regards,  \nREDPILL Server Team",
-      "developer": false,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-02T00:10:09Z",
-      "workshop_id": "3848417110",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
-      "classification": "repack request",
-      "first_observed": "2026-12-06T20:43:49.753713Z",
-      "last_observed": "2026-12-17T07:19:39.141800Z",
-      "developer_reply": false,
-      "possible_unanswered": true
     },
     {
       "comment_id": "569305916520884377",
@@ -396,7 +300,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-17T07:19:41.930037Z",
-      "last_observed": "2026-12-17T07:19:41.930037Z",
+      "last_observed": "2026-12-17T12:33:37.799796Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -412,7 +316,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "other",
       "first_observed": "2026-12-17T07:19:41.930037Z",
-      "last_observed": "2026-12-17T07:19:41.930037Z",
+      "last_observed": "2026-12-17T12:33:37.799796Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -428,7 +332,103 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "other",
       "first_observed": "2026-12-17T07:19:41.930037Z",
-      "last_observed": "2026-12-17T07:19:41.930037Z",
+      "last_observed": "2026-12-17T12:33:37.799796Z",
+      "developer_reply": false,
+      "possible_unanswered": true
+    },
+    {
+      "comment_id": "574934148152898238",
+      "author": "dayzadminredapple",
+      "text": "Hi MTVM, looks like all of your Products Promising.. Best Regards",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-05T11:16:48Z",
+      "workshop_id": "3850086943",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-07T01:34:06.971792Z",
+      "last_observed": "2026-12-17T12:33:39.262914Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "565927582465412098",
+      "author": "mtvmiles",
+      "text": "Permission is granted to repack any MTVM-prefixed mod into non-monetized server packs with credit. Reach out on Discord (@mtvmiles) if you run into any issues.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-10T11:30:09Z",
+      "workshop_id": "3848417110",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
+      "classification": "repack request",
+      "first_observed": "2026-12-10T19:58:34.562927Z",
+      "last_observed": "2026-12-17T12:33:42.180744Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "574934467727142943",
+      "author": "odin actual",
+      "text": "i would like to repack permission with full cradit going to mod creator",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-06T05:20:00Z",
+      "workshop_id": "3848417110",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
+      "classification": "repack request",
+      "first_observed": "2026-12-06T20:43:49.753713Z",
+      "last_observed": "2026-12-17T12:33:42.180744Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "574934148152859334",
+      "author": "Kentovckий",
+      "text": "hello! May I use your weapon mod?) I like your work!))",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-05T01:07:29Z",
+      "workshop_id": "3848417110",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-06T20:43:49.753713Z",
+      "last_observed": "2026-12-17T12:33:42.180744Z",
+      "developer_reply": false,
+      "possible_unanswered": true
+    },
+    {
+      "comment_id": "574934148152606633",
+      "author": "mtvmiles",
+      "text": "Hey, you have permission to repack any of my \"MTVM\" prefixed mods. You can contact me @mtvmiles on discord. :)",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-02T12:39:55Z",
+      "workshop_id": "3848417110",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
+      "classification": "repack request",
+      "first_observed": "2026-12-06T20:43:49.753713Z",
+      "last_observed": "2026-12-17T12:33:42.180744Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "574934148152561050",
+      "author": "payoutrivals",
+      "text": "Hello!\n\nFirst of all, thank you for your work on this mod. I really appreciate the time and effort you put into creating it.\n\nI'm currently working on a DayZ server called **REDPILL**, and I would like to ask for your permission to repack your mod into our server pack so that our players can use it without having to subscribe to it separately.\n\nWould you be willing to grant us permission to do so?\n\nAlso, if possible, could you share your Discord username or a Discord invitation link? It would be great to have a way to contact you directly in case we have any questions or need to discuss anything related to your mod.\n\nThank you for your time, and keep up the great work!\n\nBest regards,  \nREDPILL Server Team",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-02T00:10:09Z",
+      "workshop_id": "3848417110",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110&l=english",
+      "classification": "repack request",
+      "first_observed": "2026-12-06T20:43:49.753713Z",
+      "last_observed": "2026-12-17T12:33:42.180744Z",
       "developer_reply": false,
       "possible_unanswered": true
     }
