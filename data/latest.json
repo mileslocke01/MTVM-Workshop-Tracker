@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-17T16:34:33.721316Z",
-  "collected_at_local": "2026-12-17T13:04:33.721316-03:30",
+  "collected_at": "2026-12-17T19:33:11.732281Z",
+  "collected_at_local": "2026-12-17T16:03:11.732281-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
-  "collection_slot": "2026-12-17T15:00:00Z",
-  "collection_trigger": "schedule",
-  "collection_run_id": "50102611228",
+  "collection_slot": "2026-12-17T18:00:00Z",
+  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "50139379403",
   "discovery": {
     "status": "ok",
     "listed_items": 15,
@@ -67,7 +67,7 @@
       "conversion_pct": 37.1,
       "subscriber_peak": 67,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -152,6 +152,41 @@
       }
     },
     {
+      "name": "MTVM - MRP",
+      "id": "3856996783",
+      "title": "MTVM - MRP",
+      "tags": [
+        "Animation",
+        "Equipment",
+        "Mechanics",
+        "Sound",
+        "Weapon",
+        "Mod"
+      ],
+      "subscribers": 7,
+      "visitors": 150,
+      "favorites": 4,
+      "conversion_pct": 4.7,
+      "subscriber_peak": 7,
+      "delta_subscribers": 0,
+      "delta_visitors": 13,
+      "delta_favorites": 0,
+      "first_seen_at": "2026-12-16T03:28:04.900946Z",
+      "is_new": false,
+      "published_at": "2026-12-16T03:17:41Z",
+      "steam_updated_at": "2026-12-17T17:35:34Z",
+      "changes": {
+        "24h": null,
+        "7d": null,
+        "30d": null
+      },
+      "initial_counts": {
+        "subscribers": 1,
+        "visitors": 1,
+        "favorites": 1
+      }
+    },
+    {
       "name": "MTVM308",
       "id": "3842661346",
       "title": "MTVM - 308",
@@ -184,41 +219,6 @@
       }
     },
     {
-      "name": "MTVM - MRP",
-      "id": "3856996783",
-      "title": "MTVM - MRP",
-      "tags": [
-        "Animation",
-        "Equipment",
-        "Mechanics",
-        "Sound",
-        "Weapon",
-        "Mod"
-      ],
-      "subscribers": 7,
-      "visitors": 137,
-      "favorites": 4,
-      "conversion_pct": 5.1,
-      "subscriber_peak": 7,
-      "delta_subscribers": 0,
-      "delta_visitors": 9,
-      "delta_favorites": 0,
-      "first_seen_at": "2026-12-16T03:28:04.900946Z",
-      "is_new": false,
-      "published_at": "2026-12-16T03:17:41Z",
-      "steam_updated_at": "2026-12-17T13:30:57Z",
-      "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": null
-      },
-      "initial_counts": {
-        "subscribers": 1,
-        "visitors": 1,
-        "favorites": 1
-      }
-    },
-    {
       "name": "MTVM300WM",
       "id": "3845419659",
       "title": "MTVM - 300WM",
@@ -228,12 +228,12 @@
         "Mod"
       ],
       "subscribers": 29,
-      "visitors": 124,
+      "visitors": 125,
       "favorites": 6,
-      "conversion_pct": 23.4,
+      "conversion_pct": 23.2,
       "subscriber_peak": 31,
       "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -292,12 +292,12 @@
         "Mechanics",
         "Mod"
       ],
-      "subscribers": 18,
+      "subscribers": 19,
       "visitors": 110,
       "favorites": 7,
-      "conversion_pct": 16.4,
-      "subscriber_peak": 18,
-      "delta_subscribers": 0,
+      "conversion_pct": 17.3,
+      "subscriber_peak": 19,
+      "delta_subscribers": 1,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
@@ -331,7 +331,7 @@
       "conversion_pct": 21.0,
       "subscriber_peak": 23,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-28T05:45:06.978203Z",
       "is_new": false,
@@ -358,13 +358,13 @@
         "Weapon",
         "Mod"
       ],
-      "subscribers": 31,
-      "visitors": 102,
+      "subscribers": 32,
+      "visitors": 103,
       "favorites": 8,
-      "conversion_pct": 30.4,
+      "conversion_pct": 31.1,
       "subscriber_peak": 32,
-      "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "delta_subscribers": 1,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-30T15:05:46.327700Z",
       "is_new": false,
@@ -396,7 +396,7 @@
       "conversion_pct": 52.0,
       "subscriber_peak": 53,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -512,25 +512,25 @@
     }
   ],
   "totals": {
-    "subscribers": 567,
-    "visitors": 1858,
+    "subscribers": 569,
+    "visitors": 1873,
     "favorites": 102,
-    "conversion_pct": 30.5
+    "conversion_pct": 30.4
   },
   "goals": {
     "individual_target": 100,
     "leading_mod": "BRP",
     "individual_current": 76,
     "combined_target": 1000,
-    "combined_current": 567
+    "combined_current": 569
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-17T14:38:02.522201Z",
+      "reference_collected_at": "2026-12-17T16:34:33.721316Z",
       "comparable_items": 15,
       "comparable_delta": {
-        "subscribers": 0,
-        "visitors": 12,
+        "subscribers": 2,
+        "visitors": 15,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -545,8 +545,8 @@
         "favorites": 0
       },
       "total_delta": {
-        "subscribers": 0,
-        "visitors": 12,
+        "subscribers": 2,
+        "visitors": 15,
         "favorites": 0
       }
     },
@@ -602,7 +602,7 @@
     "portfolio": {
       "300": {
         "target": 300,
-        "current": 567,
+        "current": 569,
         "remaining": 0,
         "completion_pct": 100.0,
         "peak": 580,
@@ -610,7 +610,7 @@
       },
       "500": {
         "target": 500,
-        "current": 567,
+        "current": 569,
         "remaining": 0,
         "completion_pct": 100.0,
         "peak": 580,
@@ -618,9 +618,9 @@
       },
       "1000": {
         "target": 1000,
-        "current": 567,
-        "remaining": 433,
-        "completion_pct": 56.7,
+        "current": 569,
+        "remaining": 431,
+        "completion_pct": 56.9,
         "peak": 580,
         "ever_reached": false
       }
