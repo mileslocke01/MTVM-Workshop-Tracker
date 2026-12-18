@@ -1,22 +1,22 @@
 {
-  "collection_run_id": "50287320671",
-  "collection_slot": "2026-12-18T09:00:00Z",
-  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "50309146865",
+  "collection_slot": "2026-12-18T12:00:00Z",
+  "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-18T13:37:43.854763Z",
+  "fresh_until": "2026-12-18T15:52:35.417019Z",
   "direct": {
-    "collected_at": "2026-12-18T11:37:43.854763Z",
-    "collected_at_local": "2026-12-18T08:07:43.854763-03:30",
+    "collected_at": "2026-12-18T13:52:35.417019Z",
+    "collected_at_local": "2026-12-18T10:22:35.417019-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 581,
-      "visitors": 1942,
+      "subscribers": 586,
+      "visitors": 1952,
       "favorites": 105
     }
   },
   "indirect": {
-    "collected_at": "2026-12-18T11:37:43.854763Z",
-    "collected_at_local": "2026-12-18T08:07:43.854763-03:30",
+    "collected_at": "2026-12-18T13:52:35.417019Z",
+    "collected_at_local": "2026-12-18T10:22:35.417019-03:30",
     "listing_count": 6,
     "totals": {
       "subscribers": 423,
@@ -27,8 +27,8 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-18T11:37:43.854763Z",
-        "confirmed_at": "2026-12-18T11:37:44.019561Z"
+        "first_check": "2026-12-18T13:52:35.417019Z",
+        "confirmed_at": "2026-12-18T13:52:35.572638Z"
       }
     }
   },
@@ -36,8 +36,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 21,
     "totals": {
-      "subscribers": 1004,
-      "visitors": 2129,
+      "subscribers": 1009,
+      "visitors": 2139,
       "favorites": 106
     },
     "unique_people": null,
@@ -55,7 +55,7 @@
     {
       "id": "3856996783",
       "name": "MTVM - MRP",
-      "direct_subscribers": 10,
+      "direct_subscribers": 13,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -73,7 +73,7 @@
     {
       "id": "3843587482",
       "name": "MTVM338",
-      "direct_subscribers": 54,
+      "direct_subscribers": 53,
       "confirmed_pack_ids": [
         "3839315696"
       ],
@@ -140,14 +140,14 @@
     {
       "id": "3848417110",
       "name": "MTVM - 7.82 Warbird",
-      "direct_subscribers": 32,
+      "direct_subscribers": 33,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 56,
+      "direct_subscribers": 58,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -184,24 +184,24 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-18T11:39:29.783122Z",
-    "collected_at_local": "2026-12-18T08:09:29.783122-03:30",
-    "fresh_until": "2026-12-18T15:39:29.783122Z",
-    "collection_run_id": "50287320671",
+    "collected_at": "2026-12-18T13:54:21.918022Z",
+    "collected_at_local": "2026-12-18T10:24:21.918022-03:30",
+    "fresh_until": "2026-12-18T17:54:21.918022Z",
+    "collection_run_id": "50309146865",
     "metrics": {
-      "direct": 33,
+      "direct": 34,
       "indirect": 8,
-      "either": 41,
+      "either": 42,
       "both": 0,
-      "matched_in_this_collection": 16,
-      "last_known_only": 25,
-      "online_confirmed": 4,
-      "population": 8,
-      "population_reporting_servers": 16,
-      "capacity": 596,
-      "capacity_reporting_servers": 16,
+      "matched_in_this_collection": 21,
+      "last_known_only": 21,
+      "online_confirmed": 8,
+      "population": 13,
+      "population_reporting_servers": 21,
+      "capacity": 834,
+      "capacity_reporting_servers": 21,
       "countries": {
-        "Unknown": 25,
+        "Unknown": 26,
         "United Kingdom": 1,
         "Germany": 3,
         "United States": 10,
@@ -211,7 +211,7 @@
       "maps": {
         "chernarusplus": 14,
         "enoch": 2,
-        "nasdara": 4,
+        "nasdara": 5,
         "banov": 1,
         "nyheim": 1,
         "namalsk": 2,
