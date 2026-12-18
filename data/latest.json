@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-18T00:31:30.265764Z",
-  "collected_at_local": "2026-12-17T21:01:30.265764-03:30",
+  "collected_at": "2026-12-18T01:43:04.036765Z",
+  "collected_at_local": "2026-12-17T22:13:04.036765-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
   "collection_slot": "2026-12-18T00:00:00Z",
-  "collection_trigger": "schedule",
-  "collection_run_id": "50193074450",
+  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "50203436245",
   "discovery": {
     "status": "ok",
     "listed_items": 15,
@@ -35,7 +35,7 @@
       "conversion_pct": 31.5,
       "subscriber_peak": 77,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -58,6 +58,45 @@
         "subscribers": 55,
         "visitors": 199,
         "favorites": 5
+      }
+    },
+    {
+      "name": "MTVM - MRP",
+      "id": "3856996783",
+      "title": "MTVM - MRP",
+      "tags": [
+        "Animation",
+        "Equipment",
+        "Mechanics",
+        "Sound",
+        "Weapon",
+        "Mod"
+      ],
+      "subscribers": 8,
+      "visitors": 179,
+      "favorites": 6,
+      "conversion_pct": 4.5,
+      "subscriber_peak": 8,
+      "delta_subscribers": 0,
+      "delta_visitors": 4,
+      "delta_favorites": 2,
+      "first_seen_at": "2026-12-16T03:28:04.900946Z",
+      "is_new": false,
+      "published_at": "2026-12-16T03:17:41Z",
+      "steam_updated_at": "2026-12-17T23:09:43Z",
+      "changes": {
+        "24h": {
+          "subscribers": 3,
+          "visitors": 108,
+          "favorites": 2
+        },
+        "7d": null,
+        "30d": null
+      },
+      "initial_counts": {
+        "subscribers": 1,
+        "visitors": 1,
+        "favorites": 1
       }
     },
     {
@@ -98,45 +137,6 @@
         "subscribers": 44,
         "visitors": 119,
         "favorites": 6
-      }
-    },
-    {
-      "name": "MTVM - MRP",
-      "id": "3856996783",
-      "title": "MTVM - MRP",
-      "tags": [
-        "Animation",
-        "Equipment",
-        "Mechanics",
-        "Sound",
-        "Weapon",
-        "Mod"
-      ],
-      "subscribers": 8,
-      "visitors": 175,
-      "favorites": 4,
-      "conversion_pct": 4.6,
-      "subscriber_peak": 8,
-      "delta_subscribers": 0,
-      "delta_visitors": 3,
-      "delta_favorites": 0,
-      "first_seen_at": "2026-12-16T03:28:04.900946Z",
-      "is_new": false,
-      "published_at": "2026-12-16T03:17:41Z",
-      "steam_updated_at": "2026-12-17T23:09:43Z",
-      "changes": {
-        "24h": {
-          "subscribers": 3,
-          "visitors": 104,
-          "favorites": 0
-        },
-        "7d": null,
-        "30d": null
-      },
-      "initial_counts": {
-        "subscribers": 1,
-        "visitors": 1,
-        "favorites": 1
       }
     },
     {
@@ -197,7 +197,7 @@
       "conversion_pct": 24.5,
       "subscriber_peak": 38,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -272,12 +272,12 @@
         "Mod"
       ],
       "subscribers": 29,
-      "visitors": 125,
+      "visitors": 126,
       "favorites": 6,
-      "conversion_pct": 23.2,
+      "conversion_pct": 23.0,
       "subscriber_peak": 31,
       "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -286,12 +286,12 @@
       "changes": {
         "24h": {
           "subscribers": -1,
-          "visitors": 1,
+          "visitors": 2,
           "favorites": 0
         },
         "7d": {
           "subscribers": 1,
-          "visitors": 7,
+          "visitors": 8,
           "favorites": 0
         },
         "30d": null
@@ -353,12 +353,12 @@
         "Mod"
       ],
       "subscribers": 19,
-      "visitors": 110,
+      "visitors": 111,
       "favorites": 7,
-      "conversion_pct": 17.3,
+      "conversion_pct": 17.1,
       "subscriber_peak": 19,
       "delta_subscribers": 0,
-      "delta_visitors": 0,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
       "is_new": false,
@@ -367,12 +367,12 @@
       "changes": {
         "24h": {
           "subscribers": 2,
-          "visitors": 3,
+          "visitors": 4,
           "favorites": 0
         },
         "7d": {
           "subscribers": 6,
-          "visitors": 18,
+          "visitors": 19,
           "favorites": 2
         },
         "30d": null
@@ -399,7 +399,7 @@
       "conversion_pct": 20.8,
       "subscriber_peak": 23,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-28T05:45:06.978203Z",
       "is_new": false,
@@ -561,7 +561,7 @@
       "conversion_pct": 22.7,
       "subscriber_peak": 19,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -629,9 +629,9 @@
   ],
   "totals": {
     "subscribers": 573,
-    "visitors": 1908,
-    "favorites": 102,
-    "conversion_pct": 30.0
+    "visitors": 1914,
+    "favorites": 104,
+    "conversion_pct": 29.9
   },
   "goals": {
     "individual_target": 100,
@@ -642,12 +642,12 @@
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-17T22:48:33.092897Z",
+      "reference_collected_at": "2026-12-18T00:31:30.265764Z",
       "comparable_items": 15,
       "comparable_delta": {
         "subscribers": 0,
-        "visitors": 7,
-        "favorites": 0
+        "visitors": 6,
+        "favorites": 2
       },
       "new_item_ids": [],
       "new_item_initial_counts": {
@@ -662,8 +662,8 @@
       },
       "total_delta": {
         "subscribers": 0,
-        "visitors": 7,
-        "favorites": 0
+        "visitors": 6,
+        "favorites": 2
       }
     },
     "24h": {
@@ -671,8 +671,8 @@
       "comparable_items": 15,
       "comparable_delta": {
         "subscribers": 0,
-        "visitors": 135,
-        "favorites": 2
+        "visitors": 141,
+        "favorites": 4
       },
       "new_item_ids": [],
       "new_item_initial_counts": {
@@ -687,8 +687,8 @@
       },
       "total_delta": {
         "subscribers": 0,
-        "visitors": 135,
-        "favorites": 2
+        "visitors": 141,
+        "favorites": 4
       }
     },
     "7d": {
@@ -696,7 +696,7 @@
       "comparable_items": 14,
       "comparable_delta": {
         "subscribers": 70,
-        "visitors": 249,
+        "visitors": 251,
         "favorites": 5
       },
       "new_item_ids": [
@@ -709,13 +709,13 @@
       },
       "new_item_change_since_first_seen": {
         "subscribers": 7,
-        "visitors": 174,
-        "favorites": 3
+        "visitors": 178,
+        "favorites": 5
       },
       "total_delta": {
         "subscribers": 78,
-        "visitors": 424,
-        "favorites": 9
+        "visitors": 430,
+        "favorites": 11
       }
     },
     "30d": null

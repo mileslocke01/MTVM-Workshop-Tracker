@@ -2,11 +2,11 @@
 
 **573 direct subscriptions** · **423 confirmed-pack subscriptions** · **6 measured packs**
 
-**Direct collection** · December 17, 2026 at 21:01:30 NST · Steam Workshop API
+**Direct collection** · December 17, 2026 at 22:13:04 NST · Steam Workshop API
 
-**Repack collection** · December 17, 2026 at 21:01:30 NST · Steam Workshop API
+**Repack collection** · December 17, 2026 at 22:13:04 NST · Steam Workshop API
 
-**Repack comparison** · December 17, 2026 at 19:18:33 NST · Steam Workshop API
+**Repack comparison** · December 17, 2026 at 21:01:30 NST · Steam Workshop API
 
 **Portfolio repack change** · +0 subscriptions
 
@@ -19,8 +19,8 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 | Original mod | Direct subscriptions | Confirmed packs | Pack subscriptions | Pack change |
 |---|---:|---:|---:|---:|
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 76 | 0 | 0 | +0 |
-| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 66 | 3 | 68 | +0 |
 | [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 8 | 0 | 0 | +0 |
+| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 66 | 3 | 68 | +0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 53 | 1 | 0 | +0 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 37 | 4 | 369 | +0 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 61 | 3 | 68 | +0 |
