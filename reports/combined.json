@@ -1,12 +1,12 @@
 {
-  "collection_run_id": "50379093171",
+  "collection_run_id": "50382494134",
   "collection_slot": "2026-12-18T18:00:00Z",
-  "collection_trigger": "workflow_dispatch",
+  "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-18T22:12:04.042503Z",
+  "fresh_until": "2026-12-18T22:31:54.459638Z",
   "direct": {
-    "collected_at": "2026-12-18T20:12:04.042503Z",
-    "collected_at_local": "2026-12-18T16:42:04.042503-03:30",
+    "collected_at": "2026-12-18T20:31:54.459638Z",
+    "collected_at_local": "2026-12-18T17:01:54.459638-03:30",
     "listing_count": 15,
     "totals": {
       "subscribers": 595,
@@ -15,8 +15,8 @@
     }
   },
   "indirect": {
-    "collected_at": "2026-12-18T20:12:04.042503Z",
-    "collected_at_local": "2026-12-18T16:42:04.042503-03:30",
+    "collected_at": "2026-12-18T20:31:54.459638Z",
+    "collected_at_local": "2026-12-18T17:01:54.459638-03:30",
     "listing_count": 6,
     "totals": {
       "subscribers": 425,
@@ -27,8 +27,8 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-18T20:12:04.042503Z",
-        "confirmed_at": "2026-12-18T20:12:04.314202Z"
+        "first_check": "2026-12-18T20:31:54.459638Z",
+        "confirmed_at": "2026-12-18T20:31:54.655234Z"
       }
     }
   },
@@ -184,22 +184,22 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-18T17:14:13.514116Z",
-    "collected_at_local": "2026-12-18T13:44:13.514116-03:30",
-    "fresh_until": "2026-12-18T21:14:13.514116Z",
-    "collection_run_id": "50346617057",
+    "collected_at": "2026-12-18T20:33:43.186379Z",
+    "collected_at_local": "2026-12-18T17:03:43.186379-03:30",
+    "fresh_until": "2026-12-19T00:33:43.186379Z",
+    "collection_run_id": "50382494134",
     "metrics": {
       "direct": 34,
       "indirect": 8,
       "either": 42,
       "both": 0,
-      "matched_in_this_collection": 19,
-      "last_known_only": 23,
-      "online_confirmed": 5,
+      "matched_in_this_collection": 21,
+      "last_known_only": 21,
+      "online_confirmed": 8,
       "population": 14,
-      "population_reporting_servers": 19,
-      "capacity": 634,
-      "capacity_reporting_servers": 19,
+      "population_reporting_servers": 21,
+      "capacity": 834,
+      "capacity_reporting_servers": 21,
       "countries": {
         "Unknown": 26,
         "United Kingdom": 1,
