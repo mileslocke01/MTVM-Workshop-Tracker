@@ -1,22 +1,22 @@
 {
-  "collection_run_id": "50504963310",
-  "collection_slot": "2026-12-19T15:00:00Z",
+  "collection_run_id": "50532028584",
+  "collection_slot": "2026-12-19T18:00:00Z",
   "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-19T17:28:26.192310Z",
+  "fresh_until": "2026-12-19T21:50:06.093118Z",
   "direct": {
-    "collected_at": "2026-12-19T15:28:26.192310Z",
-    "collected_at_local": "2026-12-19T11:58:26.192310-03:30",
+    "collected_at": "2026-12-19T19:50:06.093118Z",
+    "collected_at_local": "2026-12-19T16:20:06.093118-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 609,
-      "visitors": 2033,
-      "favorites": 107
+      "subscribers": 635,
+      "visitors": 2083,
+      "favorites": 111
     }
   },
   "indirect": {
-    "collected_at": "2026-12-19T15:28:26.192310Z",
-    "collected_at_local": "2026-12-19T11:58:26.192310-03:30",
+    "collected_at": "2026-12-19T19:50:06.093118Z",
+    "collected_at_local": "2026-12-19T16:20:06.093118-03:30",
     "listing_count": 5,
     "totals": {
       "subscribers": 419,
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-19T15:28:26.192310Z",
-        "confirmed_at": "2026-12-19T15:28:26.376352Z"
+        "first_check": "2026-12-19T19:50:06.093118Z",
+        "confirmed_at": "2026-12-19T19:50:06.275854Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-19T15:28:26.192310Z",
-        "confirmed_at": "2026-12-19T15:28:26.376352Z"
+        "first_check": "2026-12-19T19:50:06.093118Z",
+        "confirmed_at": "2026-12-19T19:50:06.275854Z"
       }
     }
   },
@@ -41,9 +41,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 1028,
-      "visitors": 2211,
-      "favorites": 108
+      "subscribers": 1054,
+      "visitors": 2261,
+      "favorites": 112
     },
     "unique_people": null,
     "server_installations": null,
@@ -53,7 +53,7 @@
     {
       "id": "3856996783",
       "name": "MTVM - MRP",
-      "direct_subscribers": 21,
+      "direct_subscribers": 30,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -67,12 +67,12 @@
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 66,
+      "direct_subscribers": 67,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 64
+      "indirect_subscribers": 65
     },
     {
       "id": "3843587482",
@@ -86,7 +86,7 @@
     {
       "id": "3842450523",
       "name": "MTVM408",
-      "direct_subscribers": 38,
+      "direct_subscribers": 39,
       "confirmed_pack_ids": [
         "3760914787",
         "3832533759",
@@ -103,12 +103,12 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 64
+      "indirect_subscribers": 65
     },
     {
       "id": "3845419659",
       "name": "MTVM300WM",
-      "direct_subscribers": 29,
+      "direct_subscribers": 31,
       "confirmed_pack_ids": [
         "3839315696"
       ],
@@ -117,7 +117,7 @@
     {
       "id": "3842230025",
       "name": "MTVM50",
-      "direct_subscribers": 43,
+      "direct_subscribers": 46,
       "confirmed_pack_ids": [
         "3760914787",
         "3827514401",
@@ -143,19 +143,19 @@
     {
       "id": "3847135921",
       "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 23,
+      "direct_subscribers": 25,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 67,
+      "direct_subscribers": 75,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 64
+      "indirect_subscribers": 65
     },
     {
       "id": "3843872999",
@@ -182,46 +182,47 @@
       "confirmed_pack_ids": [
         "3832533759"
       ],
-      "indirect_subscribers": 64
+      "indirect_subscribers": 65
     }
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-19T15:30:13.069699Z",
-    "collected_at_local": "2026-12-19T12:00:13.069699-03:30",
-    "fresh_until": "2026-12-19T19:30:13.069699Z",
-    "collection_run_id": "50504963310",
+    "collected_at": "2026-12-19T19:51:56.166364Z",
+    "collected_at_local": "2026-12-19T16:21:56.166364-03:30",
+    "fresh_until": "2026-12-19T23:51:56.166364Z",
+    "collection_run_id": "50532028584",
     "metrics": {
-      "direct": 34,
+      "direct": 37,
       "indirect": 8,
-      "either": 42,
+      "either": 45,
       "both": 0,
-      "matched_in_this_collection": 17,
-      "last_known_only": 25,
-      "online_confirmed": 5,
-      "population": 0,
-      "population_reporting_servers": 17,
-      "capacity": 606,
-      "capacity_reporting_servers": 17,
+      "matched_in_this_collection": 21,
+      "last_known_only": 24,
+      "online_confirmed": 8,
+      "population": 16,
+      "population_reporting_servers": 21,
+      "capacity": 633,
+      "capacity_reporting_servers": 21,
       "countries": {
-        "Unknown": 26,
+        "Unknown": 27,
+        "United States": 11,
         "United Kingdom": 1,
-        "Germany": 3,
-        "United States": 10,
+        "Germany": 4,
         "Czechia": 1,
         "France": 1
       },
       "maps": {
-        "chernarusplus": 15,
+        "chernarusplus": 16,
         "enoch": 2,
         "nasdara": 4,
         "banov": 1,
         "nyheim": 1,
         "namalsk": 2,
         "deerisle": 1,
+        "Livonia": 1,
         "Banov": 1,
         "Nasdara": 4,
-        "Chernarus": 10,
+        "Chernarus": 11,
         "Nyheim": 1
       }
     },

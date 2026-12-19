@@ -1,11 +1,11 @@
 # Public Workshop comments
 
-2026-12-19T15:29:46.560106Z
+2026-12-19T19:51:23.306211Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
 
-**0 new or edited comments**
+**3 new or edited comments**
 
 ## MTVM - 338
 
@@ -70,10 +70,19 @@ Developer replies require a verified creator identifier and an explicit parent c
 
 ## MTVM - 308
 
+- [2026-12-19T19:24:28Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english) · mtvmiles · other, developer
+  > I can do a couple wood models, no sweat..
+
 - [2026-12-13T14:56:47Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english) · Billy Herrington · other
   > This is really solid, my only wish is that there was a version with some wood furniture. I have a thing for civilian firearms, and there aren&#x27;t that many mods that add them for dayz.
 
 ## MTVM - MRP
+
+- [2026-12-19T18:42:40Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · mtvmiles · other, developer
+  > Yeah, go for it. I have two more AR/DMR families coming tomorrow.
+
+- [2026-12-19T17:40:29Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · XorroX · feedback, possible unanswered
+  > youre fine with packing it in servermod? looks great!!
 
 - [2026-12-16T17:33:51Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · KakTyc · feedback
   > Thank you very much
@@ -91,8 +100,8 @@ Developer replies require a verified creator identifier and an explicit parent c
 - 3842230025: No verified public thread
 - 3848417110: No verified public thread
 - 3847135921: No verified public thread
-- 3843276988: No verified public thread
-- 3843872999: HTTP Error 429: Too Many Requests
+- 3843276988: HTTP Error 429: Too Many Requests
+- 3843872999: Public scan budget exhausted
 - 3845419090: Public scan budget exhausted
 - 3846225397: Public scan budget exhausted
 - 3842888540: Public scan budget exhausted
