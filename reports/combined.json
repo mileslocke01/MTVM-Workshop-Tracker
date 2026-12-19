@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "50446785898",
-  "collection_slot": "2026-12-19T03:00:00Z",
+  "collection_run_id": "50473853720",
+  "collection_slot": "2026-12-19T09:00:00Z",
   "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-19T07:04:54.678493Z",
+  "fresh_until": "2026-12-19T12:02:04.618694Z",
   "direct": {
-    "collected_at": "2026-12-19T05:04:54.678493Z",
-    "collected_at_local": "2026-12-19T01:34:54.678493-03:30",
+    "collected_at": "2026-12-19T10:02:04.618694Z",
+    "collected_at_local": "2026-12-19T06:32:04.618694-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 605,
-      "visitors": 2003,
-      "favorites": 105
+      "subscribers": 606,
+      "visitors": 2015,
+      "favorites": 106
     }
   },
   "indirect": {
-    "collected_at": "2026-12-19T05:04:54.678493Z",
-    "collected_at_local": "2026-12-19T01:34:54.678493-03:30",
+    "collected_at": "2026-12-19T10:02:04.618694Z",
+    "collected_at_local": "2026-12-19T06:32:04.618694-03:30",
     "listing_count": 6,
     "totals": {
-      "subscribers": 426,
+      "subscribers": 424,
       "visitors": 187,
       "favorites": 1
     },
@@ -27,8 +27,8 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-19T05:04:54.678493Z",
-        "confirmed_at": "2026-12-19T05:04:54.886855Z"
+        "first_check": "2026-12-19T10:02:04.618694Z",
+        "confirmed_at": "2026-12-19T10:02:04.785128Z"
       }
     }
   },
@@ -36,9 +36,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 21,
     "totals": {
-      "subscribers": 1031,
-      "visitors": 2190,
-      "favorites": 106
+      "subscribers": 1030,
+      "visitors": 2202,
+      "favorites": 107
     },
     "unique_people": null,
     "server_installations": null,
@@ -46,16 +46,16 @@
   },
   "mods": [
     {
-      "id": "3818579618",
-      "name": "BRP",
-      "direct_subscribers": 76,
+      "id": "3856996783",
+      "name": "MTVM - MRP",
+      "direct_subscribers": 21,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
-      "id": "3856996783",
-      "name": "MTVM - MRP",
-      "direct_subscribers": 21,
+      "id": "3818579618",
+      "name": "BRP",
+      "direct_subscribers": 76,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -73,7 +73,7 @@
     {
       "id": "3843587482",
       "name": "MTVM338",
-      "direct_subscribers": 53,
+      "direct_subscribers": 54,
       "confirmed_pack_ids": [
         "3839315696"
       ],
@@ -89,7 +89,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 372
+      "indirect_subscribers": 371
     },
     {
       "id": "3842661346",
@@ -121,7 +121,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 410
+      "indirect_subscribers": 408
     },
     {
       "id": "3850086943",
@@ -184,10 +184,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-19T05:06:40.022093Z",
-    "collected_at_local": "2026-12-19T01:36:40.022093-03:30",
-    "fresh_until": "2026-12-19T09:06:40.022093Z",
-    "collection_run_id": "50446785898",
+    "collected_at": "2026-12-19T10:03:50.112849Z",
+    "collected_at_local": "2026-12-19T06:33:50.112849-03:30",
+    "fresh_until": "2026-12-19T14:03:50.112849Z",
+    "collection_run_id": "50473853720",
     "metrics": {
       "direct": 34,
       "indirect": 8,
@@ -195,10 +195,10 @@
       "both": 0,
       "matched_in_this_collection": 19,
       "last_known_only": 23,
-      "online_confirmed": 5,
-      "population": 4,
+      "online_confirmed": 7,
+      "population": 11,
       "population_reporting_servers": 19,
-      "capacity": 646,
+      "capacity": 714,
       "capacity_reporting_servers": 19,
       "countries": {
         "Unknown": 26,
