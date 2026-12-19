@@ -34,7 +34,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/75075b78c41e6b0b6c951d1cff56cb52a62d8e69/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
@@ -53,10 +53,6 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 - Ammo · Steam update Dec 15, 2026 10:40 PM NST · 72h · 2:53:57 late · 67 (+17) subs
 - 408 · Steam update Dec 15, 2026 10:26 PM NST · 72h · 3:08:38 late · 38 (+1) subs
 - 50 · Release Nov 18, 2026 10:01 PM NST · 30d · 3:33:23 late · 43 (—) subs
-- MTVM - MRP · Mechanics · Most Popular (One Week) · 13 → #12
-- Budget Rifle Pack - 1.30.6 · Weapon · Most Popular (One Week) · 52 → #53
-- MTVM - 308 · Weapon · Most Popular (One Week) · 42 → #43
-- MTVM - 7.82 Warbird · Weapon · Most Popular (One Week) · 41 → #42
 
 ## 4. Distribution and adoption
 
@@ -79,7 +75,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 - Direct · 605/500 · 121.0% · 0 remaining
 - Direct · 605/1000 · 60.5% · 395 remaining
 
-Workflow · in_progress at render time · Last completed #191 success
+Workflow · in_progress at render time · Last completed #192 success
 
 - Workshop expires Dec 19, 2026 03:34:54 AM NST
 - Server scan · Dec 19, 2026 01:36:40 AM NST · fresh
@@ -88,7 +84,7 @@ Workflow · in_progress at render time · Last completed #191 success
 - DZSA Launcher · partial
 - Candidates · ok · Dec 19, 2026 01:34:55 AM NST
 - Collections · ok · Dec 19, 2026 01:34:55 AM NST
-- Rankings · partial  · 0:01:19 · Tag Review trend page 1: Missing Workshop tag
-- Comments · partial  · 0:00:46 · 3818579618: No verified public thread
+- Rankings · partial  · 1:34:56 · Tag Review trend page 1: Missing Workshop tag
+- Comments · partial  · 1:34:23 · 3818579618: No verified public thread
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/75075b78c41e6b0b6c951d1cff56cb52a62d8e69/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/75075b78c41e6b0b6c951d1cff56cb52a62d8e69/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/75075b78c41e6b0b6c951d1cff56cb52a62d8e69/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)
