@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "50673453842",
+  "collection_run_id": "50677451264",
   "collection_slot": "2026-12-20T18:00:00Z",
-  "collection_trigger": "schedule",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-20T22:05:01.890798Z",
+  "fresh_until": "2026-12-20T22:42:56.705068Z",
   "direct": {
-    "collected_at": "2026-12-20T20:05:01.890798Z",
-    "collected_at_local": "2026-12-20T16:35:01.890798-03:30",
+    "collected_at": "2026-12-20T20:42:56.705068Z",
+    "collected_at_local": "2026-12-20T17:12:56.705068-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 720,
-      "visitors": 2479,
+      "subscribers": 721,
+      "visitors": 2493,
       "favorites": 138
     }
   },
   "indirect": {
-    "collected_at": "2026-12-20T20:05:01.890798Z",
-    "collected_at_local": "2026-12-20T16:35:01.890798-03:30",
+    "collected_at": "2026-12-20T20:42:56.705068Z",
+    "collected_at_local": "2026-12-20T17:12:56.705068-03:30",
     "listing_count": 5,
     "totals": {
-      "subscribers": 423,
+      "subscribers": 421,
       "visitors": 181,
       "favorites": 1
     },
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-20T20:05:01.890798Z",
-        "confirmed_at": "2026-12-20T20:05:02.079703Z"
+        "first_check": "2026-12-20T20:42:56.705068Z",
+        "confirmed_at": "2026-12-20T20:42:56.888141Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-20T20:05:01.890798Z",
-        "confirmed_at": "2026-12-20T20:05:02.079703Z"
+        "first_check": "2026-12-20T20:42:56.705068Z",
+        "confirmed_at": "2026-12-20T20:42:56.888141Z"
       }
     }
   },
@@ -41,8 +41,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 1143,
-      "visitors": 2660,
+      "subscribers": 1142,
+      "visitors": 2674,
       "favorites": 139
     },
     "unique_people": null,
@@ -93,12 +93,12 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 375
+      "indirect_subscribers": 373
     },
     {
       "id": "3842661346",
       "name": "MTVM308",
-      "direct_subscribers": 62,
+      "direct_subscribers": 63,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -116,19 +116,19 @@
       "indirect_subscribers": 68
     },
     {
+      "id": "3847135921",
+      "name": "MTVM - ULR Scopes",
+      "direct_subscribers": 30,
+      "confirmed_pack_ids": [],
+      "indirect_subscribers": 0
+    },
+    {
       "id": "3845419659",
       "name": "MTVM300WM",
       "direct_subscribers": 31,
       "confirmed_pack_ids": [
         "3839315696"
       ],
-      "indirect_subscribers": 0
-    },
-    {
-      "id": "3847135921",
-      "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 30,
-      "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
@@ -141,7 +141,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 413
+      "indirect_subscribers": 411
     },
     {
       "id": "3850086943",
@@ -187,22 +187,22 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-20T20:06:41.385919Z",
-    "collected_at_local": "2026-12-20T16:36:41.385919-03:30",
-    "fresh_until": "2026-12-21T00:06:41.385919Z",
-    "collection_run_id": "50673453842",
+    "collected_at": "2026-12-20T20:44:41.996977Z",
+    "collected_at_local": "2026-12-20T17:14:41.996977-03:30",
+    "fresh_until": "2026-12-21T00:44:41.996977Z",
+    "collection_run_id": "50677451264",
     "metrics": {
       "direct": 42,
       "indirect": 8,
       "either": 50,
       "both": 0,
-      "matched_in_this_collection": 19,
-      "last_known_only": 31,
-      "online_confirmed": 5,
-      "population": 14,
-      "population_reporting_servers": 19,
-      "capacity": 696,
-      "capacity_reporting_servers": 19,
+      "matched_in_this_collection": 22,
+      "last_known_only": 28,
+      "online_confirmed": 8,
+      "population": 12,
+      "population_reporting_servers": 22,
+      "capacity": 724,
+      "capacity_reporting_servers": 22,
       "countries": {
         "Unknown": 29,
         "United States": 12,
