@@ -1,24 +1,21 @@
 {
-  "attempted_at": "2026-12-19T19:51:08.431367Z",
-  "run_id": "50532028584",
+  "attempted_at": "2026-12-20T00:50:15.818672Z",
+  "run_id": "50561402722",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
     "3818579618: No verified public thread",
-    "3842684301: No verified public thread",
     "3843587482: No verified public thread",
     "3845419659: No verified public thread",
     "3842230025: No verified public thread",
     "3848417110: No verified public thread",
-    "3847135921: No verified public thread",
-    "3843276988: HTTP Error 429: Too Many Requests",
-    "3843872999: Public scan budget exhausted",
+    "3843872999: HTTP Error 429: Too Many Requests",
     "3845419090: Public scan budget exhausted",
     "3846225397: Public scan budget exhausted",
     "3842888540: Public scan budget exhausted"
   ],
-  "collected_at": "2026-12-19T19:51:23.306211Z",
-  "fresh_until": "2026-12-19T22:51:23.306211Z",
+  "collected_at": "2026-12-20T00:50:35.724604Z",
+  "fresh_until": "2026-12-20T03:50:35.724604Z",
   "items": {
     "3856996783": {
       "title": "MTVM - MRP",
@@ -52,12 +49,12 @@
       "title": "MTVM - 50",
       "collection": false
     },
-    "3850086943": {
-      "title": "MTVM - Scaled Ragdolls",
-      "collection": false
-    },
     "3848417110": {
       "title": "MTVM - 7.82 Warbird",
+      "collection": false
+    },
+    "3850086943": {
+      "title": "MTVM - Scaled Ragdolls",
       "collection": false
     },
     "3847135921": {
@@ -89,33 +86,70 @@
     {
       "id": "3856996783",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
-      "retrieved_at": "2026-12-19T19:51:11.513480Z",
+      "retrieved_at": "2026-12-20T00:50:18.909146Z",
       "scope": "visible item page",
-      "visible": 5
+      "visible": 6
+    },
+    {
+      "id": "3842684301",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
+      "retrieved_at": "2026-12-20T00:50:22.031723Z",
+      "scope": "visible item page",
+      "visible": 1
     },
     {
       "id": "3842450523",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
-      "retrieved_at": "2026-12-19T19:51:17.420171Z",
+      "retrieved_at": "2026-12-20T00:50:25.081135Z",
       "scope": "visible item page",
       "visible": 4
     },
     {
       "id": "3842661346",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
-      "retrieved_at": "2026-12-19T19:51:18.855862Z",
+      "retrieved_at": "2026-12-20T00:50:26.656590Z",
       "scope": "visible item page",
       "visible": 2
     },
     {
       "id": "3850086943",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943&l=english",
-      "retrieved_at": "2026-12-19T19:51:23.306211Z",
+      "retrieved_at": "2026-12-20T00:50:32.645465Z",
+      "scope": "visible item page",
+      "visible": 1
+    },
+    {
+      "id": "3847135921",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921&l=english",
+      "retrieved_at": "2026-12-20T00:50:34.173009Z",
+      "scope": "visible item page",
+      "visible": 1
+    },
+    {
+      "id": "3843276988",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988&l=english",
+      "retrieved_at": "2026-12-20T00:50:35.724604Z",
       "scope": "visible item page",
       "visible": 1
     }
   ],
   "comments": [
+    {
+      "comment_id": "519766672717931280",
+      "author": "Honda",
+      "text": "Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-20T00:40:41Z",
+      "workshop_id": "3856996783",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
+      "classification": "feedback",
+      "first_observed": "2026-12-20T00:50:18.909146Z",
+      "last_observed": "2026-12-20T00:50:18.909146Z",
+      "developer_reply": false,
+      "possible_unanswered": true
+    },
     {
       "comment_id": "519766412987002740",
       "author": "mtvmiles",
@@ -128,7 +162,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "other",
       "first_observed": "2026-12-19T19:51:11.513480Z",
-      "last_observed": "2026-12-19T19:51:11.513480Z",
+      "last_observed": "2026-12-20T00:50:18.909146Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -144,7 +178,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-19T19:51:11.513480Z",
-      "last_observed": "2026-12-19T19:51:11.513480Z",
+      "last_observed": "2026-12-20T00:50:18.909146Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -160,7 +194,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-17T07:19:41.930037Z",
-      "last_observed": "2026-12-19T19:51:11.513480Z",
+      "last_observed": "2026-12-20T00:50:18.909146Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -176,7 +210,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "other",
       "first_observed": "2026-12-17T07:19:41.930037Z",
-      "last_observed": "2026-12-19T19:51:11.513480Z",
+      "last_observed": "2026-12-20T00:50:18.909146Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -192,7 +226,23 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "other",
       "first_observed": "2026-12-17T07:19:41.930037Z",
-      "last_observed": "2026-12-19T19:51:11.513480Z",
+      "last_observed": "2026-12-20T00:50:18.909146Z",
+      "developer_reply": false,
+      "possible_unanswered": true
+    },
+    {
+      "comment_id": "519766672717931355",
+      "author": "Honda",
+      "text": "Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-20T00:41:27Z",
+      "workshop_id": "3842684301",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
+      "classification": "feedback",
+      "first_observed": "2026-12-20T00:50:22.031723Z",
+      "last_observed": "2026-12-20T00:50:22.031723Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -208,13 +258,13 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "compatibility question",
       "first_observed": "2026-12-07T01:33:56.740752Z",
-      "last_observed": "2026-12-19T19:51:17.420171Z",
+      "last_observed": "2026-12-20T00:50:25.081135Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
     {
       "comment_id": "574934467727206777",
-      "author": "Tesco Clubcard",
+      "author": "Morrisons Security",
       "text": "fixed saaid issue, what is was is the file contains 2 sets of pbos, the main ones and the additional ones, as soonas i removed the additional ones it worked",
       "developer": false,
       "reply_to": null,
@@ -224,7 +274,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-19T19:51:17.420171Z",
+      "last_observed": "2026-12-20T00:50:25.081135Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -240,13 +290,13 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-19T19:51:17.420171Z",
+      "last_observed": "2026-12-20T00:50:25.081135Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
     {
       "comment_id": "574933780658245738",
-      "author": "Tesco Clubcard",
+      "author": "Morrisons Security",
       "text": "mod for me only shows the bullets, no guns",
       "developer": false,
       "reply_to": null,
@@ -256,7 +306,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-19T19:51:17.420171Z",
+      "last_observed": "2026-12-20T00:50:25.081135Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -272,7 +322,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-19T19:51:18.855862Z",
-      "last_observed": "2026-12-19T19:51:18.855862Z",
+      "last_observed": "2026-12-20T00:50:26.656590Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -288,7 +338,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-13T17:34:02.638676Z",
-      "last_observed": "2026-12-19T19:51:18.855862Z",
+      "last_observed": "2026-12-20T00:50:26.656590Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -304,62 +354,60 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943&l=english",
       "classification": "other",
       "first_observed": "2026-12-07T01:34:06.971792Z",
-      "last_observed": "2026-12-19T19:51:23.306211Z",
+      "last_observed": "2026-12-20T00:50:32.645465Z",
       "developer_reply": false,
       "possible_unanswered": false
+    },
+    {
+      "comment_id": "519766672717931312",
+      "author": "Honda",
+      "text": "Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-20T00:41:01Z",
+      "workshop_id": "3847135921",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921&l=english",
+      "classification": "feedback",
+      "first_observed": "2026-12-20T00:50:34.173009Z",
+      "last_observed": "2026-12-20T00:50:34.173009Z",
+      "developer_reply": false,
+      "possible_unanswered": true
+    },
+    {
+      "comment_id": "519766672717931336",
+      "author": "Honda",
+      "text": "Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-20T00:41:14Z",
+      "workshop_id": "3843276988",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988&l=english",
+      "classification": "feedback",
+      "first_observed": "2026-12-20T00:50:35.724604Z",
+      "last_observed": "2026-12-20T00:50:35.724604Z",
+      "developer_reply": false,
+      "possible_unanswered": true
     }
   ],
   "changes": [
     {
       "change": "new",
-      "comment_id": "519766412987002740",
-      "author": "mtvmiles",
-      "text": "Yeah, go for it. I have two more AR/DMR families coming tomorrow.",
-      "developer": true,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-19T18:42:40Z",
-      "workshop_id": "3856996783",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
-      "classification": "other",
-      "first_observed": "2026-12-19T19:51:11.513480Z",
-      "last_observed": "2026-12-19T19:51:11.513480Z",
-      "developer_reply": false,
-      "possible_unanswered": false
-    },
-    {
-      "change": "new",
-      "comment_id": "519766412986996775",
-      "author": "XorroX",
-      "text": "youre fine with packing it in servermod? looks great!!",
+      "comment_id": "519766672717931280",
+      "author": "Honda",
+      "text": "Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.",
       "developer": false,
       "reply_to": null,
       "edited": false,
-      "published_at": "2026-12-19T17:40:29Z",
+      "published_at": "2026-12-20T00:40:41Z",
       "workshop_id": "3856996783",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "feedback",
-      "first_observed": "2026-12-19T19:51:11.513480Z",
-      "last_observed": "2026-12-19T19:51:11.513480Z",
+      "first_observed": "2026-12-20T00:50:18.909146Z",
+      "last_observed": "2026-12-20T00:50:18.909146Z",
       "developer_reply": false,
       "possible_unanswered": true
-    },
-    {
-      "change": "new",
-      "comment_id": "519766412987006584",
-      "author": "mtvmiles",
-      "text": "I can do a couple wood models, no sweat..",
-      "developer": true,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-19T19:24:28Z",
-      "workshop_id": "3842661346",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
-      "classification": "other",
-      "first_observed": "2026-12-19T19:51:18.855862Z",
-      "last_observed": "2026-12-19T19:51:18.855862Z",
-      "developer_reply": false,
-      "possible_unanswered": false
     }
   ]
 }

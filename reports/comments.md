@@ -1,11 +1,11 @@
 # Public Workshop comments
 
-2026-12-19T19:51:23.306211Z
+2026-12-20T00:50:35.724604Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
 
-**3 new or edited comments**
+**1 new or edited comments**
 
 ## MTVM - 338
 
@@ -20,13 +20,13 @@ Developer replies require a verified creator identifier and an explicit parent c
 - [2026-12-06T21:17:57Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · mtvmiles · compatibility question, developer
   > Yeah, having the optional compatibility pbos for SNAFU or RWB installed without the corresponding mods will bring issues. Thanks for sharing your fix.
 
-- [2026-12-06T19:10:37Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · Tesco Clubcard · other
+- [2026-12-06T19:10:37Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · Morrisons Security · other
   > fixed saaid issue, what is was is the file contains 2 sets of pbos, the main ones and the additional ones, as soonas i removed the additional ones it worked
 
 - [2026-11-30T03:21:28Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · mtvmiles · other, developer
   > Make sure you have the most up to date version. Worked for me on fresh install.
 
-- [2026-11-28T23:12:22Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · Tesco Clubcard · other
+- [2026-11-28T23:12:22Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · Morrisons Security · other
   > mod for me only shows the bullets, no guns
 
 - [2026-11-21T05:37:29Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · STALKER164 · repack request, possible unanswered
@@ -78,6 +78,9 @@ Developer replies require a verified creator identifier and an explicit parent c
 
 ## MTVM - MRP
 
+- [2026-12-20T00:40:41Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · Honda · feedback, possible unanswered
+  > Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.
+
 - [2026-12-19T18:42:40Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · mtvmiles · other, developer
   > Yeah, go for it. I have two more AR/DMR families coming tomorrow.
 
@@ -93,15 +96,27 @@ Developer replies require a verified creator identifier and an explicit parent c
 - [2026-12-16T12:33:44Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · KakTyc · other, possible unanswered
   > Hello, can I use your mod in my mod pack?
 
+## MTVM - Attachments
+
+- [2026-12-20T00:41:27Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english) · Honda · feedback, possible unanswered
+  > Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.
+
+## MTVM - ULR Scopes
+
+- [2026-12-20T00:41:01Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921&l=english) · Honda · feedback, possible unanswered
+  > Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.
+
+## MTVM - Ammo
+
+- [2026-12-20T00:41:14Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988&l=english) · Honda · feedback, possible unanswered
+  > Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.
+
 - 3818579618: No verified public thread
-- 3842684301: No verified public thread
 - 3843587482: No verified public thread
 - 3845419659: No verified public thread
 - 3842230025: No verified public thread
 - 3848417110: No verified public thread
-- 3847135921: No verified public thread
-- 3843276988: HTTP Error 429: Too Many Requests
-- 3843872999: Public scan budget exhausted
+- 3843872999: HTTP Error 429: Too Many Requests
 - 3845419090: Public scan budget exhausted
 - 3846225397: Public scan budget exhausted
 - 3842888540: Public scan budget exhausted
