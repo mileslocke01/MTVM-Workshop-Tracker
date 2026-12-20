@@ -1,22 +1,22 @@
 {
-  "collection_run_id": "50561402722",
+  "collection_run_id": "50562233243",
   "collection_slot": "2026-12-20T00:00:00Z",
-  "collection_trigger": "workflow_dispatch",
+  "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-20T02:49:12.048415Z",
+  "fresh_until": "2026-12-20T02:58:26.873632Z",
   "direct": {
-    "collected_at": "2026-12-20T00:49:12.048415Z",
-    "collected_at_local": "2026-12-19T21:19:12.048415-03:30",
+    "collected_at": "2026-12-20T00:58:26.873632Z",
+    "collected_at_local": "2026-12-19T21:28:26.873632-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 655,
-      "visitors": 2166,
+      "subscribers": 656,
+      "visitors": 2168,
       "favorites": 118
     }
   },
   "indirect": {
-    "collected_at": "2026-12-20T00:49:12.048415Z",
-    "collected_at_local": "2026-12-19T21:19:12.048415-03:30",
+    "collected_at": "2026-12-20T00:58:26.873632Z",
+    "collected_at_local": "2026-12-19T21:28:26.873632-03:30",
     "listing_count": 5,
     "totals": {
       "subscribers": 421,
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-20T00:49:12.048415Z",
-        "confirmed_at": "2026-12-20T00:49:12.342387Z"
+        "first_check": "2026-12-20T00:58:26.873632Z",
+        "confirmed_at": "2026-12-20T00:58:27.035960Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-20T00:49:12.048415Z",
-        "confirmed_at": "2026-12-20T00:49:12.342387Z"
+        "first_check": "2026-12-20T00:58:26.873632Z",
+        "confirmed_at": "2026-12-20T00:58:27.035960Z"
       }
     }
   },
@@ -41,8 +41,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 1076,
-      "visitors": 2346,
+      "subscribers": 1077,
+      "visitors": 2348,
       "favorites": 119
     },
     "unique_people": null,
@@ -53,7 +53,7 @@
     {
       "id": "3856996783",
       "name": "MTVM - MRP",
-      "direct_subscribers": 33,
+      "direct_subscribers": 34,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },

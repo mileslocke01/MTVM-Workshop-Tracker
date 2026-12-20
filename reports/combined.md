@@ -2,23 +2,23 @@
 
 > **Partial coverage** - Steam could not provide counts for 3833235363, 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
-**Originals retrieved** · December 19, 2026 at 21:19:12 NST
+**Originals retrieved** · December 19, 2026 at 21:28:26 NST
 
-**Repacks retrieved** · December 19, 2026 at 21:19:12 NST
+**Repacks retrieved** · December 19, 2026 at 21:28:26 NST
 
-Treat this report as stale after December 19, 2026 at 23:19:12 NST.
+Treat this report as stale after December 19, 2026 at 23:28:26 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 15 | 655 | 2,166 | 118 |
+| Original listings | 15 | 656 | 2,168 | 118 |
 | Confirmed repacks | 5 | 421 | 180 | 1 |
-| All unique listings | 20 | 1,076 | 2,346 | 119 |
+| All unique listings | 20 | 1,077 | 2,348 | 119 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
 | Original mod | Direct subscriptions | Confirmed packs | Pack subscriptions |
 |---|---:|---:|---:|
-| [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 33 | 0 | 0 |
+| [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 34 | 0 | 0 |
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 79 | 0 | 0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 68 | 2 | 67 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 54 | 1 | 0 |

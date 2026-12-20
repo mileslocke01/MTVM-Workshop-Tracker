@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-20T00:49:12.048415Z",
-  "collected_at_local": "2026-12-19T21:19:12.048415-03:30",
+  "collected_at": "2026-12-20T00:58:26.873632Z",
+  "collected_at_local": "2026-12-19T21:28:26.873632-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
   "collection_slot": "2026-12-20T00:00:00Z",
-  "collection_trigger": "workflow_dispatch",
-  "collection_run_id": "50561402722",
+  "collection_trigger": "schedule",
+  "collection_run_id": "50562233243",
   "discovery": {
     "status": "ok",
     "listed_items": 15,
@@ -27,14 +27,14 @@
         "Weapon",
         "Mod"
       ],
-      "subscribers": 33,
-      "visitors": 356,
+      "subscribers": 34,
+      "visitors": 358,
       "favorites": 13,
-      "conversion_pct": 9.3,
-      "subscriber_peak": 33,
-      "delta_subscribers": 2,
-      "delta_visitors": 35,
-      "delta_favorites": 3,
+      "conversion_pct": 9.5,
+      "subscriber_peak": 34,
+      "delta_subscribers": 1,
+      "delta_visitors": 2,
+      "delta_favorites": 0,
       "first_seen_at": "2026-12-16T03:28:04.900946Z",
       "is_new": false,
       "published_at": "2026-12-16T03:17:41Z",
@@ -69,8 +69,8 @@
       "favorites": 10,
       "conversion_pct": 32.1,
       "subscriber_peak": 79,
-      "delta_subscribers": 2,
-      "delta_visitors": 2,
+      "delta_subscribers": 0,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -101,9 +101,9 @@
       "favorites": 8,
       "conversion_pct": 37.4,
       "subscriber_peak": 68,
-      "delta_subscribers": 1,
-      "delta_visitors": 2,
-      "delta_favorites": 1,
+      "delta_subscribers": 0,
+      "delta_visitors": 0,
+      "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-20T00:01:27Z",
@@ -169,7 +169,7 @@
       "conversion_pct": 25.8,
       "subscriber_peak": 41,
       "delta_subscribers": 0,
-      "delta_visitors": 2,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -264,8 +264,8 @@
       "favorites": 4,
       "conversion_pct": 38.7,
       "subscriber_peak": 48,
-      "delta_subscribers": 1,
-      "delta_visitors": 1,
+      "delta_subscribers": 0,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -297,8 +297,8 @@
       "favorites": 9,
       "conversion_pct": 31.4,
       "subscriber_peak": 37,
-      "delta_subscribers": 1,
-      "delta_visitors": 2,
+      "delta_subscribers": 0,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-30T15:05:46.327700Z",
       "is_new": false,
@@ -331,7 +331,7 @@
       "conversion_pct": 16.1,
       "subscriber_peak": 19,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
       "is_new": false,
@@ -363,8 +363,8 @@
       "favorites": 8,
       "conversion_pct": 23.5,
       "subscriber_peak": 27,
-      "delta_subscribers": 1,
-      "delta_visitors": 2,
+      "delta_subscribers": 0,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-28T05:45:06.978203Z",
       "is_new": false,
@@ -395,9 +395,9 @@
       "favorites": 8,
       "conversion_pct": 74.3,
       "subscriber_peak": 81,
-      "delta_subscribers": 4,
-      "delta_visitors": 3,
-      "delta_favorites": 2,
+      "delta_subscribers": 0,
+      "delta_visitors": 0,
+      "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-21T03:41:04Z",
@@ -429,7 +429,7 @@
       "conversion_pct": 55.8,
       "subscriber_peak": 48,
       "delta_subscribers": 0,
-      "delta_visitors": 1,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
@@ -512,26 +512,26 @@
     }
   ],
   "totals": {
-    "subscribers": 655,
-    "visitors": 2166,
+    "subscribers": 656,
+    "visitors": 2168,
     "favorites": 118,
-    "conversion_pct": 30.2
+    "conversion_pct": 30.3
   },
   "goals": {
     "individual_target": 100,
     "leading_mod": "MTVM Ammo",
     "individual_current": 81,
     "combined_target": 1000,
-    "combined_current": 655
+    "combined_current": 656
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-19T21:14:20.185853Z",
+      "reference_collected_at": "2026-12-20T00:49:12.048415Z",
       "comparable_items": 15,
       "comparable_delta": {
-        "subscribers": 12,
-        "visitors": 51,
-        "favorites": 6
+        "subscribers": 1,
+        "visitors": 2,
+        "favorites": 0
       },
       "new_item_ids": [],
       "new_item_initial_counts": {
@@ -545,9 +545,9 @@
         "favorites": 0
       },
       "total_delta": {
-        "subscribers": 12,
-        "visitors": 51,
-        "favorites": 6
+        "subscribers": 1,
+        "visitors": 2,
+        "favorites": 0
       }
     },
     "24h": null,
@@ -602,26 +602,26 @@
     "portfolio": {
       "300": {
         "target": 300,
-        "current": 655,
+        "current": 656,
         "remaining": 0,
         "completion_pct": 100.0,
-        "peak": 655,
+        "peak": 656,
         "ever_reached": true
       },
       "500": {
         "target": 500,
-        "current": 655,
+        "current": 656,
         "remaining": 0,
         "completion_pct": 100.0,
-        "peak": 655,
+        "peak": 656,
         "ever_reached": true
       },
       "1000": {
         "target": 1000,
-        "current": 655,
-        "remaining": 345,
-        "completion_pct": 65.5,
-        "peak": 655,
+        "current": 656,
+        "remaining": 344,
+        "completion_pct": 65.6,
+        "peak": 656,
         "ever_reached": false
       }
     }
