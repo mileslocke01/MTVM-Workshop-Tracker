@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "50590449130",
-  "collection_slot": "2026-12-20T06:00:00Z",
+  "collection_run_id": "50622969648",
+  "collection_slot": "2026-12-20T12:00:00Z",
   "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-20T08:19:27.953947Z",
+  "fresh_until": "2026-12-20T14:07:25.801116Z",
   "direct": {
-    "collected_at": "2026-12-20T06:19:27.953947Z",
-    "collected_at_local": "2026-12-20T02:49:27.953947-03:30",
+    "collected_at": "2026-12-20T12:07:25.801116Z",
+    "collected_at_local": "2026-12-20T08:37:25.801116-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 665,
-      "visitors": 2214,
-      "favorites": 121
+      "subscribers": 678,
+      "visitors": 2326,
+      "favorites": 129
     }
   },
   "indirect": {
-    "collected_at": "2026-12-20T06:19:27.953947Z",
-    "collected_at_local": "2026-12-20T02:49:27.953947-03:30",
+    "collected_at": "2026-12-20T12:07:25.801116Z",
+    "collected_at_local": "2026-12-20T08:37:25.801116-03:30",
     "listing_count": 5,
     "totals": {
-      "subscribers": 421,
+      "subscribers": 423,
       "visitors": 180,
       "favorites": 1
     },
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-20T06:19:27.953947Z",
-        "confirmed_at": "2026-12-20T06:19:28.063612Z"
+        "first_check": "2026-12-20T12:07:25.801116Z",
+        "confirmed_at": "2026-12-20T12:07:25.964741Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-20T06:19:27.953947Z",
-        "confirmed_at": "2026-12-20T06:19:28.063612Z"
+        "first_check": "2026-12-20T12:07:25.801116Z",
+        "confirmed_at": "2026-12-20T12:07:25.964741Z"
       }
     }
   },
@@ -41,9 +41,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 1086,
-      "visitors": 2394,
-      "favorites": 122
+      "subscribers": 1101,
+      "visitors": 2506,
+      "favorites": 130
     },
     "unique_people": null,
     "server_installations": null,
@@ -53,7 +53,7 @@
     {
       "id": "3856996783",
       "name": "MTVM - MRP",
-      "direct_subscribers": 38,
+      "direct_subscribers": 42,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -67,12 +67,12 @@
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 68,
+      "direct_subscribers": 71,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 67
+      "indirect_subscribers": 68
     },
     {
       "id": "3843587482",
@@ -93,7 +93,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 373
+      "indirect_subscribers": 375
     },
     {
       "id": "3842661346",
@@ -103,7 +103,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 67
+      "indirect_subscribers": 68
     },
     {
       "id": "3845419659",
@@ -124,12 +124,29 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 411
+      "indirect_subscribers": 413
+    },
+    {
+      "id": "3843276988",
+      "name": "MTVM Ammo",
+      "direct_subscribers": 89,
+      "confirmed_pack_ids": [
+        "3832533759",
+        "3839315696"
+      ],
+      "indirect_subscribers": 68
     },
     {
       "id": "3848417110",
       "name": "MTVM - 7.82 Warbird",
-      "direct_subscribers": 36,
+      "direct_subscribers": 37,
+      "confirmed_pack_ids": [],
+      "indirect_subscribers": 0
+    },
+    {
+      "id": "3847135921",
+      "name": "MTVM - ULR Scopes",
+      "direct_subscribers": 29,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -139,23 +156,6 @@
       "direct_subscribers": 19,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
-    },
-    {
-      "id": "3847135921",
-      "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 27,
-      "confirmed_pack_ids": [],
-      "indirect_subscribers": 0
-    },
-    {
-      "id": "3843276988",
-      "name": "MTVM Ammo",
-      "direct_subscribers": 86,
-      "confirmed_pack_ids": [
-        "3832533759",
-        "3839315696"
-      ],
-      "indirect_subscribers": 67
     },
     {
       "id": "3843872999",
@@ -182,31 +182,32 @@
       "confirmed_pack_ids": [
         "3832533759"
       ],
-      "indirect_subscribers": 67
+      "indirect_subscribers": 68
     }
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-20T06:21:13.610545Z",
-    "collected_at_local": "2026-12-20T02:51:13.610545-03:30",
-    "fresh_until": "2026-12-20T10:21:13.610545Z",
-    "collection_run_id": "50590449130",
+    "collected_at": "2026-12-20T12:09:13.516273Z",
+    "collected_at_local": "2026-12-20T08:39:13.516273-03:30",
+    "fresh_until": "2026-12-20T16:09:13.516273Z",
+    "collection_run_id": "50622969648",
     "metrics": {
-      "direct": 39,
+      "direct": 41,
       "indirect": 8,
-      "either": 47,
+      "either": 49,
       "both": 0,
-      "matched_in_this_collection": 24,
-      "last_known_only": 23,
-      "online_confirmed": 9,
-      "population": 3,
-      "population_reporting_servers": 24,
-      "capacity": 892,
-      "capacity_reporting_servers": 24,
+      "matched_in_this_collection": 25,
+      "last_known_only": 24,
+      "online_confirmed": 11,
+      "population": 7,
+      "population_reporting_servers": 25,
+      "capacity": 822,
+      "capacity_reporting_servers": 25,
       "countries": {
         "Unknown": 28,
         "United States": 12,
-        "United Kingdom": 1,
+        "Jordan": 1,
+        "United Kingdom": 2,
         "Germany": 4,
         "Czechia": 1,
         "France": 1
@@ -220,9 +221,11 @@
         "namalsk": 2,
         "deerisle": 1,
         "Livonia": 1,
+        "Sakhal": 1,
         "Banov": 1,
         "Nasdara": 4,
         "Chernarus": 12,
+        "Alteria": 1,
         "Nyheim": 1
       }
     },
