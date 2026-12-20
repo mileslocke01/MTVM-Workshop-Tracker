@@ -1,22 +1,22 @@
 {
-  "collection_run_id": "50562233243",
-  "collection_slot": "2026-12-20T00:00:00Z",
-  "collection_trigger": "schedule",
+  "collection_run_id": "50576777449",
+  "collection_slot": "2026-12-20T03:00:00Z",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-20T02:58:26.873632Z",
+  "fresh_until": "2026-12-20T05:40:20.728351Z",
   "direct": {
-    "collected_at": "2026-12-20T00:58:26.873632Z",
-    "collected_at_local": "2026-12-19T21:28:26.873632-03:30",
+    "collected_at": "2026-12-20T03:40:20.728351Z",
+    "collected_at_local": "2026-12-20T00:10:20.728351-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 656,
-      "visitors": 2168,
-      "favorites": 118
+      "subscribers": 664,
+      "visitors": 2190,
+      "favorites": 119
     }
   },
   "indirect": {
-    "collected_at": "2026-12-20T00:58:26.873632Z",
-    "collected_at_local": "2026-12-19T21:28:26.873632-03:30",
+    "collected_at": "2026-12-20T03:40:20.728351Z",
+    "collected_at_local": "2026-12-20T00:10:20.728351-03:30",
     "listing_count": 5,
     "totals": {
       "subscribers": 421,
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-20T00:58:26.873632Z",
-        "confirmed_at": "2026-12-20T00:58:27.035960Z"
+        "first_check": "2026-12-20T03:40:20.728351Z",
+        "confirmed_at": "2026-12-20T03:40:20.884142Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-20T00:58:26.873632Z",
-        "confirmed_at": "2026-12-20T00:58:27.035960Z"
+        "first_check": "2026-12-20T03:40:20.728351Z",
+        "confirmed_at": "2026-12-20T03:40:20.884142Z"
       }
     }
   },
@@ -41,9 +41,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 1077,
-      "visitors": 2348,
-      "favorites": 119
+      "subscribers": 1085,
+      "visitors": 2370,
+      "favorites": 120
     },
     "unique_people": null,
     "server_installations": null,
@@ -53,7 +53,7 @@
     {
       "id": "3856996783",
       "name": "MTVM - MRP",
-      "direct_subscribers": 34,
+      "direct_subscribers": 37,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -98,7 +98,7 @@
     {
       "id": "3842661346",
       "name": "MTVM308",
-      "direct_subscribers": 61,
+      "direct_subscribers": 62,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -150,7 +150,7 @@
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 81,
+      "direct_subscribers": 85,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -187,25 +187,25 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-20T00:49:21.076907Z",
-    "collected_at_local": "2026-12-19T21:19:21.076907-03:30",
-    "fresh_until": "2026-12-20T04:49:21.076907Z",
-    "collection_run_id": "50561402722",
+    "collected_at": "2026-12-20T03:42:03.741160Z",
+    "collected_at_local": "2026-12-20T00:12:03.741160-03:30",
+    "fresh_until": "2026-12-20T07:42:03.741160Z",
+    "collection_run_id": "50576777449",
     "metrics": {
-      "direct": 38,
+      "direct": 39,
       "indirect": 8,
-      "either": 46,
+      "either": 47,
       "both": 0,
-      "matched_in_this_collection": 13,
-      "last_known_only": 33,
-      "online_confirmed": 0,
-      "population": 7,
-      "population_reporting_servers": 13,
-      "capacity": 489,
-      "capacity_reporting_servers": 13,
+      "matched_in_this_collection": 24,
+      "last_known_only": 23,
+      "online_confirmed": 10,
+      "population": 8,
+      "population_reporting_servers": 24,
+      "capacity": 803,
+      "capacity_reporting_servers": 24,
       "countries": {
         "Unknown": 28,
-        "United States": 11,
+        "United States": 12,
         "United Kingdom": 1,
         "Germany": 4,
         "Czechia": 1,
@@ -222,7 +222,7 @@
         "Livonia": 1,
         "Banov": 1,
         "Nasdara": 4,
-        "Chernarus": 11,
+        "Chernarus": 12,
         "Nyheim": 1
       }
     },
