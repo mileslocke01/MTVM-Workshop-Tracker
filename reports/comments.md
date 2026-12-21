@@ -1,11 +1,11 @@
 # Public Workshop comments
 
-2026-12-20T20:44:16.585107Z
+2026-12-21T01:18:11.391594Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
 
-**0 new or edited comments**
+**1 new or edited comments**
 
 ## MTVM - 338
 
@@ -80,6 +80,9 @@ Developer replies require a verified creator identifier and an explicit parent c
   > This is really solid, my only wish is that there was a version with some wood furniture. I have a thing for civilian firearms, and there aren&#x27;t that many mods that add them for dayz.
 
 ## MTVM - MRP
+
+- [2026-12-21T01:03:31Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · dimaboroda · repack request, possible unanswered
+  > Hi! May I repack MTVM - MRP and its dependencies into my server modpack?
 
 - [2026-12-20T01:01:13Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · Honda · feedback
   > Thanks a ton, bro! Really appreciate you letting me use it. Keep doing what you&#x27;re doing, your work is amazing!
