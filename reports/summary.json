@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-21T01:16:54.228720Z",
+  "collected_at": "2026-12-21T02:06:53.354295Z",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-21T03:16:54.228720Z",
+  "fresh_until": "2026-12-21T04:06:53.354295Z",
   "source": "Steam Workshop API",
-  "collection_run_id": "50706389038",
+  "collection_run_id": "50711934367",
   "count": 15,
   "discovery": {
     "status": "ok",
@@ -16,13 +16,13 @@
       "id": "3856996783",
       "name": "MRP",
       "subscribers": 64,
-      "visitors": 641,
-      "favorites": 27,
+      "visitors": 643,
+      "favorites": 28,
       "conversion_pct": 10.0,
       "delta": {
-        "subscribers": 1,
-        "visitors": 34,
-        "favorites": 0
+        "subscribers": 0,
+        "visitors": 2,
+        "favorites": 1
       },
       "newly_tracked": false
     },
@@ -35,7 +35,7 @@
       "conversion_pct": 31.9,
       "delta": {
         "subscribers": 0,
-        "visitors": 2,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -48,8 +48,8 @@
       "favorites": 9,
       "conversion_pct": 37.6,
       "delta": {
-        "subscribers": 1,
-        "visitors": 1,
+        "subscribers": 0,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -77,7 +77,7 @@
       "conversion_pct": 25.3,
       "delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -91,7 +91,7 @@
       "conversion_pct": 40.1,
       "delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -100,12 +100,12 @@
       "id": "3843276988",
       "name": "Ammo",
       "subscribers": 111,
-      "visitors": 140,
+      "visitors": 141,
       "favorites": 10,
-      "conversion_pct": 79.3,
+      "conversion_pct": 78.7,
       "delta": {
-        "subscribers": 3,
-        "visitors": 3,
+        "subscribers": 0,
+        "visitors": 1,
         "favorites": 0
       },
       "newly_tracked": false
@@ -118,8 +118,8 @@
       "favorites": 10,
       "conversion_pct": 25.4,
       "delta": {
-        "subscribers": 4,
-        "visitors": 3,
+        "subscribers": 0,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -133,7 +133,7 @@
       "conversion_pct": 24.0,
       "delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -147,7 +147,7 @@
       "conversion_pct": 37.8,
       "delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -161,8 +161,8 @@
       "conversion_pct": 16.0,
       "delta": {
         "subscribers": 0,
-        "visitors": 2,
-        "favorites": 1
+        "visitors": 0,
+        "favorites": 0
       },
       "newly_tracked": false
     },
@@ -175,7 +175,7 @@
       "conversion_pct": 29.8,
       "delta": {
         "subscribers": 0,
-        "visitors": 2,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -189,7 +189,7 @@
       "conversion_pct": 52.2,
       "delta": {
         "subscribers": 0,
-        "visitors": 2,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -202,8 +202,8 @@
       "favorites": 5,
       "conversion_pct": 24.1,
       "delta": {
-        "subscribers": 2,
-        "visitors": 1,
+        "subscribers": 0,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -217,7 +217,7 @@
       "conversion_pct": 34.4,
       "delta": {
         "subscribers": 0,
-        "visitors": 1,
+        "visitors": 0,
         "favorites": 0
       },
       "newly_tracked": false
@@ -225,8 +225,8 @@
   ],
   "totals": {
     "subscribers": 736,
-    "visitors": 2561,
-    "favorites": 139,
+    "visitors": 2564,
+    "favorites": 140,
     "conversion_pct": 28.7
   },
   "conversion_bands": {
@@ -243,8 +243,8 @@
         {
           "id": "3843276988",
           "name": "Ammo",
-          "conversion_pct": 79.3,
-          "visitors": 140,
+          "conversion_pct": 78.7,
+          "visitors": 141,
           "small_sample": false
         },
         {
@@ -329,7 +329,7 @@
           "id": "3856996783",
           "name": "MRP",
           "conversion_pct": 10.0,
-          "visitors": 641,
+          "visitors": 643,
           "small_sample": false
         },
         {
@@ -357,435 +357,16 @@
     }
   },
   "nearest": {
-    "30d": {
-      "reference_at": "2026-11-27T14:01:00Z",
-      "net": {
-        "subscribers": 463,
-        "visitors": 1717,
-        "favorites": 99
-      },
-      "same_mods": {
-        "subscribers": 308,
-        "visitors": 693,
-        "favorites": 44
-      },
-      "added_first_counts": {
-        "subscribers": 6,
-        "visitors": 9,
-        "favorites": 3
-      },
-      "added_later_growth": {
-        "subscribers": 149,
-        "visitors": 1015,
-        "favorites": 52
-      },
-      "added_ids": [
-        "3847135921",
-        "3848417110",
-        "3850086943",
-        "3856996783"
-      ],
-      "removed_ids": [],
-      "removed_last_counts": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "per_mod": {
-        "3818579618": {
-          "subscribers": 26,
-          "visitors": 55,
-          "favorites": 5
-        },
-        "3842230025": {
-          "subscribers": 26,
-          "visitors": 48,
-          "favorites": 2
-        },
-        "3842450523": {
-          "subscribers": 17,
-          "visitors": 43,
-          "favorites": 0
-        },
-        "3842661346": {
-          "subscribers": 27,
-          "visitors": 72,
-          "favorites": 5
-        },
-        "3842684301": {
-          "subscribers": 30,
-          "visitors": 78,
-          "favorites": 3
-        },
-        "3843276988": {
-          "subscribers": 86,
-          "visitors": 84,
-          "favorites": 7
-        },
-        "3843587482": {
-          "subscribers": 29,
-          "visitors": 99,
-          "favorites": 9
-        },
-        "3843872999": {
-          "subscribers": 24,
-          "visitors": 41,
-          "favorites": 3
-        },
-        "3845419090": {
-          "subscribers": 13,
-          "visitors": 54,
-          "favorites": 4
-        },
-        "3845419659": {
-          "subscribers": 24,
-          "visitors": 95,
-          "favorites": 5
-        },
-        "3846225397": {
-          "subscribers": 6,
-          "visitors": 24,
-          "favorites": 1
-        }
-      },
-      "elapsed_seconds": 2027754.22872
-    }
-  },
-  "changes": {
-    "previous": {
-      "reference_at": "2026-12-20T21:33:16.912079Z",
-      "net": {
-        "subscribers": 11,
-        "visitors": 55,
-        "favorites": 1
-      },
-      "same_mods": {
-        "subscribers": 11,
-        "visitors": 55,
-        "favorites": 1
-      },
-      "added_first_counts": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "added_later_growth": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "added_ids": [],
-      "removed_ids": [],
-      "removed_last_counts": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "per_mod": {
-        "3818579618": {
-          "subscribers": 0,
-          "visitors": 2,
-          "favorites": 0
-        },
-        "3842230025": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3842450523": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3842661346": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3842684301": {
-          "subscribers": 1,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3843276988": {
-          "subscribers": 3,
-          "visitors": 3,
-          "favorites": 0
-        },
-        "3843587482": {
-          "subscribers": 0,
-          "visitors": 0,
-          "favorites": 0
-        },
-        "3843872999": {
-          "subscribers": 0,
-          "visitors": 2,
-          "favorites": 0
-        },
-        "3845419090": {
-          "subscribers": 2,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3845419659": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3846225397": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3847135921": {
-          "subscribers": 4,
-          "visitors": 3,
-          "favorites": 0
-        },
-        "3848417110": {
-          "subscribers": 0,
-          "visitors": 2,
-          "favorites": 0
-        },
-        "3850086943": {
-          "subscribers": 0,
-          "visitors": 2,
-          "favorites": 1
-        },
-        "3856996783": {
-          "subscribers": 1,
-          "visitors": 34,
-          "favorites": 0
-        }
-      },
-      "elapsed_seconds": 13417.316641
-    },
-    "12h": {
-      "reference_at": "2026-12-20T12:07:25.801116Z",
-      "net": {
-        "subscribers": 58,
-        "visitors": 235,
-        "favorites": 10
-      },
-      "same_mods": {
-        "subscribers": 58,
-        "visitors": 235,
-        "favorites": 10
-      },
-      "added_first_counts": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "added_later_growth": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "added_ids": [],
-      "removed_ids": [],
-      "removed_last_counts": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "per_mod": {
-        "3818579618": {
-          "subscribers": 2,
-          "visitors": 5,
-          "favorites": 0
-        },
-        "3842230025": {
-          "subscribers": 0,
-          "visitors": 2,
-          "favorites": 0
-        },
-        "3842450523": {
-          "subscribers": 0,
-          "visitors": 3,
-          "favorites": 0
-        },
-        "3842661346": {
-          "subscribers": 1,
-          "visitors": 4,
-          "favorites": 0
-        },
-        "3842684301": {
-          "subscribers": 3,
-          "visitors": 10,
-          "favorites": 1
-        },
-        "3843276988": {
-          "subscribers": 22,
-          "visitors": 19,
-          "favorites": 0
-        },
-        "3843587482": {
-          "subscribers": 1,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3843872999": {
-          "subscribers": -1,
-          "visitors": 4,
-          "favorites": 0
-        },
-        "3845419090": {
-          "subscribers": 2,
-          "visitors": 3,
-          "favorites": 0
-        },
-        "3845419659": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3846225397": {
-          "subscribers": 0,
-          "visitors": 3,
-          "favorites": 0
-        },
-        "3847135921": {
-          "subscribers": 5,
-          "visitors": 15,
-          "favorites": 1
-        },
-        "3848417110": {
-          "subscribers": 0,
-          "visitors": 4,
-          "favorites": 0
-        },
-        "3850086943": {
-          "subscribers": 1,
-          "visitors": 6,
-          "favorites": 1
-        },
-        "3856996783": {
-          "subscribers": 22,
-          "visitors": 155,
-          "favorites": 7
-        }
-      },
-      "elapsed_seconds": 47368.427604
-    },
-    "24h": {
-      "reference_at": "2026-12-20T00:58:26.873632Z",
-      "net": {
-        "subscribers": 80,
-        "visitors": 393,
-        "favorites": 21
-      },
-      "same_mods": {
-        "subscribers": 80,
-        "visitors": 393,
-        "favorites": 21
-      },
-      "added_first_counts": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "added_later_growth": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "added_ids": [],
-      "removed_ids": [],
-      "removed_last_counts": {
-        "subscribers": 0,
-        "visitors": 0,
-        "favorites": 0
-      },
-      "per_mod": {
-        "3818579618": {
-          "subscribers": 2,
-          "visitors": 8,
-          "favorites": 0
-        },
-        "3842230025": {
-          "subscribers": 0,
-          "visitors": 3,
-          "favorites": 0
-        },
-        "3842450523": {
-          "subscribers": 0,
-          "visitors": 3,
-          "favorites": 0
-        },
-        "3842661346": {
-          "subscribers": 2,
-          "visitors": 5,
-          "favorites": 1
-        },
-        "3842684301": {
-          "subscribers": 6,
-          "visitors": 15,
-          "favorites": 1
-        },
-        "3843276988": {
-          "subscribers": 30,
-          "visitors": 31,
-          "favorites": 2
-        },
-        "3843587482": {
-          "subscribers": 1,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3843872999": {
-          "subscribers": -1,
-          "visitors": 4,
-          "favorites": 0
-        },
-        "3845419090": {
-          "subscribers": 2,
-          "visitors": 3,
-          "favorites": 0
-        },
-        "3845419659": {
-          "subscribers": 0,
-          "visitors": 1,
-          "favorites": 0
-        },
-        "3846225397": {
-          "subscribers": 0,
-          "visitors": 4,
-          "favorites": 0
-        },
-        "3847135921": {
-          "subscribers": 7,
-          "visitors": 19,
-          "favorites": 2
-        },
-        "3848417110": {
-          "subscribers": 0,
-          "visitors": 6,
-          "favorites": 0
-        },
-        "3850086943": {
-          "subscribers": 1,
-          "visitors": 7,
-          "favorites": 1
-        },
-        "3856996783": {
-          "subscribers": 30,
-          "visitors": 283,
-          "favorites": 14
-        }
-      },
-      "elapsed_seconds": 87507.355088
-    },
     "7d": {
       "reference_at": "2026-12-13T23:42:21.433090Z",
       "net": {
         "subscribers": 184,
-        "visitors": 972,
-        "favorites": 46
+        "visitors": 975,
+        "favorites": 47
       },
       "same_mods": {
         "subscribers": 120,
-        "visitors": 331,
+        "visitors": 332,
         "favorites": 19
       },
       "added_first_counts": {
@@ -795,8 +376,8 @@
       },
       "added_later_growth": {
         "subscribers": 63,
-        "visitors": 640,
-        "favorites": 26
+        "visitors": 642,
+        "favorites": 27
       },
       "added_ids": [
         "3856996783"
@@ -835,7 +416,7 @@
         },
         "3843276988": {
           "subscribers": 62,
-          "visitors": 57,
+          "visitors": 58,
           "favorites": 4
         },
         "3843587482": {
@@ -879,19 +460,18 @@
           "favorites": 4
         }
       },
-      "elapsed_seconds": 610472.79563
+      "elapsed_seconds": 613471.921205
     },
-    "30d": null,
-    "all_time": {
+    "30d": {
       "reference_at": "2026-11-27T14:01:00Z",
       "net": {
         "subscribers": 463,
-        "visitors": 1717,
-        "favorites": 99
+        "visitors": 1720,
+        "favorites": 100
       },
       "same_mods": {
         "subscribers": 308,
-        "visitors": 693,
+        "visitors": 694,
         "favorites": 44
       },
       "added_first_counts": {
@@ -901,8 +481,8 @@
       },
       "added_later_growth": {
         "subscribers": 149,
-        "visitors": 1015,
-        "favorites": 52
+        "visitors": 1017,
+        "favorites": 53
       },
       "added_ids": [
         "3847135921",
@@ -944,7 +524,7 @@
         },
         "3843276988": {
           "subscribers": 86,
-          "visitors": 84,
+          "visitors": 85,
           "favorites": 7
         },
         "3843587482": {
@@ -973,7 +553,428 @@
           "favorites": 1
         }
       },
-      "elapsed_seconds": 2027754.22872
+      "elapsed_seconds": 2030753.354295
+    }
+  },
+  "changes": {
+    "previous": {
+      "reference_at": "2026-12-21T01:16:54.228720Z",
+      "net": {
+        "subscribers": 0,
+        "visitors": 3,
+        "favorites": 1
+      },
+      "same_mods": {
+        "subscribers": 0,
+        "visitors": 3,
+        "favorites": 1
+      },
+      "added_first_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "added_later_growth": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "added_ids": [],
+      "removed_ids": [],
+      "removed_last_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "per_mod": {
+        "3818579618": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3842230025": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3842450523": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3842661346": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3842684301": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3843276988": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3843587482": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3843872999": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3845419090": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3845419659": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3846225397": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3847135921": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3848417110": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3850086943": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "3856996783": {
+          "subscribers": 0,
+          "visitors": 2,
+          "favorites": 1
+        }
+      },
+      "elapsed_seconds": 2999.125575
+    },
+    "12h": {
+      "reference_at": "2026-12-20T14:00:41.190324Z",
+      "net": {
+        "subscribers": 52,
+        "visitors": 211,
+        "favorites": 9
+      },
+      "same_mods": {
+        "subscribers": 52,
+        "visitors": 211,
+        "favorites": 9
+      },
+      "added_first_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "added_later_growth": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "added_ids": [],
+      "removed_ids": [],
+      "removed_last_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "per_mod": {
+        "3818579618": {
+          "subscribers": 2,
+          "visitors": 5,
+          "favorites": 0
+        },
+        "3842230025": {
+          "subscribers": 0,
+          "visitors": 2,
+          "favorites": 0
+        },
+        "3842450523": {
+          "subscribers": 0,
+          "visitors": 3,
+          "favorites": 0
+        },
+        "3842661346": {
+          "subscribers": 1,
+          "visitors": 4,
+          "favorites": 0
+        },
+        "3842684301": {
+          "subscribers": 3,
+          "visitors": 9,
+          "favorites": 1
+        },
+        "3843276988": {
+          "subscribers": 19,
+          "visitors": 18,
+          "favorites": 0
+        },
+        "3843587482": {
+          "subscribers": 1,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3843872999": {
+          "subscribers": -1,
+          "visitors": 4,
+          "favorites": 0
+        },
+        "3845419090": {
+          "subscribers": 2,
+          "visitors": 3,
+          "favorites": 0
+        },
+        "3845419659": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3846225397": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3847135921": {
+          "subscribers": 5,
+          "visitors": 12,
+          "favorites": 1
+        },
+        "3848417110": {
+          "subscribers": 0,
+          "visitors": 4,
+          "favorites": 0
+        },
+        "3850086943": {
+          "subscribers": 1,
+          "visitors": 5,
+          "favorites": 1
+        },
+        "3856996783": {
+          "subscribers": 19,
+          "visitors": 139,
+          "favorites": 6
+        }
+      },
+      "elapsed_seconds": 43572.163971
+    },
+    "24h": {
+      "reference_at": "2026-12-20T00:58:26.873632Z",
+      "net": {
+        "subscribers": 80,
+        "visitors": 396,
+        "favorites": 22
+      },
+      "same_mods": {
+        "subscribers": 80,
+        "visitors": 396,
+        "favorites": 22
+      },
+      "added_first_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "added_later_growth": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "added_ids": [],
+      "removed_ids": [],
+      "removed_last_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "per_mod": {
+        "3818579618": {
+          "subscribers": 2,
+          "visitors": 8,
+          "favorites": 0
+        },
+        "3842230025": {
+          "subscribers": 0,
+          "visitors": 3,
+          "favorites": 0
+        },
+        "3842450523": {
+          "subscribers": 0,
+          "visitors": 3,
+          "favorites": 0
+        },
+        "3842661346": {
+          "subscribers": 2,
+          "visitors": 5,
+          "favorites": 1
+        },
+        "3842684301": {
+          "subscribers": 6,
+          "visitors": 15,
+          "favorites": 1
+        },
+        "3843276988": {
+          "subscribers": 30,
+          "visitors": 32,
+          "favorites": 2
+        },
+        "3843587482": {
+          "subscribers": 1,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3843872999": {
+          "subscribers": -1,
+          "visitors": 4,
+          "favorites": 0
+        },
+        "3845419090": {
+          "subscribers": 2,
+          "visitors": 3,
+          "favorites": 0
+        },
+        "3845419659": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "3846225397": {
+          "subscribers": 0,
+          "visitors": 4,
+          "favorites": 0
+        },
+        "3847135921": {
+          "subscribers": 7,
+          "visitors": 19,
+          "favorites": 2
+        },
+        "3848417110": {
+          "subscribers": 0,
+          "visitors": 6,
+          "favorites": 0
+        },
+        "3850086943": {
+          "subscribers": 1,
+          "visitors": 7,
+          "favorites": 1
+        },
+        "3856996783": {
+          "subscribers": 30,
+          "visitors": 285,
+          "favorites": 15
+        }
+      },
+      "elapsed_seconds": 90506.480663
+    },
+    "7d": null,
+    "30d": null,
+    "all_time": {
+      "reference_at": "2026-11-27T14:01:00Z",
+      "net": {
+        "subscribers": 463,
+        "visitors": 1720,
+        "favorites": 100
+      },
+      "same_mods": {
+        "subscribers": 308,
+        "visitors": 694,
+        "favorites": 44
+      },
+      "added_first_counts": {
+        "subscribers": 6,
+        "visitors": 9,
+        "favorites": 3
+      },
+      "added_later_growth": {
+        "subscribers": 149,
+        "visitors": 1017,
+        "favorites": 53
+      },
+      "added_ids": [
+        "3847135921",
+        "3848417110",
+        "3850086943",
+        "3856996783"
+      ],
+      "removed_ids": [],
+      "removed_last_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "per_mod": {
+        "3818579618": {
+          "subscribers": 26,
+          "visitors": 55,
+          "favorites": 5
+        },
+        "3842230025": {
+          "subscribers": 26,
+          "visitors": 48,
+          "favorites": 2
+        },
+        "3842450523": {
+          "subscribers": 17,
+          "visitors": 43,
+          "favorites": 0
+        },
+        "3842661346": {
+          "subscribers": 27,
+          "visitors": 72,
+          "favorites": 5
+        },
+        "3842684301": {
+          "subscribers": 30,
+          "visitors": 78,
+          "favorites": 3
+        },
+        "3843276988": {
+          "subscribers": 86,
+          "visitors": 85,
+          "favorites": 7
+        },
+        "3843587482": {
+          "subscribers": 29,
+          "visitors": 99,
+          "favorites": 9
+        },
+        "3843872999": {
+          "subscribers": 24,
+          "visitors": 41,
+          "favorites": 3
+        },
+        "3845419090": {
+          "subscribers": 13,
+          "visitors": 54,
+          "favorites": 4
+        },
+        "3845419659": {
+          "subscribers": 24,
+          "visitors": 95,
+          "favorites": 5
+        },
+        "3846225397": {
+          "subscribers": 6,
+          "visitors": 24,
+          "favorites": 1
+        }
+      },
+      "elapsed_seconds": 2030753.354295
     }
   },
   "reported_history": {
@@ -1080,13 +1081,13 @@
       },
       "net": {
         "subscribers": 608,
-        "visitors": 2032,
-        "favorites": 111
+        "visitors": 2035,
+        "favorites": 112
       },
       "percent_change": {
         "subscribers": 475.0,
-        "visitors": 384.1,
-        "favorites": 396.4
+        "visitors": 384.7,
+        "favorites": 400.0
       },
       "mod_count_change": 7,
       "mod_count_percent_change": 87.5,
@@ -1201,109 +1202,23 @@
     "next_portfolio_target": 1000
   },
   "highlights": {
-    "subscriber_gains": [
-      [
-        "ULR Scopes",
-        4
-      ],
-      [
-        "Ammo",
-        3
-      ],
-      [
-        "3006",
-        2
-      ],
-      [
-        "Attachments",
-        1
-      ],
-      [
-        "MRP",
-        1
-      ]
-    ],
+    "subscriber_gains": [],
     "visitor_gains": [
       [
         "MRP",
-        34
+        2
       ],
       [
         "Ammo",
-        3
-      ],
-      [
-        "ULR Scopes",
-        3
-      ],
-      [
-        "BRP",
-        2
-      ],
-      [
-        "300PRC",
-        2
-      ],
-      [
-        "7.82 Warbird",
-        2
-      ],
-      [
-        "Scaled Ragdolls",
-        2
-      ],
-      [
-        "50",
-        1
-      ],
-      [
-        "408",
-        1
-      ],
-      [
-        "308",
-        1
-      ],
-      [
-        "Attachments",
-        1
-      ],
-      [
-        "3006",
-        1
-      ],
-      [
-        "300WM",
-        1
-      ],
-      [
-        "Bevs",
         1
       ]
     ],
     "subscriber_losses": [],
-    "peaks": [
-      [
-        "MRP",
-        64
-      ],
-      [
-        "Attachments",
-        74
-      ],
-      [
-        "Ammo",
-        111
-      ],
-      [
-        "ULR Scopes",
-        34
-      ]
-    ],
+    "peaks": [],
     "top_ratios": [
       [
         "Ammo",
-        79.3
+        78.7
       ],
       [
         "300PRC",
@@ -1335,6 +1250,280 @@
     "small_samples": []
   },
   "events": [
+    {
+      "id": "3847135921",
+      "type": "Steam update",
+      "label": "Workshop timestamp changed",
+      "at": "2026-12-21T01:56:36Z",
+      "timing": "Steam timestamp",
+      "previous_at": "2026-12-21T01:16:54.228720Z",
+      "baseline": {
+        "name": "MTVM - ULR Scopes",
+        "id": "3847135921",
+        "title": "MTVM - ULR Scopes",
+        "tags": [
+          "Equipment",
+          "Mechanics",
+          "Weapon",
+          "Mod"
+        ],
+        "subscribers": 34,
+        "visitors": 134,
+        "favorites": 10,
+        "conversion_pct": 25.4,
+        "subscriber_peak": 34,
+        "delta_subscribers": 4,
+        "delta_visitors": 3,
+        "delta_favorites": 0,
+        "first_seen_at": "2026-11-28T05:45:06.978203Z",
+        "is_new": false,
+        "published_at": "2026-11-28T05:13:21Z",
+        "steam_updated_at": "2026-12-17T13:21:00Z"
+      },
+      "latest_delta": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "windows": {
+        "24h": null,
+        "48h": null,
+        "72h": null,
+        "7d": null,
+        "30d": null
+      },
+      "checkpoints": {
+        "24h": {
+          "target": "2026-12-22T01:56:36Z",
+          "before": {
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -85782.645705,
+            "value": {
+              "subscribers": 34,
+              "visitors": 134,
+              "favorites": 10
+            },
+            "delta": {
+              "subscribers": 0,
+              "visitors": 0,
+              "favorites": 0
+            }
+          },
+          "at_or_after": null
+        },
+        "48h": {
+          "target": "2026-12-23T01:56:36Z",
+          "before": {
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -172182.645705,
+            "value": {
+              "subscribers": 34,
+              "visitors": 134,
+              "favorites": 10
+            },
+            "delta": {
+              "subscribers": 0,
+              "visitors": 0,
+              "favorites": 0
+            }
+          },
+          "at_or_after": null
+        },
+        "72h": {
+          "target": "2026-12-24T01:56:36Z",
+          "before": {
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -258582.645705,
+            "value": {
+              "subscribers": 34,
+              "visitors": 134,
+              "favorites": 10
+            },
+            "delta": {
+              "subscribers": 0,
+              "visitors": 0,
+              "favorites": 0
+            }
+          },
+          "at_or_after": null
+        },
+        "7d": {
+          "target": "2026-12-28T01:56:36Z",
+          "before": {
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -604182.645705,
+            "value": {
+              "subscribers": 34,
+              "visitors": 134,
+              "favorites": 10
+            },
+            "delta": {
+              "subscribers": 0,
+              "visitors": 0,
+              "favorites": 0
+            }
+          },
+          "at_or_after": null
+        },
+        "30d": {
+          "target": "2027-01-20T01:56:36Z",
+          "before": {
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2591382.645705,
+            "value": {
+              "subscribers": 34,
+              "visitors": 134,
+              "favorites": 10
+            },
+            "delta": {
+              "subscribers": 0,
+              "visitors": 0,
+              "favorites": 0
+            }
+          },
+          "at_or_after": null
+        }
+      },
+      "name": "ULR Scopes"
+    },
+    {
+      "id": "3856996783",
+      "type": "Steam update",
+      "label": "Workshop timestamp changed",
+      "at": "2026-12-21T01:52:02Z",
+      "timing": "Steam timestamp",
+      "previous_at": "2026-12-21T01:16:54.228720Z",
+      "baseline": {
+        "name": "MTVM - MRP",
+        "id": "3856996783",
+        "title": "MTVM - MRP",
+        "tags": [
+          "Animation",
+          "Equipment",
+          "Mechanics",
+          "Sound",
+          "Weapon",
+          "Mod"
+        ],
+        "subscribers": 64,
+        "visitors": 641,
+        "favorites": 27,
+        "conversion_pct": 10.0,
+        "subscriber_peak": 64,
+        "delta_subscribers": 1,
+        "delta_visitors": 34,
+        "delta_favorites": 0,
+        "first_seen_at": "2026-12-16T03:28:04.900946Z",
+        "is_new": false,
+        "published_at": "2026-12-16T03:17:41Z",
+        "steam_updated_at": "2026-12-20T05:30:12Z"
+      },
+      "latest_delta": {
+        "subscribers": 0,
+        "visitors": 2,
+        "favorites": 1
+      },
+      "windows": {
+        "24h": null,
+        "48h": null,
+        "72h": null,
+        "7d": null,
+        "30d": null
+      },
+      "checkpoints": {
+        "24h": {
+          "target": "2026-12-22T01:52:02Z",
+          "before": {
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -85508.645705,
+            "value": {
+              "subscribers": 64,
+              "visitors": 643,
+              "favorites": 28
+            },
+            "delta": {
+              "subscribers": 0,
+              "visitors": 2,
+              "favorites": 1
+            }
+          },
+          "at_or_after": null
+        },
+        "48h": {
+          "target": "2026-12-23T01:52:02Z",
+          "before": {
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -171908.645705,
+            "value": {
+              "subscribers": 64,
+              "visitors": 643,
+              "favorites": 28
+            },
+            "delta": {
+              "subscribers": 0,
+              "visitors": 2,
+              "favorites": 1
+            }
+          },
+          "at_or_after": null
+        },
+        "72h": {
+          "target": "2026-12-24T01:52:02Z",
+          "before": {
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -258308.645705,
+            "value": {
+              "subscribers": 64,
+              "visitors": 643,
+              "favorites": 28
+            },
+            "delta": {
+              "subscribers": 0,
+              "visitors": 2,
+              "favorites": 1
+            }
+          },
+          "at_or_after": null
+        },
+        "7d": {
+          "target": "2026-12-28T01:52:02Z",
+          "before": {
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -603908.645705,
+            "value": {
+              "subscribers": 64,
+              "visitors": 643,
+              "favorites": 28
+            },
+            "delta": {
+              "subscribers": 0,
+              "visitors": 2,
+              "favorites": 1
+            }
+          },
+          "at_or_after": null
+        },
+        "30d": {
+          "target": "2027-01-20T01:52:02Z",
+          "before": {
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2591108.645705,
+            "value": {
+              "subscribers": 64,
+              "visitors": 643,
+              "favorites": 28
+            },
+            "delta": {
+              "subscribers": 0,
+              "visitors": 2,
+              "favorites": 1
+            }
+          },
+          "at_or_after": null
+        }
+      },
+      "name": "MRP"
+    },
     {
       "id": "3856996783",
       "type": "Steam update",
@@ -1369,8 +1558,8 @@
       },
       "latest_delta": {
         "subscribers": 27,
-        "visitors": 255,
-        "favorites": 14
+        "visitors": 257,
+        "favorites": 15
       },
       "windows": {
         "24h": null,
@@ -1383,17 +1572,17 @@
         "24h": {
           "target": "2026-12-21T05:30:12Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -15197.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -12198.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 27,
-              "visitors": 255,
-              "favorites": 14
+              "visitors": 257,
+              "favorites": 15
             }
           },
           "at_or_after": null
@@ -1401,17 +1590,17 @@
         "48h": {
           "target": "2026-12-22T05:30:12Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -101597.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -98598.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 27,
-              "visitors": 255,
-              "favorites": 14
+              "visitors": 257,
+              "favorites": 15
             }
           },
           "at_or_after": null
@@ -1419,17 +1608,17 @@
         "72h": {
           "target": "2026-12-23T05:30:12Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -187997.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -184998.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 27,
-              "visitors": 255,
-              "favorites": 14
+              "visitors": 257,
+              "favorites": 15
             }
           },
           "at_or_after": null
@@ -1437,17 +1626,17 @@
         "7d": {
           "target": "2026-12-27T05:30:12Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -533597.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -530598.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 27,
-              "visitors": 255,
-              "favorites": 14
+              "visitors": 257,
+              "favorites": 15
             }
           },
           "at_or_after": null
@@ -1455,17 +1644,17 @@
         "30d": {
           "target": "2027-01-19T05:30:12Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2520797.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2517798.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 27,
-              "visitors": 255,
-              "favorites": 14
+              "visitors": 257,
+              "favorites": 15
             }
           },
           "at_or_after": null
@@ -1507,8 +1696,8 @@
       },
       "latest_delta": {
         "subscribers": 56,
-        "visitors": 469,
-        "favorites": 23
+        "visitors": 471,
+        "favorites": 24
       },
       "windows": {
         "24h": null,
@@ -1627,17 +1816,17 @@
         "7d": {
           "target": "2026-12-24T23:09:43Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -337968.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -334969.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 56,
-              "visitors": 469,
-              "favorites": 23
+              "visitors": 471,
+              "favorites": 24
             }
           },
           "at_or_after": null
@@ -1645,17 +1834,17 @@
         "30d": {
           "target": "2027-01-16T23:09:43Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2325168.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2322169.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 56,
-              "visitors": 469,
-              "favorites": 23
+              "visitors": 471,
+              "favorites": 24
             }
           },
           "at_or_after": null
@@ -1815,8 +2004,8 @@
         "7d": {
           "target": "2026-12-24T23:08:44Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -337909.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -334910.645705,
             "value": {
               "subscribers": 37,
               "visitors": 124,
@@ -1833,8 +2022,8 @@
         "30d": {
           "target": "2027-01-16T23:08:44Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2325109.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2322110.645705,
             "value": {
               "subscribers": 37,
               "visitors": 124,
@@ -2002,8 +2191,8 @@
         "7d": {
           "target": "2026-12-24T23:08:00Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -337865.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -334866.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -2020,8 +2209,8 @@
         "30d": {
           "target": "2027-01-16T23:08:00Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2325065.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2322066.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -2190,8 +2379,8 @@
         "7d": {
           "target": "2026-12-24T23:07:23Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -337828.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -334829.645705,
             "value": {
               "subscribers": 41,
               "visitors": 162,
@@ -2208,8 +2397,8 @@
         "30d": {
           "target": "2027-01-16T23:07:23Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2325028.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2322029.645705,
             "value": {
               "subscribers": 41,
               "visitors": 162,
@@ -2379,8 +2568,8 @@
         "7d": {
           "target": "2026-12-24T23:05:35Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -337720.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -334721.645705,
             "value": {
               "subscribers": 55,
               "visitors": 170,
@@ -2397,8 +2586,8 @@
         "30d": {
           "target": "2027-01-16T23:05:35Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2324920.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2321921.645705,
             "value": {
               "subscribers": 55,
               "visitors": 170,
@@ -2567,8 +2756,8 @@
         "7d": {
           "target": "2026-12-24T23:04:56Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -337681.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -334682.645705,
             "value": {
               "subscribers": 47,
               "visitors": 90,
@@ -2585,8 +2774,8 @@
         "30d": {
           "target": "2027-01-16T23:04:56Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2324881.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2321882.645705,
             "value": {
               "subscribers": 47,
               "visitors": 90,
@@ -2754,8 +2943,8 @@
         "7d": {
           "target": "2026-12-24T23:04:02Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -337627.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -334628.645705,
             "value": {
               "subscribers": 63,
               "visitors": 157,
@@ -2772,8 +2961,8 @@
         "30d": {
           "target": "2027-01-16T23:04:02Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2324827.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2321828.645705,
             "value": {
               "subscribers": 63,
               "visitors": 157,
@@ -2941,8 +3130,8 @@
         "7d": {
           "target": "2026-12-24T23:02:11Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -337516.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -334517.645705,
             "value": {
               "subscribers": 19,
               "visitors": 79,
@@ -2959,8 +3148,8 @@
         "30d": {
           "target": "2027-01-16T23:02:11Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2324716.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2321717.645705,
             "value": {
               "subscribers": 19,
               "visitors": 79,
@@ -3128,8 +3317,8 @@
         "7d": {
           "target": "2026-12-24T23:01:26Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -337471.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -334472.645705,
             "value": {
               "subscribers": 31,
               "visitors": 129,
@@ -3146,8 +3335,8 @@
         "30d": {
           "target": "2027-01-16T23:01:26Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2324671.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2321672.645705,
             "value": {
               "subscribers": 31,
               "visitors": 129,
@@ -3341,8 +3530,8 @@
         "7d": {
           "target": "2026-12-24T20:04:22Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -326847.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -323848.645705,
             "value": {
               "subscribers": 19,
               "visitors": 79,
@@ -3359,8 +3548,8 @@
         "30d": {
           "target": "2027-01-16T20:04:22Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2314047.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2311048.645705,
             "value": {
               "subscribers": 19,
               "visitors": 79,
@@ -3554,8 +3743,8 @@
         "7d": {
           "target": "2026-12-24T20:03:47Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -326812.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -323813.645705,
             "value": {
               "subscribers": 31,
               "visitors": 129,
@@ -3572,8 +3761,8 @@
         "30d": {
           "target": "2027-01-16T20:03:47Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2314012.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2311013.645705,
             "value": {
               "subscribers": 31,
               "visitors": 129,
@@ -3624,8 +3813,8 @@
       },
       "latest_delta": {
         "subscribers": 57,
-        "visitors": 504,
-        "favorites": 23
+        "visitors": 506,
+        "favorites": 24
       },
       "windows": {
         "24h": {
@@ -3744,17 +3933,17 @@
         "7d": {
           "target": "2026-12-24T17:35:34Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -317919.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -314920.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 57,
-              "visitors": 504,
-              "favorites": 23
+              "visitors": 506,
+              "favorites": 24
             }
           },
           "at_or_after": null
@@ -3762,17 +3951,17 @@
         "30d": {
           "target": "2027-01-16T17:35:34Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2305119.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2302120.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 57,
-              "visitors": 504,
-              "favorites": 23
+              "visitors": 506,
+              "favorites": 24
             }
           },
           "at_or_after": null
@@ -3814,8 +4003,8 @@
       },
       "latest_delta": {
         "subscribers": 57,
-        "visitors": 520,
-        "favorites": 22
+        "visitors": 522,
+        "favorites": 23
       },
       "windows": {
         "24h": {
@@ -3960,17 +4149,17 @@
         "7d": {
           "target": "2026-12-24T13:30:57Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -303242.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -300243.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 57,
-              "visitors": 520,
-              "favorites": 22
+              "visitors": 522,
+              "favorites": 23
             }
           },
           "at_or_after": null
@@ -3978,17 +4167,17 @@
         "30d": {
           "target": "2027-01-16T13:30:57Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2290442.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2287443.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": {
               "subscribers": 57,
-              "visitors": 520,
-              "favorites": 22
+              "visitors": 522,
+              "favorites": 23
             }
           },
           "at_or_after": null
@@ -4174,8 +4363,8 @@
         "7d": {
           "target": "2026-12-24T13:21:00Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -302645.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -299646.645705,
             "value": {
               "subscribers": 34,
               "visitors": 134,
@@ -4192,8 +4381,8 @@
         "30d": {
           "target": "2027-01-16T13:21:00Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2289845.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2286846.645705,
             "value": {
               "subscribers": 34,
               "visitors": 134,
@@ -4388,8 +4577,8 @@
         "7d": {
           "target": "2026-12-23T21:08:12Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -244277.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -241278.645705,
             "value": {
               "subscribers": 34,
               "visitors": 134,
@@ -4406,8 +4595,8 @@
         "30d": {
           "target": "2027-01-15T21:08:12Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2231477.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2228478.645705,
             "value": {
               "subscribers": 34,
               "visitors": 134,
@@ -4588,8 +4777,8 @@
         "7d": {
           "target": "2026-12-23T03:47:57Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -181862.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -178863.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -4606,8 +4795,8 @@
         "30d": {
           "target": "2027-01-15T03:47:57Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2169062.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2166063.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -4721,12 +4910,12 @@
         "7d": {
           "target": "2026-12-23T03:17:41Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -180046.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -177047.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": null
           },
@@ -4735,12 +4924,12 @@
         "30d": {
           "target": "2027-01-15T03:17:41Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2167246.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2164247.645705,
             "value": {
               "subscribers": 64,
-              "visitors": 641,
-              "favorites": 27
+              "visitors": 643,
+              "favorites": 28
             },
             "delta": null
           },
@@ -4780,7 +4969,7 @@
       },
       "latest_delta": {
         "subscribers": 61,
-        "visitors": 55,
+        "visitors": 56,
         "favorites": 4
       },
       "windows": {
@@ -4900,16 +5089,16 @@
         "7d": {
           "target": "2026-12-23T02:10:58Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -176043.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -173044.645705,
             "value": {
               "subscribers": 111,
-              "visitors": 140,
+              "visitors": 141,
               "favorites": 10
             },
             "delta": {
               "subscribers": 61,
-              "visitors": 55,
+              "visitors": 56,
               "favorites": 4
             }
           },
@@ -4918,16 +5107,16 @@
         "30d": {
           "target": "2027-01-15T02:10:58Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2163243.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2160244.645705,
             "value": {
               "subscribers": 111,
-              "visitors": 140,
+              "visitors": 141,
               "favorites": 10
             },
             "delta": {
               "subscribers": 61,
-              "visitors": 55,
+              "visitors": 56,
               "favorites": 4
             }
           },
@@ -5088,8 +5277,8 @@
         "7d": {
           "target": "2026-12-23T01:56:17Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -175162.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -172163.645705,
             "value": {
               "subscribers": 41,
               "visitors": 162,
@@ -5106,8 +5295,8 @@
         "30d": {
           "target": "2027-01-15T01:56:17Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2162362.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2159363.645705,
             "value": {
               "subscribers": 41,
               "visitors": 162,
@@ -5276,8 +5465,8 @@
         "7d": {
           "target": "2026-12-22T10:20:44Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -119029.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -116030.645705,
             "value": {
               "subscribers": 34,
               "visitors": 134,
@@ -5294,8 +5483,8 @@
         "30d": {
           "target": "2027-01-14T10:20:44Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2106229.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2103230.645705,
             "value": {
               "subscribers": 34,
               "visitors": 134,
@@ -5463,8 +5652,8 @@
         "7d": {
           "target": "2026-12-22T10:12:22Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -118527.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -115528.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -5481,8 +5670,8 @@
         "30d": {
           "target": "2027-01-14T10:12:22Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -2105727.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -2102728.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -5651,8 +5840,8 @@
         "7d": {
           "target": "2026-12-21T03:26:33Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -7778.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -4779.645705,
             "value": {
               "subscribers": 34,
               "visitors": 134,
@@ -5669,8 +5858,8 @@
         "30d": {
           "target": "2027-01-13T03:26:33Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -1994978.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -1991979.645705,
             "value": {
               "subscribers": 34,
               "visitors": 134,
@@ -5895,8 +6084,8 @@
         "30d": {
           "target": "2027-01-12T21:03:34Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -1971999.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -1969000.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -6096,8 +6285,8 @@
         "30d": {
           "target": "2027-01-05T21:25:22Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -1368507.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -1365508.645705,
             "value": {
               "subscribers": 41,
               "visitors": 162,
@@ -6296,8 +6485,8 @@
         "30d": {
           "target": "2027-01-05T21:23:03Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -1368368.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -1365369.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -6504,8 +6693,8 @@
         "30d": {
           "target": "2027-01-03T23:07:45Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -1201850.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -1198851.645705,
             "value": {
               "subscribers": 41,
               "visitors": 162,
@@ -6712,8 +6901,8 @@
         "30d": {
           "target": "2027-01-03T23:05:32Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -1201717.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -1198718.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -6850,8 +7039,8 @@
         "30d": {
           "target": "2027-01-02T13:29:11Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -1080736.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -1077737.645705,
             "value": {
               "subscribers": 20,
               "visitors": 125,
@@ -7067,8 +7256,8 @@
         "30d": {
           "target": "2027-01-02T01:42:38Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -1038343.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -1035344.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -7275,8 +7464,8 @@
         "30d": {
           "target": "2027-01-01T20:48:41Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -1020706.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -1017707.645705,
             "value": {
               "subscribers": 48,
               "visitors": 127,
@@ -7413,8 +7602,8 @@
         "30d": {
           "target": "2026-12-30T03:05:00Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -784085.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -781086.645705,
             "value": {
               "subscribers": 37,
               "visitors": 124,
@@ -7538,8 +7727,8 @@
         "30d": {
           "target": "2026-12-28T05:13:21Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -618986.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -615987.645705,
             "value": {
               "subscribers": 34,
               "visitors": 134,
@@ -7715,8 +7904,8 @@
         "30d": {
           "target": "2026-12-28T05:10:56Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -618841.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -615842.645705,
             "value": {
               "subscribers": 41,
               "visitors": 162,
@@ -7906,8 +8095,8 @@
         "30d": {
           "target": "2026-12-28T02:14:38.811299Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -608264.582579,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -605265.457004,
             "value": {
               "subscribers": 81,
               "visitors": 254,
@@ -8159,8 +8348,8 @@
         "30d": {
           "target": "2026-12-26T13:44:14Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -476839.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -473840.645705,
             "value": {
               "subscribers": 11,
               "visitors": 32,
@@ -8275,8 +8464,8 @@
         "30d": {
           "target": "2026-12-24T20:06:52Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -326997.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -323998.645705,
             "value": {
               "subscribers": 31,
               "visitors": 129,
@@ -8391,8 +8580,8 @@
         "30d": {
           "target": "2026-12-24T20:05:16Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -326901.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -323902.645705,
             "value": {
               "subscribers": 19,
               "visitors": 79,
@@ -8489,8 +8678,8 @@
         "30d": {
           "target": "2026-12-22T01:50:33Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -88418.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -85419.645705,
             "value": {
               "subscribers": 47,
               "visitors": 90,
@@ -8596,8 +8785,8 @@
         "30d": {
           "target": "2026-12-21T16:20:47Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -54232.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -51233.645705,
             "value": {
               "subscribers": 55,
               "visitors": 170,
@@ -8703,11 +8892,11 @@
         "30d": {
           "target": "2026-12-21T03:41:04Z",
           "before": {
-            "at": "2026-12-21T01:16:54.228720Z",
-            "offset_seconds": -8649.77128,
+            "at": "2026-12-21T02:06:53.354295Z",
+            "offset_seconds": -5650.645705,
             "value": {
               "subscribers": 111,
-              "visitors": 140,
+              "visitors": 141,
               "favorites": 10
             },
             "delta": null

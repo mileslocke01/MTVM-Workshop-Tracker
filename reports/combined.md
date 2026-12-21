@@ -2,17 +2,17 @@
 
 > **Partial coverage** - Steam could not provide counts for 3833235363, 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
-**Originals retrieved** · December 20, 2026 at 21:46:54 NST
+**Originals retrieved** · December 20, 2026 at 22:36:53 NST
 
-**Repacks retrieved** · December 20, 2026 at 21:46:54 NST
+**Repacks retrieved** · December 20, 2026 at 22:36:53 NST
 
-Treat this report as stale after December 20, 2026 at 23:46:54 NST.
+Treat this report as stale after December 21, 2026 at 00:36:53 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 15 | 736 | 2,561 | 139 |
+| Original listings | 15 | 736 | 2,564 | 140 |
 | Confirmed repacks | 5 | 425 | 181 | 1 |
-| All unique listings | 20 | 1,161 | 2,742 | 140 |
+| All unique listings | 20 | 1,161 | 2,745 | 141 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -40,6 +40,6 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 
 **50 servers with inventory evidence** · 42 direct · 8 indirect · 0 both · 7 confirmed online.
 
-**Server data** · partial · 2026-12-20T21:48:42.292156-03:30
+**Server data** · partial · 2026-12-20T22:38:42.154897-03:30
 
 [Server inventory, coverage and charts](servers.md)
