@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-21T05:33:16.125049Z",
-  "run_id": "50735918904",
+  "attempted_at": "2026-12-21T15:07:50.451108Z",
+  "run_id": "50829805608",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
@@ -9,17 +9,17 @@
     "3843587482: No verified public thread",
     "3843276988: No verified public thread",
     "3847135921: No verified public thread",
-    "3845419659: No verified public thread",
     "3842230025: No verified public thread",
-    "3850086943: HTTP Error 429: Too Many Requests",
-    "3848417110: Public scan budget exhausted",
+    "3845419659: No verified public thread",
+    "3850086943: No verified public thread",
+    "3848417110: HTTP Error 429: Too Many Requests",
     "3843872999: Public scan budget exhausted",
     "3845419090: Public scan budget exhausted",
     "3846225397: Public scan budget exhausted",
     "3842888540: Public scan budget exhausted"
   ],
-  "collected_at": "2026-12-21T05:33:26.841266Z",
-  "fresh_until": "2026-12-21T08:33:26.841266Z",
+  "collected_at": "2026-12-21T15:08:02.000746Z",
+  "fresh_until": "2026-12-21T18:08:02.000746Z",
   "items": {
     "3856996783": {
       "title": "MTVM - MRP",
@@ -53,12 +53,12 @@
       "title": "MTVM - ULR Scopes",
       "collection": false
     },
-    "3845419659": {
-      "title": "MTVM - 300WM",
-      "collection": false
-    },
     "3842230025": {
       "title": "MTVM - 50",
+      "collection": false
+    },
+    "3845419659": {
+      "title": "MTVM - 300WM",
       "collection": false
     },
     "3850086943": {
@@ -90,21 +90,21 @@
     {
       "id": "3856996783",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
-      "retrieved_at": "2026-12-21T05:33:19.306725Z",
+      "retrieved_at": "2026-12-21T15:07:53.871739Z",
       "scope": "visible item page",
       "visible": 2
     },
     {
       "id": "3842450523",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
-      "retrieved_at": "2026-12-21T05:33:25.281095Z",
+      "retrieved_at": "2026-12-21T15:08:00.395623Z",
       "scope": "visible item page",
       "visible": 4
     },
     {
       "id": "3842661346",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
-      "retrieved_at": "2026-12-21T05:33:26.841266Z",
+      "retrieved_at": "2026-12-21T15:08:02.000746Z",
       "scope": "visible item page",
       "visible": 3
     }
@@ -122,7 +122,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "other",
       "first_observed": "2026-12-21T05:33:19.306725Z",
-      "last_observed": "2026-12-21T05:33:19.306725Z",
+      "last_observed": "2026-12-21T15:07:53.871739Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -138,7 +138,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-21T01:17:56.885168Z",
-      "last_observed": "2026-12-21T05:33:19.306725Z",
+      "last_observed": "2026-12-21T15:07:53.871739Z",
       "developer_reply": false,
       "possible_unanswered": true
     },
@@ -154,7 +154,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "compatibility question",
       "first_observed": "2026-12-07T01:33:56.740752Z",
-      "last_observed": "2026-12-21T05:33:25.281095Z",
+      "last_observed": "2026-12-21T15:08:00.395623Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -170,7 +170,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-21T05:33:25.281095Z",
+      "last_observed": "2026-12-21T15:08:00.395623Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -186,7 +186,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-21T05:33:25.281095Z",
+      "last_observed": "2026-12-21T15:08:00.395623Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -202,7 +202,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-21T05:33:25.281095Z",
+      "last_observed": "2026-12-21T15:08:00.395623Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -218,7 +218,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-20T04:55:06.327637Z",
-      "last_observed": "2026-12-21T05:33:26.841266Z",
+      "last_observed": "2026-12-21T15:08:02.000746Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -234,7 +234,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-19T19:51:18.855862Z",
-      "last_observed": "2026-12-21T05:33:26.841266Z",
+      "last_observed": "2026-12-21T15:08:02.000746Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -250,28 +250,10 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-13T17:34:02.638676Z",
-      "last_observed": "2026-12-21T05:33:26.841266Z",
+      "last_observed": "2026-12-21T15:08:02.000746Z",
       "developer_reply": false,
       "possible_unanswered": false
     }
   ],
-  "changes": [
-    {
-      "change": "new",
-      "comment_id": "519766672718069535",
-      "author": "mtvmiles",
-      "text": "Yeah, go for it.",
-      "developer": true,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-21T04:01:03Z",
-      "workshop_id": "3856996783",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
-      "classification": "other",
-      "first_observed": "2026-12-21T05:33:19.306725Z",
-      "last_observed": "2026-12-21T05:33:19.306725Z",
-      "developer_reply": false,
-      "possible_unanswered": false
-    }
-  ]
+  "changes": []
 }
