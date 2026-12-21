@@ -71,7 +71,7 @@ Population across 12 changed servers · -13
 - Direct · 798/500 · 159.6% · 0 remaining
 - Direct · 798/1000 · 79.8% · 202 remaining
 
-Workflow · in_progress at render time · Last completed #224 success
+Workflow · in_progress at render time · Last completed #225 success
 
 - Workshop expires Dec 21, 2026 08:03:11 PM NST
 - Server scan · Dec 21, 2026 06:04:59 PM NST · fresh
@@ -80,7 +80,7 @@ Workflow · in_progress at render time · Last completed #224 success
 - DZSA Launcher · partial
 - Candidates · ok · Dec 21, 2026 06:03:12 PM NST
 - Collections · ok · Dec 21, 2026 06:03:12 PM NST
-- Rankings · partial  · 0:01:15 · Tag Review trend page 1: Missing Workshop tag
-- Comments · partial  · 1:44:18 · 3818579618: No verified public thread
+- Rankings · partial  · 0:12:13 · Tag Review trend page 1: Missing Workshop tag
+- Comments · partial  · 1:55:17 · 3818579618: No verified public thread
 
 [Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)
