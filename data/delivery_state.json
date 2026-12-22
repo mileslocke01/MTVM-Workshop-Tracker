@@ -3,17 +3,6 @@
   "last_delivered": null,
   "history": [
     {
-      "evaluated_at": "2026-12-19T01:19:07.454112Z",
-      "mode": "scheduled",
-      "scheduled_slot_id": null,
-      "snapshot_collected_at": "2026-12-19T01:17:35.739624Z",
-      "collection_run_id": "50424149352",
-      "reason": "outside_scheduled_window",
-      "triggers": [],
-      "outcome": "suppressed",
-      "detail": "outside_scheduled_window"
-    },
-    {
       "evaluated_at": "2026-12-19T05:06:55.569810Z",
       "mode": "scheduled",
       "scheduled_slot_id": "2026-12-18T22:00-NST",
@@ -357,6 +346,17 @@
     },
     {
       "evaluated_at": "2026-12-22T06:40:43.003643Z",
+      "mode": "scheduled",
+      "scheduled_slot_id": null,
+      "snapshot_collected_at": "2026-12-22T06:40:36.230858Z",
+      "collection_run_id": "50992496271",
+      "reason": "outside_scheduled_window",
+      "triggers": [],
+      "outcome": "suppressed",
+      "detail": "outside_scheduled_window"
+    },
+    {
+      "evaluated_at": "2026-12-22T07:43:24.758305Z",
       "mode": "scheduled",
       "scheduled_slot_id": null,
       "snapshot_collected_at": "2026-12-22T06:40:36.230858Z",
