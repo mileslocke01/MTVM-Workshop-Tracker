@@ -3,17 +3,6 @@
   "last_delivered": null,
   "history": [
     {
-      "evaluated_at": "2026-12-18T20:33:53.828624Z",
-      "mode": "scheduled",
-      "scheduled_slot_id": null,
-      "snapshot_collected_at": "2026-12-18T20:31:54.459638Z",
-      "collection_run_id": "50382494134",
-      "reason": "outside_scheduled_window",
-      "triggers": [],
-      "outcome": "suppressed",
-      "detail": "outside_scheduled_window"
-    },
-    {
       "evaluated_at": "2026-12-18T21:55:56.373666Z",
       "mode": "scheduled",
       "scheduled_slot_id": null,
@@ -361,6 +350,21 @@
       "triggers": [],
       "outcome": "suppressed",
       "detail": "outside_scheduled_window"
+    },
+    {
+      "evaluated_at": "2026-12-22T03:22:22.142517Z",
+      "mode": "scheduled",
+      "scheduled_slot_id": "2026-12-21T22:00-NST",
+      "snapshot_collected_at": "2026-12-22T03:20:21.951709Z",
+      "collection_run_id": "50962126288",
+      "reason": "verified_trigger_matched",
+      "triggers": [
+        "subscriber_delta",
+        "visitor_threshold_ge_5",
+        "new_subscriber_peak"
+      ],
+      "outcome": "webhook_missing",
+      "detail": "DISCORD_WEBHOOK_URL secret is not configured"
     }
   ]
 }
