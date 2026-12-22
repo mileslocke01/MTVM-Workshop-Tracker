@@ -1,6 +1,6 @@
 # Public Workshop comments
 
-2026-12-21T19:50:51.935311Z
+2026-12-22T03:21:45.633271Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
@@ -126,6 +126,14 @@ Developer replies require a verified creator identifier and an explicit parent c
 - [2026-12-20T00:41:14Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988&l=english) · Honda · feedback, possible unanswered
   > Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.
 
+## MTVM - 3006
+
+- [2026-12-21T04:02:29Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090&l=english) · mtvmiles · other, developer
+  > Yeah, go ahead.
+
+- [2026-12-20T22:14:14Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090&l=english) · SHDAgentRocky · feedback, possible unanswered
+  > These rifles are dope bro, great work, I was wondering if I could include a selection of them and the prerequisite mods in my server mod pack?
+
 - 3818579618: No verified public thread
 - 3842684301: No verified public thread
 - 3843587482: No verified public thread
@@ -134,8 +142,7 @@ Developer replies require a verified creator identifier and an explicit parent c
 - 3850086943: No verified public thread
 - 3842230025: No verified public thread
 - 3845419659: No verified public thread
-- 3848417110: HTTP Error 429: Too Many Requests
-- 3843872999: Public scan budget exhausted
-- 3845419090: Public scan budget exhausted
-- 3846225397: Public scan budget exhausted
-- 3842888540: Public scan budget exhausted
+- 3848417110: No verified public thread
+- 3843872999: No verified public thread
+- 3846225397: No verified public thread
+- 3842888540: No verified public thread
