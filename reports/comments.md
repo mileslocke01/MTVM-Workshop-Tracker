@@ -1,11 +1,11 @@
 # Public Workshop comments
 
-2026-12-22T11:37:54.982393Z
+2026-12-22T16:44:26.358673Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
 
-**0 new or edited comments**
+**1 new or edited comments**
 
 ## MTVM - 338
 
@@ -113,6 +113,9 @@ Developer replies require a verified creator identifier and an explicit parent c
 
 ## MTVM - Attachments
 
+- [2026-12-22T14:37:53Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english) · baddraw46 · bug report
+  > hey I&#x27;m running several of your mods and when i tried to list my servers on dzsa i got this error The mod &#x27;MTVM Attachments&#x27; has a Steam Workshop ID of &#x27;0&#x27;
+
 - [2026-12-20T00:41:27Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english) · Honda · feedback, possible unanswered
   > Wow, your work looks awesome! Could I include it in my modpack and use it on my server? I’d really appreciate it — great job, I loved it.
 
@@ -135,14 +138,13 @@ Developer replies require a verified creator identifier and an explicit parent c
   > These rifles are dope bro, great work, I was wondering if I could include a selection of them and the prerequisite mods in my server mod pack?
 
 - 3818579618: No verified public thread
-- 3842684301: No verified public thread
 - 3843587482: No verified public thread
-- 3843276988: No verified public thread
-- 3847135921: HTTP Error 429: Too Many Requests
+- 3843276988: HTTP Error 429: Too Many Requests
+- 3847135921: Public scan budget exhausted
 - 3850086943: Public scan budget exhausted
-- 3845419659: Public scan budget exhausted
 - 3848417110: Public scan budget exhausted
 - 3842230025: Public scan budget exhausted
+- 3845419659: Public scan budget exhausted
 - 3843872999: Public scan budget exhausted
 - 3845419090: Public scan budget exhausted
 - 3846225397: Public scan budget exhausted

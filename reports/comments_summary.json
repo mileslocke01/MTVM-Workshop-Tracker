@@ -1,25 +1,24 @@
 {
-  "attempted_at": "2026-12-22T11:37:44.777979Z",
-  "run_id": "51047493705",
+  "attempted_at": "2026-12-22T16:44:16.030057Z",
+  "run_id": "51113054821",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
     "3818579618: No verified public thread",
-    "3842684301: No verified public thread",
     "3843587482: No verified public thread",
-    "3843276988: No verified public thread",
-    "3847135921: HTTP Error 429: Too Many Requests",
+    "3843276988: HTTP Error 429: Too Many Requests",
+    "3847135921: Public scan budget exhausted",
     "3850086943: Public scan budget exhausted",
-    "3845419659: Public scan budget exhausted",
     "3848417110: Public scan budget exhausted",
     "3842230025: Public scan budget exhausted",
+    "3845419659: Public scan budget exhausted",
     "3843872999: Public scan budget exhausted",
     "3845419090: Public scan budget exhausted",
     "3846225397: Public scan budget exhausted",
     "3842888540: Public scan budget exhausted"
   ],
-  "collected_at": "2026-12-22T11:37:54.982393Z",
-  "fresh_until": "2026-12-22T14:37:54.982393Z",
+  "collected_at": "2026-12-22T16:44:26.358673Z",
+  "fresh_until": "2026-12-22T19:44:26.358673Z",
   "items": {
     "3856996783": {
       "title": "MTVM - MRP",
@@ -57,16 +56,16 @@
       "title": "MTVM - Scaled Ragdolls",
       "collection": false
     },
-    "3845419659": {
-      "title": "MTVM - 300WM",
-      "collection": false
-    },
     "3848417110": {
       "title": "MTVM - 7.82 Warbird",
       "collection": false
     },
     "3842230025": {
       "title": "MTVM - 50",
+      "collection": false
+    },
+    "3845419659": {
+      "title": "MTVM - 300WM",
       "collection": false
     },
     "3843872999": {
@@ -90,21 +89,28 @@
     {
       "id": "3856996783",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
-      "retrieved_at": "2026-12-22T11:37:47.752118Z",
+      "retrieved_at": "2026-12-22T16:44:18.822403Z",
       "scope": "visible item page",
       "visible": 2
     },
     {
+      "id": "3842684301",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
+      "retrieved_at": "2026-12-22T16:44:21.938960Z",
+      "scope": "visible item page",
+      "visible": 1
+    },
+    {
       "id": "3842450523",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
-      "retrieved_at": "2026-12-22T11:37:53.563816Z",
+      "retrieved_at": "2026-12-22T16:44:24.946643Z",
       "scope": "visible item page",
       "visible": 4
     },
     {
       "id": "3842661346",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
-      "retrieved_at": "2026-12-22T11:37:54.982393Z",
+      "retrieved_at": "2026-12-22T16:44:26.358673Z",
       "scope": "visible item page",
       "visible": 3
     }
@@ -122,7 +128,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "other",
       "first_observed": "2026-12-21T05:33:19.306725Z",
-      "last_observed": "2026-12-22T11:37:47.752118Z",
+      "last_observed": "2026-12-22T16:44:18.822403Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -138,9 +144,25 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-21T01:17:56.885168Z",
-      "last_observed": "2026-12-22T11:37:47.752118Z",
+      "last_observed": "2026-12-22T16:44:18.822403Z",
       "developer_reply": false,
       "possible_unanswered": true
+    },
+    {
+      "comment_id": "519766852450219592",
+      "author": "baddraw46",
+      "text": "hey I'm running several of your mods and when i tried to list my servers on dzsa i got this error The mod 'MTVM Attachments' has a Steam Workshop ID of '0'",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-22T14:37:53Z",
+      "workshop_id": "3842684301",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
+      "classification": "bug report",
+      "first_observed": "2026-12-22T16:44:21.938960Z",
+      "last_observed": "2026-12-22T16:44:21.938960Z",
+      "developer_reply": false,
+      "possible_unanswered": false
     },
     {
       "comment_id": "574934467727219296",
@@ -154,7 +176,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "compatibility question",
       "first_observed": "2026-12-07T01:33:56.740752Z",
-      "last_observed": "2026-12-22T11:37:53.563816Z",
+      "last_observed": "2026-12-22T16:44:24.946643Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -170,7 +192,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-22T11:37:53.563816Z",
+      "last_observed": "2026-12-22T16:44:24.946643Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -186,7 +208,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-22T11:37:53.563816Z",
+      "last_observed": "2026-12-22T16:44:24.946643Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -202,7 +224,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-22T11:37:53.563816Z",
+      "last_observed": "2026-12-22T16:44:24.946643Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -218,7 +240,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-20T04:55:06.327637Z",
-      "last_observed": "2026-12-22T11:37:54.982393Z",
+      "last_observed": "2026-12-22T16:44:26.358673Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -234,7 +256,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-19T19:51:18.855862Z",
-      "last_observed": "2026-12-22T11:37:54.982393Z",
+      "last_observed": "2026-12-22T16:44:26.358673Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -250,10 +272,28 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-13T17:34:02.638676Z",
-      "last_observed": "2026-12-22T11:37:54.982393Z",
+      "last_observed": "2026-12-22T16:44:26.358673Z",
       "developer_reply": false,
       "possible_unanswered": false
     }
   ],
-  "changes": []
+  "changes": [
+    {
+      "change": "new",
+      "comment_id": "519766852450219592",
+      "author": "baddraw46",
+      "text": "hey I'm running several of your mods and when i tried to list my servers on dzsa i got this error The mod 'MTVM Attachments' has a Steam Workshop ID of '0'",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-22T14:37:53Z",
+      "workshop_id": "3842684301",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
+      "classification": "bug report",
+      "first_observed": "2026-12-22T16:44:21.938960Z",
+      "last_observed": "2026-12-22T16:44:21.938960Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    }
+  ]
 }
