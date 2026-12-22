@@ -1,20 +1,9 @@
 {
-  "attempted_at": "2026-12-22T03:21:23.266221Z",
-  "run_id": "50962126288",
+  "attempted_at": "2026-12-22T05:22:05.524426Z",
+  "run_id": "50980072617",
   "interval_hours": 3,
-  "status": "partial",
+  "status": "unavailable",
   "errors": [
-    "3818579618: No verified public thread",
-    "3842684301: No verified public thread",
-    "3843587482: No verified public thread",
-    "3843276988: No verified public thread",
-    "3847135921: No verified public thread",
-    "3850086943: No verified public thread",
-    "3842230025: No verified public thread",
-    "3845419659: No verified public thread",
-    "3848417110: No verified public thread",
-    "3843872999: No verified public thread",
-    "3846225397: No verified public thread",
-    "3842888540: No verified public thread"
+    "ValueError: No prior comments visible. Retaining last verified import."
   ]
 }
