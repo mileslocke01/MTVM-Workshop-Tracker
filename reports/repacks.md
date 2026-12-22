@@ -1,12 +1,12 @@
 # MTVM Workshop repack subscriptions
 
-**839 direct subscriptions** · **427 confirmed-pack subscriptions** · **5 measured packs**
+**850 direct subscriptions** · **428 confirmed-pack subscriptions** · **5 measured packs**
 
-**Direct collection** · December 22, 2026 at 03:10:36 NST · Steam Workshop API
+**Direct collection** · December 22, 2026 at 08:06:47 NST · Steam Workshop API
 
-**Repack collection** · December 22, 2026 at 03:10:36 NST · Steam Workshop API
+**Repack collection** · December 22, 2026 at 08:06:47 NST · Steam Workshop API
 
-**Repack comparison** · December 22, 2026 at 01:51:10 NST · Steam Workshop API
+**Repack comparison** · December 22, 2026 at 03:10:36 NST · Steam Workshop API
 
 **Portfolio repack change** · +1 subscriptions
 
@@ -18,29 +18,29 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 
 | Original mod | Direct subscriptions | Confirmed packs | Pack subscriptions | Pack change |
 |---|---:|---:|---:|---:|
-| [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 88 | 0 | 0 | +0 |
-| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 78 | 0 | 0 | +0 |
-| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 85 | 2 | 74 | +1 |
+| [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 91 | 0 | 0 | +0 |
+| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 79 | 0 | 0 | +0 |
+| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 86 | 2 | 75 | +1 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 59 | 1 | 0 | +0 |
-| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 45 | 4 | 377 | +1 |
-| [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 67 | 2 | 74 | +1 |
-| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 137 | 2 | 74 | +1 |
-| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 42 | 0 | 0 | +0 |
-| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 24 | 0 | 0 | +0 |
+| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 45 | 4 | 377 | +0 |
+| [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 67 | 2 | 75 | +1 |
+| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 139 | 2 | 75 | +1 |
+| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 44 | 0 | 0 | +0 |
+| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 25 | 0 | 0 | +0 |
 | [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 35 | 1 | 0 | +0 |
-| [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 42 | 0 | 0 | +0 |
-| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 52 | 4 | 417 | +1 |
+| [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 43 | 0 | 0 | +0 |
+| [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 52 | 4 | 418 | +1 |
 | [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 51 | 1 | 0 | +0 |
 | [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 22 | 1 | 0 | +0 |
-| [MTVM Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 12 | 1 | 74 | +1 |
+| [MTVM Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 12 | 1 | 75 | +1 |
 
 ## Confirmed third-party packs
 
 | Workshop pack | MTVM mods included | Subscribers | Change | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|
-| [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 293 | +0 | 109 | 0 |
-| [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM Bevs | 74 | +1 | 43 | 1 |
-| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | MTVM50 | 50 | +0 | 3 | 0 |
+| [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 292 | -1 | 109 | 0 |
+| [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM Bevs | 75 | +1 | 44 | 1 |
+| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | MTVM50 | 51 | +1 | 3 | 0 |
 | [COB_WeaponPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3843754734) | MTVM408 | 10 | +0 | 26 | 0 |
 | [CipherZ Server Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3839315696) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM338, MTVM300PRC, MTVM3006, MTVM300WM | 0 | +0 | 1 | 0 |
 
