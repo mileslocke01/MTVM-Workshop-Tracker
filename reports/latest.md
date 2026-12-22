@@ -34,7 +34,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/d991a76fa977e0b7e1a5060cdad8a90260cfce1a/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
@@ -48,16 +48,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 3. Releases, updates and visibility
 
-- Budget Rifle Pack - 1.30.6 · Animation · Most Popular (One Week) · 40 → #44
-- MTVM - Scaled Ragdolls · Animation · Most Popular (One Week) · 45 → #51
-- MTVM - Scaled Ragdolls · Character · Most Popular (One Week) · 53 → #59
-- Budget Rifle Pack - 1.30.6 · Economy · Most Popular (One Week) · 35 → #39
-- Budget Rifle Pack - 1.30.6 · Sound · Most Popular (One Week) · 29 → #32
-- MTVM - 7.82 Warbird · Sound · Most Popular (One Week) · 40 → #46
-- Budget Rifle Pack - 1.30.6 · Weapon · Most Popular (One Week) · 36 → #39
-- MTVM - Attachments · Weapon · Most Popular (One Week) · 34 → #37
-- MTVM - ULR Scopes · Weapon · Most Popular (One Week) · 46 → #50
-- MTVM - 7.82 Warbird · Weapon · Most Popular (One Week) · 45 → #49
+No new verified events this collection.
 
 ## 4. Distribution and adoption
 
@@ -81,7 +72,7 @@ Population across 12 changed servers · -5
 - Direct · 889/500 · 177.8% · 0 remaining
 - Direct · 889/1000 · 88.9% · 111 remaining
 
-Workflow · in_progress at render time · Last completed #234 success
+Workflow · in_progress at render time · Last completed #235 success
 
 - Workshop expires Dec 22, 2026 06:25:10 PM NST
 - Server scan · Dec 22, 2026 04:26:58 PM NST · fresh
@@ -90,7 +81,7 @@ Workflow · in_progress at render time · Last completed #234 success
 - DZSA Launcher · partial
 - Candidates · ok · Dec 22, 2026 04:25:10 PM NST
 - Collections · ok · Dec 22, 2026 04:25:10 PM NST
-- Rankings · partial  · 0:01:22 · Tag Review trend page 1: Missing Workshop tag
-- Comments · unavailable stale · 3:12:44 · ValueError: No prior comments visible. Retaining last verified import.
+- Rankings · partial  · 0:02:38 · Tag Review trend page 1: Missing Workshop tag
+- Comments · unavailable stale · 3:13:59 · ValueError: No prior comments visible. Retaining last verified import.
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/d991a76fa977e0b7e1a5060cdad8a90260cfce1a/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/d991a76fa977e0b7e1a5060cdad8a90260cfce1a/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/d991a76fa977e0b7e1a5060cdad8a90260cfce1a/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)
