@@ -34,7 +34,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/ee1e80ce391e39b1cd7a1335488b31d58417fb21/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
@@ -81,7 +81,7 @@ Workflow · in_progress at render time · Last completed #235 success
 - DZSA Launcher · partial
 - Candidates · ok · Dec 22, 2026 04:25:10 PM NST
 - Collections · ok · Dec 22, 2026 04:25:10 PM NST
-- Rankings · partial  · 0:02:38 · Tag Review trend page 1: Missing Workshop tag
-- Comments · unavailable stale · 3:13:59 · ValueError: No prior comments visible. Retaining last verified import.
+- Rankings · partial  · 0:02:39 · Tag Review trend page 1: Missing Workshop tag
+- Comments · unavailable stale · 3:14:01 · ValueError: No prior comments visible. Retaining last verified import.
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/ee1e80ce391e39b1cd7a1335488b31d58417fb21/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/ee1e80ce391e39b1cd7a1335488b31d58417fb21/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/ee1e80ce391e39b1cd7a1335488b31d58417fb21/reports)
