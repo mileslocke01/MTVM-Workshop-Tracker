@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "51335526134",
+  "collection_run_id": "51346719036",
   "collection_slot": "2026-12-23T12:00:00Z",
-  "collection_trigger": "workflow_dispatch",
+  "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-23T14:45:41.285760Z",
+  "fresh_until": "2026-12-23T15:42:40.278507Z",
   "direct": {
-    "collected_at": "2026-12-23T12:45:41.285760Z",
-    "collected_at_local": "2026-12-23T09:15:41.285760-03:30",
+    "collected_at": "2026-12-23T13:42:40.278507Z",
+    "collected_at_local": "2026-12-23T10:12:40.278507-03:30",
     "listing_count": 15,
     "totals": {
       "subscribers": 906,
-      "visitors": 3113,
-      "favorites": 155
+      "visitors": 3120,
+      "favorites": 156
     }
   },
   "indirect": {
-    "collected_at": "2026-12-23T12:45:41.285760Z",
-    "collected_at_local": "2026-12-23T09:15:41.285760-03:30",
+    "collected_at": "2026-12-23T13:42:40.278507Z",
+    "collected_at_local": "2026-12-23T10:12:40.278507-03:30",
     "listing_count": 5,
     "totals": {
-      "subscribers": 433,
+      "subscribers": 432,
       "visitors": 183,
       "favorites": 1
     },
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-23T12:45:41.285760Z",
-        "confirmed_at": "2026-12-23T12:45:41.570951Z"
+        "first_check": "2026-12-23T13:42:40.278507Z",
+        "confirmed_at": "2026-12-23T13:42:40.353014Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-23T12:45:41.285760Z",
-        "confirmed_at": "2026-12-23T12:45:41.570951Z"
+        "first_check": "2026-12-23T13:42:40.278507Z",
+        "confirmed_at": "2026-12-23T13:42:40.353014Z"
       }
     }
   },
@@ -41,9 +41,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 1339,
-      "visitors": 3296,
-      "favorites": 156
+      "subscribers": 1338,
+      "visitors": 3303,
+      "favorites": 157
     },
     "unique_people": null,
     "server_installations": null,
@@ -94,6 +94,13 @@
       "indirect_subscribers": 78
     },
     {
+      "id": "3847135921",
+      "name": "MTVM - ULR Scopes",
+      "direct_subscribers": 46,
+      "confirmed_pack_ids": [],
+      "indirect_subscribers": 0
+    },
+    {
       "id": "3842450523",
       "name": "MTVM408",
       "direct_subscribers": 46,
@@ -103,14 +110,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 383
-    },
-    {
-      "id": "3847135921",
-      "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 46,
-      "confirmed_pack_ids": [],
-      "indirect_subscribers": 0
+      "indirect_subscribers": 382
     },
     {
       "id": "3842661346",
@@ -146,7 +146,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 422
+      "indirect_subscribers": 421
     },
     {
       "id": "3845419659",
@@ -187,22 +187,22 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-23T11:30:31.082118Z",
-    "collected_at_local": "2026-12-23T08:00:31.082118-03:30",
-    "fresh_until": "2026-12-23T15:30:31.082118Z",
-    "collection_run_id": "51320993825",
+    "collected_at": "2026-12-23T13:42:45.337958Z",
+    "collected_at_local": "2026-12-23T10:12:45.337958-03:30",
+    "fresh_until": "2026-12-23T17:42:45.337958Z",
+    "collection_run_id": "51346719036",
     "metrics": {
       "direct": 48,
       "indirect": 9,
       "either": 57,
       "both": 0,
-      "matched_in_this_collection": 24,
-      "last_known_only": 33,
-      "online_confirmed": 7,
-      "population": 13,
-      "population_reporting_servers": 22,
-      "capacity": 622,
-      "capacity_reporting_servers": 22,
+      "matched_in_this_collection": 16,
+      "last_known_only": 41,
+      "online_confirmed": 0,
+      "population": 10,
+      "population_reporting_servers": 16,
+      "capacity": 516,
+      "capacity_reporting_servers": 16,
       "countries": {
         "Unknown": 36,
         "United States": 12,
