@@ -1,6 +1,6 @@
 # Public Workshop comments
 
-2026-12-23T02:21:16.078769Z
+2026-12-23T05:57:37.610933Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
@@ -113,6 +113,9 @@ Developer replies require a verified creator identifier and an explicit parent c
 
 ## MTVM - Attachments
 
+- [2026-12-23T02:34:12Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english) · mtvmiles · feedback, developer
+  > thanks for the heads up, pushing a quick update to fix publishedid in meta.cpp
+
 - [2026-12-22T19:13:45Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english) · Bendher · other
   > Hello, Just like baddraw46, ID 0, you should reupload your mod with meta.cpp correctedcorrected
 
@@ -140,14 +143,15 @@ Developer replies require a verified creator identifier and an explicit parent c
 - [2026-12-20T22:14:14Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090&l=english) · SHDAgentRocky · feedback, possible unanswered
   > These rifles are dope bro, great work, I was wondering if I could include a selection of them and the prerequisite mods in my server mod pack?
 
+- 3856996783: No verified public thread
 - 3818579618: No verified public thread
 - 3843587482: No verified public thread
 - 3843276988: No verified public thread
 - 3847135921: No verified public thread
 - 3850086943: No verified public thread
-- 3848417110: HTTP Error 429: Too Many Requests
-- 3842230025: Public scan budget exhausted
-- 3845419659: Public scan budget exhausted
+- 3848417110: No verified public thread
+- 3842230025: No verified public thread
+- 3845419659: HTTP Error 429: Too Many Requests
 - 3843872999: Public scan budget exhausted
 - 3845419090: Public scan budget exhausted
 - 3846225397: Public scan budget exhausted
