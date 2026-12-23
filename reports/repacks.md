@@ -2,11 +2,11 @@
 
 **906 direct subscriptions** · **433 confirmed-pack subscriptions** · **5 measured packs**
 
-**Direct collection** · December 23, 2026 at 07:58:41 NST · Steam Workshop API
+**Direct collection** · December 23, 2026 at 09:15:41 NST · Steam Workshop API
 
-**Repack collection** · December 23, 2026 at 07:58:41 NST · Steam Workshop API
+**Repack collection** · December 23, 2026 at 09:15:41 NST · Steam Workshop API
 
-**Repack comparison** · December 23, 2026 at 02:26:23 NST · Steam Workshop API
+**Repack comparison** · December 23, 2026 at 07:58:41 NST · Steam Workshop API
 
 **Portfolio repack change** · +0 subscriptions
 
@@ -22,11 +22,11 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 83 | 0 | 0 | +0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 89 | 2 | 78 | +0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 58 | 1 | 2 | +0 |
-| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 162 | 2 | 78 | +0 |
+| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 161 | 2 | 78 | +0 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 46 | 4 | 383 | +0 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 46 | 0 | 0 | +0 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 68 | 2 | 78 | +0 |
-| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 27 | 0 | 0 | +0 |
+| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 28 | 0 | 0 | +0 |
 | [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 44 | 0 | 0 | +0 |
 | [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 52 | 4 | 422 | +0 |
 | [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 36 | 1 | 2 | +0 |

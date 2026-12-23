@@ -1,22 +1,22 @@
 {
-  "collection_run_id": "51320993825",
-  "collection_slot": "2026-12-23T09:00:00Z",
-  "collection_trigger": "schedule",
+  "collection_run_id": "51335526134",
+  "collection_slot": "2026-12-23T12:00:00Z",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-23T13:28:41.938692Z",
+  "fresh_until": "2026-12-23T14:45:41.285760Z",
   "direct": {
-    "collected_at": "2026-12-23T11:28:41.938692Z",
-    "collected_at_local": "2026-12-23T07:58:41.938692-03:30",
+    "collected_at": "2026-12-23T12:45:41.285760Z",
+    "collected_at_local": "2026-12-23T09:15:41.285760-03:30",
     "listing_count": 15,
     "totals": {
       "subscribers": 906,
-      "visitors": 3104,
-      "favorites": 154
+      "visitors": 3113,
+      "favorites": 155
     }
   },
   "indirect": {
-    "collected_at": "2026-12-23T11:28:41.938692Z",
-    "collected_at_local": "2026-12-23T07:58:41.938692-03:30",
+    "collected_at": "2026-12-23T12:45:41.285760Z",
+    "collected_at_local": "2026-12-23T09:15:41.285760-03:30",
     "listing_count": 5,
     "totals": {
       "subscribers": 433,
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-23T11:28:41.938692Z",
-        "confirmed_at": "2026-12-23T11:28:42.099733Z"
+        "first_check": "2026-12-23T12:45:41.285760Z",
+        "confirmed_at": "2026-12-23T12:45:41.570951Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-23T11:28:41.938692Z",
-        "confirmed_at": "2026-12-23T11:28:42.099733Z"
+        "first_check": "2026-12-23T12:45:41.285760Z",
+        "confirmed_at": "2026-12-23T12:45:41.570951Z"
       }
     }
   },
@@ -42,8 +42,8 @@
     "listing_count": 20,
     "totals": {
       "subscribers": 1339,
-      "visitors": 3287,
-      "favorites": 155
+      "visitors": 3296,
+      "favorites": 156
     },
     "unique_people": null,
     "server_installations": null,
@@ -86,7 +86,7 @@
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 162,
+      "direct_subscribers": 161,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -125,7 +125,7 @@
     {
       "id": "3850086943",
       "name": "MTVM - Scaled Ragdolls",
-      "direct_subscribers": 27,
+      "direct_subscribers": 28,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
