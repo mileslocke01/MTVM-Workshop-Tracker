@@ -1,15 +1,15 @@
 {
-  "attempted_at": "2026-12-22T16:44:16.030057Z",
-  "run_id": "51113054821",
+  "attempted_at": "2026-12-23T02:21:04.607002Z",
+  "run_id": "51226973914",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
     "3818579618: No verified public thread",
     "3843587482: No verified public thread",
-    "3843276988: HTTP Error 429: Too Many Requests",
-    "3847135921: Public scan budget exhausted",
-    "3850086943: Public scan budget exhausted",
-    "3848417110: Public scan budget exhausted",
+    "3843276988: No verified public thread",
+    "3847135921: No verified public thread",
+    "3850086943: No verified public thread",
+    "3848417110: HTTP Error 429: Too Many Requests",
     "3842230025: Public scan budget exhausted",
     "3845419659: Public scan budget exhausted",
     "3843872999: Public scan budget exhausted",
@@ -17,8 +17,8 @@
     "3846225397: Public scan budget exhausted",
     "3842888540: Public scan budget exhausted"
   ],
-  "collected_at": "2026-12-22T16:44:26.358673Z",
-  "fresh_until": "2026-12-22T19:44:26.358673Z",
+  "collected_at": "2026-12-23T02:21:16.078769Z",
+  "fresh_until": "2026-12-23T05:21:16.078769Z",
   "items": {
     "3856996783": {
       "title": "MTVM - MRP",
@@ -40,12 +40,12 @@
       "title": "MTVM - 408",
       "collection": false
     },
-    "3842661346": {
-      "title": "MTVM - 308",
-      "collection": false
-    },
     "3843276988": {
       "title": "MTVM - Ammo",
+      "collection": false
+    },
+    "3842661346": {
+      "title": "MTVM - 308",
       "collection": false
     },
     "3847135921": {
@@ -89,28 +89,28 @@
     {
       "id": "3856996783",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
-      "retrieved_at": "2026-12-22T16:44:18.822403Z",
+      "retrieved_at": "2026-12-23T02:21:07.354649Z",
       "scope": "visible item page",
       "visible": 2
     },
     {
       "id": "3842684301",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
-      "retrieved_at": "2026-12-22T16:44:21.938960Z",
+      "retrieved_at": "2026-12-23T02:21:10.406430Z",
       "scope": "visible item page",
-      "visible": 1
+      "visible": 2
     },
     {
       "id": "3842450523",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
-      "retrieved_at": "2026-12-22T16:44:24.946643Z",
+      "retrieved_at": "2026-12-23T02:21:13.291919Z",
       "scope": "visible item page",
       "visible": 4
     },
     {
       "id": "3842661346",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
-      "retrieved_at": "2026-12-22T16:44:26.358673Z",
+      "retrieved_at": "2026-12-23T02:21:16.078769Z",
       "scope": "visible item page",
       "visible": 3
     }
@@ -128,7 +128,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "other",
       "first_observed": "2026-12-21T05:33:19.306725Z",
-      "last_observed": "2026-12-22T16:44:18.822403Z",
+      "last_observed": "2026-12-23T02:21:07.354649Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -144,9 +144,25 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english",
       "classification": "repack request",
       "first_observed": "2026-12-21T01:17:56.885168Z",
-      "last_observed": "2026-12-22T16:44:18.822403Z",
+      "last_observed": "2026-12-23T02:21:07.354649Z",
       "developer_reply": false,
       "possible_unanswered": true
+    },
+    {
+      "comment_id": "519766852450242521",
+      "author": "Bendher",
+      "text": "Hello, Just like baddraw46, ID 0, you should reupload your mod with meta.cpp correctedcorrected",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-22T19:13:45Z",
+      "workshop_id": "3842684301",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-23T02:21:10.406430Z",
+      "last_observed": "2026-12-23T02:21:10.406430Z",
+      "developer_reply": false,
+      "possible_unanswered": false
     },
     {
       "comment_id": "519766852450219592",
@@ -160,7 +176,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "bug report",
       "first_observed": "2026-12-22T16:44:21.938960Z",
-      "last_observed": "2026-12-22T16:44:21.938960Z",
+      "last_observed": "2026-12-23T02:21:10.406430Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -176,7 +192,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "compatibility question",
       "first_observed": "2026-12-07T01:33:56.740752Z",
-      "last_observed": "2026-12-22T16:44:24.946643Z",
+      "last_observed": "2026-12-23T02:21:13.291919Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -192,7 +208,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-22T16:44:24.946643Z",
+      "last_observed": "2026-12-23T02:21:13.291919Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -208,7 +224,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-22T16:44:24.946643Z",
+      "last_observed": "2026-12-23T02:21:13.291919Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -224,7 +240,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-22T16:44:24.946643Z",
+      "last_observed": "2026-12-23T02:21:13.291919Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -240,7 +256,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-20T04:55:06.327637Z",
-      "last_observed": "2026-12-22T16:44:26.358673Z",
+      "last_observed": "2026-12-23T02:21:16.078769Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -256,7 +272,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-19T19:51:18.855862Z",
-      "last_observed": "2026-12-22T16:44:26.358673Z",
+      "last_observed": "2026-12-23T02:21:16.078769Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -272,7 +288,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-13T17:34:02.638676Z",
-      "last_observed": "2026-12-22T16:44:26.358673Z",
+      "last_observed": "2026-12-23T02:21:16.078769Z",
       "developer_reply": false,
       "possible_unanswered": false
     }
@@ -280,18 +296,18 @@
   "changes": [
     {
       "change": "new",
-      "comment_id": "519766852450219592",
-      "author": "baddraw46",
-      "text": "hey I'm running several of your mods and when i tried to list my servers on dzsa i got this error The mod 'MTVM Attachments' has a Steam Workshop ID of '0'",
+      "comment_id": "519766852450242521",
+      "author": "Bendher",
+      "text": "Hello, Just like baddraw46, ID 0, you should reupload your mod with meta.cpp correctedcorrected",
       "developer": false,
       "reply_to": null,
       "edited": false,
-      "published_at": "2026-12-22T14:37:53Z",
+      "published_at": "2026-12-22T19:13:45Z",
       "workshop_id": "3842684301",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
-      "classification": "bug report",
-      "first_observed": "2026-12-22T16:44:21.938960Z",
-      "last_observed": "2026-12-22T16:44:21.938960Z",
+      "classification": "other",
+      "first_observed": "2026-12-23T02:21:10.406430Z",
+      "last_observed": "2026-12-23T02:21:10.406430Z",
       "developer_reply": false,
       "possible_unanswered": false
     }

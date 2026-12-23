@@ -1,9 +1,21 @@
 {
-  "attempted_at": "2026-12-22T20:02:44.837547Z",
-  "run_id": "51156217021",
+  "attempted_at": "2026-12-23T02:21:04.607002Z",
+  "run_id": "51226973914",
   "interval_hours": 3,
-  "status": "unavailable",
+  "status": "partial",
   "errors": [
-    "ValueError: No prior comments visible. Retaining last verified import."
-  ]
+    "3818579618: No verified public thread",
+    "3843587482: No verified public thread",
+    "3843276988: No verified public thread",
+    "3847135921: No verified public thread",
+    "3850086943: No verified public thread",
+    "3848417110: HTTP Error 429: Too Many Requests",
+    "3842230025: Public scan budget exhausted",
+    "3845419659: Public scan budget exhausted",
+    "3843872999: Public scan budget exhausted",
+    "3845419090: Public scan budget exhausted",
+    "3846225397: Public scan budget exhausted",
+    "3842888540: Public scan budget exhausted"
+  ],
+  "retry_at": "2026-12-23T05:21:04.607002Z"
 }

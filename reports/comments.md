@@ -1,6 +1,6 @@
 # Public Workshop comments
 
-2026-12-22T16:44:26.358673Z
+2026-12-23T02:21:16.078769Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
@@ -113,6 +113,9 @@ Developer replies require a verified creator identifier and an explicit parent c
 
 ## MTVM - Attachments
 
+- [2026-12-22T19:13:45Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english) · Bendher · other
+  > Hello, Just like baddraw46, ID 0, you should reupload your mod with meta.cpp correctedcorrected
+
 - [2026-12-22T14:37:53Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english) · baddraw46 · bug report
   > hey I&#x27;m running several of your mods and when i tried to list my servers on dzsa i got this error The mod &#x27;MTVM Attachments&#x27; has a Steam Workshop ID of &#x27;0&#x27;
 
@@ -139,10 +142,10 @@ Developer replies require a verified creator identifier and an explicit parent c
 
 - 3818579618: No verified public thread
 - 3843587482: No verified public thread
-- 3843276988: HTTP Error 429: Too Many Requests
-- 3847135921: Public scan budget exhausted
-- 3850086943: Public scan budget exhausted
-- 3848417110: Public scan budget exhausted
+- 3843276988: No verified public thread
+- 3847135921: No verified public thread
+- 3850086943: No verified public thread
+- 3848417110: HTTP Error 429: Too Many Requests
 - 3842230025: Public scan budget exhausted
 - 3845419659: Public scan budget exhausted
 - 3843872999: Public scan budget exhausted
