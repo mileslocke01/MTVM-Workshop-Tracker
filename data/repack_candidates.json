@@ -1,11 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T12:47:04.443633Z",
+  "updated_at": "2026-12-24T12:59:30.880180Z",
   "provider_status": {
     "status": "ok",
-    "checked_ids": 6,
-    "requested_ids": 6,
-    "checked_at": "2026-12-24T12:47:04.443633Z",
+    "checked_ids": 10,
+    "requested_ids": 10,
+    "skipped_ttl": 6,
+    "total_due": 31,
+    "unchanged_cached": 0,
+    "retry_after_until": null,
+    "checked_at": "2026-12-24T12:59:30.880180Z",
     "errors": []
   },
   "allowed_statuses": [
@@ -42,6 +46,11 @@
         "visibility": 0,
         "banned": false,
         "subscribers": 10
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 0,
+        "reasons": []
       }
     },
     {
@@ -65,6 +74,11 @@
         "visibility": 0,
         "banned": false,
         "subscribers": 13
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 0,
+        "reasons": []
       }
     },
     {
@@ -91,6 +105,14 @@
         "visibility": 0,
         "banned": false,
         "subscribers": 458
+      },
+      "priority": {
+        "tier": "priority_verification",
+        "score": 35,
+        "reasons": [
+          "status:Awaiting index coverage",
+          "mpak_verification_priority"
+        ]
       }
     },
     {
@@ -117,6 +139,14 @@
         "visibility": 0,
         "banned": false,
         "subscribers": 437
+      },
+      "priority": {
+        "tier": "priority_verification",
+        "score": 35,
+        "reasons": [
+          "status:Awaiting index coverage",
+          "mpak_verification_priority"
+        ]
       }
     },
     {
@@ -143,6 +173,14 @@
         "visibility": 0,
         "banned": false,
         "subscribers": 359
+      },
+      "priority": {
+        "tier": "priority_verification",
+        "score": 35,
+        "reasons": [
+          "status:Awaiting index coverage",
+          "mpak_verification_priority"
+        ]
       }
     },
     {
@@ -169,6 +207,14 @@
         "visibility": 0,
         "banned": false,
         "subscribers": 348
+      },
+      "priority": {
+        "tier": "priority_verification",
+        "score": 35,
+        "reasons": [
+          "status:Awaiting index coverage",
+          "mpak_verification_priority"
+        ]
       }
     },
     {
@@ -196,7 +242,1193 @@
         }
       ],
       "last_checked_at": null,
-      "steam_status": null
+      "steam_status": null,
+      "priority": {
+        "tier": "shared_asset_lead",
+        "score": 30,
+        "reasons": [
+          "isolated_low_overlap",
+          "status:Shared asset match"
+        ]
+      }
+    },
+    {
+      "id": "2443122116",
+      "title": "SNAFU Weapons",
+      "source_identifier": "SNAFU Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:39.217886Z",
+      "last_seen_at": "2026-12-24T12:48:39.217886Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:39.217886Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "109.248.4.85:2302",
+            "15.204.215.165:9415",
+            "173.234.137.181:33001",
+            "208.115.219.250:27120",
+            "38.103.248.74:27593",
+            "66.151.242.114:2312",
+            "DayZMetrics:124734717",
+            "DayZMetrics:293848472",
+            "DayZMetrics:313623642"
+          ],
+          "carried_forward_server_keys": [
+            "103.45.143.71:2302",
+            "145.40.40.13:2302",
+            "208.115.196.12:2680"
+          ],
+          "server_count": 12,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": "2026-12-24T12:59:30.880180Z",
+      "steam_status": {
+        "result": 1,
+        "title": "SNAFU Weapons",
+        "creator": "76561197974118919",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 1578832
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 15,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2143128974",
+      "title": "Advanced Weapon Scopes",
+      "source_identifier": "Advanced Weapon Scopes",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:17.666167Z",
+      "last_seen_at": "2026-12-24T12:48:17.666167Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:17.666167Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "188.40.137.144:3202",
+            "38.103.248.74:27593",
+            "DayZMetrics:10750932"
+          ],
+          "carried_forward_server_keys": [
+            "DayZMetrics:386647198",
+            "DayZMetrics:415567974"
+          ],
+          "server_count": 5,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": "2026-12-24T12:59:30.880180Z",
+      "steam_status": {
+        "result": 1,
+        "title": "Advanced Weapon Scopes",
+        "creator": "76561198002219612",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 2739355
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 8,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2155726353",
+      "title": "Mortys Weapons",
+      "source_identifier": "Mortys Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:22.002590Z",
+      "last_seen_at": "2026-12-24T12:48:22.002590Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:22.002590Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "173.234.137.181:33001",
+            "66.151.242.114:2312",
+            "DayZMetrics:124734717",
+            "DayZMetrics:293848472"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 4,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": "2026-12-24T12:59:30.880180Z",
+      "steam_status": {
+        "result": 1,
+        "title": "Mortys Weapons",
+        "creator": "76561198128191139",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 1131437
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 8,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3837116300",
+      "title": "Backpack Weapons, Melee Slot + 2x Capacity",
+      "source_identifier": "Backpack Weapons, Melee Slot + 2x Capacity",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:26.375937Z",
+      "last_seen_at": "2026-12-24T12:48:26.375937Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:26.375937Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "208.115.219.250:27120",
+            "41.76.213.221:2555",
+            "DayZMetrics:10750932",
+            "DayZMetrics:150175200"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 4,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 8,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3571685323",
+      "title": "AJs Weapons",
+      "source_identifier": "AJs Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-23T19:36:26.982522Z",
+      "last_seen_at": "2026-12-23T19:36:26.982522Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-23T19:36:26.982522Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "163.245.197.139:2680",
+            "DayZMetrics:315224677",
+            "DayZMetrics:406822882"
+          ],
+          "server_count": 3,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 3,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3612546508",
+      "title": "My Delta Force Weapons",
+      "source_identifier": "My Delta Force Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:47:10.120835Z",
+      "last_seen_at": "2026-12-24T12:47:10.120835Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:47:10.120835Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "193.34.77.152:2309",
+            "41.76.213.221:2555"
+          ],
+          "carried_forward_server_keys": [
+            "103.45.143.71:2302"
+          ],
+          "server_count": 3,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 5,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3152346698",
+      "title": "[M.W.P] Modular Weapon Pack",
+      "source_identifier": "[M.W.P] Modular Weapon Pack",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:43.546121Z",
+      "last_seen_at": "2026-12-24T12:48:43.546121Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:43.546121Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "DayZMetrics:293848472",
+            "DayZMetrics:346179"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 2,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 4,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3600297519",
+      "title": "Universal Weapon Cleaning",
+      "source_identifier": "Universal Weapon Cleaning",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:17.666167Z",
+      "last_seen_at": "2026-12-24T12:48:17.666167Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:17.666167Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "DayZMetrics:10750932"
+          ],
+          "carried_forward_server_keys": [
+            "DayZMetrics:418730754"
+          ],
+          "server_count": 2,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 3,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3640419203",
+      "title": "Asmond Vanilla Weapons",
+      "source_identifier": "Asmond Vanilla Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:47:10.120835Z",
+      "last_seen_at": "2026-12-24T12:47:10.120835Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:47:10.120835Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "188.40.137.144:3202"
+          ],
+          "carried_forward_server_keys": [
+            "DayZMetrics:386647198"
+          ],
+          "server_count": 2,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 3,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3791157627",
+      "title": "Bags-Guns",
+      "source_identifier": "Bags-Guns",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:06.928044Z",
+      "last_seen_at": "2026-12-24T12:48:06.928044Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:06.928044Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "136.175.187.82:2302",
+            "DayZMetrics:293848472"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 2,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 4,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "1793351435",
+      "title": "[Remastered] Arma Weapon Pack",
+      "source_identifier": "[Remastered] Arma Weapon Pack",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-20T14:00:46.684900Z",
+      "last_seen_at": "2026-12-20T14:00:46.684900Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-20T14:00:46.684900Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "66.45.242.252:2491"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": "2026-12-24T12:59:30.880180Z",
+      "steam_status": {
+        "result": 1,
+        "title": "[Remastered] Arma Weapon Pack",
+        "creator": "76561198069565335",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 929055
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 1,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2307022759",
+      "title": "GRW ER7 Gauss Rifle",
+      "source_identifier": "GRW ER7 Gauss Rifle",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:47:10.120835Z",
+      "last_seen_at": "2026-12-24T12:47:10.120835Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:47:10.120835Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "169.58.74.169:2302"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": "2026-12-24T12:59:30.880180Z",
+      "steam_status": {
+        "result": 1,
+        "title": "GRW ER7 Gauss Rifle",
+        "creator": "76561198069565335",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 739891
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2330497955",
+      "title": "Central European Asset Pack",
+      "source_identifier": "Central European Asset Pack",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:47:10.120835Z",
+      "last_seen_at": "2026-12-24T12:47:10.120835Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:47:10.120835Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "216.173.114.6:2302"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": "2026-12-24T12:59:30.880180Z",
+      "steam_status": {
+        "result": 1,
+        "title": "Central European Asset Pack",
+        "creator": "76561198129105577",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 78515
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2445422689",
+      "title": "More Melee Weapons",
+      "source_identifier": "More Melee Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:47:10.120835Z",
+      "last_seen_at": "2026-12-24T12:47:10.120835Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:47:10.120835Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "208.115.219.250:27120"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": "2026-12-24T12:59:30.880180Z",
+      "steam_status": {
+        "result": 1,
+        "title": "More Melee Weapons",
+        "creator": "76561198392871392",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 24034
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2539592371",
+      "title": "Quadley's Tools and Melee Weapons",
+      "source_identifier": "Quadley's Tools and Melee Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:47:10.120835Z",
+      "last_seen_at": "2026-12-24T12:47:10.120835Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:47:10.120835Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "216.201.72.70:2000"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": "2026-12-24T12:59:30.880180Z",
+      "steam_status": {
+        "result": 1,
+        "title": "Quadley's Tools and Melee Weapons",
+        "creator": "76561198021928708",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 10929
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2723807644",
+      "title": "FOX WEAPONS 2.0",
+      "source_identifier": "FOX WEAPONS 2.0",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:06.928044Z",
+      "last_seen_at": "2026-12-24T12:48:06.928044Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:06.928044Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "DayZMetrics:293848472"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": "2026-12-24T12:59:30.880180Z",
+      "steam_status": {
+        "result": 1,
+        "title": "FOX WEAPONS 2.0",
+        "creator": "76561198108603221",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 37288
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2767123037",
+      "title": "Stone Temple Assets",
+      "source_identifier": "Stone Temple Assets",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-08T02:32:52.500291Z",
+      "last_seen_at": "2026-12-08T02:32:52.500291Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-08T02:32:52.500291Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "117.120.10.149:30748"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": "2026-12-24T12:59:30.880180Z",
+      "steam_status": {
+        "result": 1,
+        "title": "Stone Temple Assets",
+        "creator": "76561198220584688",
+        "visibility": 0,
+        "banned": false,
+        "subscribers": 6568
+      },
+      "priority": {
+        "tier": "weak_lead",
+        "score": 1,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2780914191",
+      "title": "Blackout's EDO Weapons",
+      "source_identifier": "Blackout's EDO Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-16T12:57:38.957186Z",
+      "last_seen_at": "2026-12-16T12:57:38.957186Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-16T12:57:38.957186Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:415567974"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 1,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2792983824",
+      "title": "DayZ-Expansion-Map-Assets",
+      "source_identifier": "DayZ-Expansion-Map-Assets",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:47:10.120835Z",
+      "last_seen_at": "2026-12-24T12:47:10.120835Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:47:10.120835Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "109.248.4.178:2374"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "2792985069",
+      "title": "DayZ-Expansion-Weapons",
+      "source_identifier": "DayZ-Expansion-Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-16T16:58:27.776451Z",
+      "last_seen_at": "2026-12-16T16:58:27.776451Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-16T16:58:27.776451Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:406822882"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 1,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3154500253",
+      "title": "GSC Gameworld Assets (JMC Edition)",
+      "source_identifier": "GSC Gameworld Assets (JMC Edition)",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:43.546121Z",
+      "last_seen_at": "2026-12-24T12:48:43.546121Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:43.546121Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "DayZMetrics:346179"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3362290203",
+      "title": "TLZ SAAMI for Snafu Weapons",
+      "source_identifier": "TLZ SAAMI for Snafu Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:47:10.120835Z",
+      "last_seen_at": "2026-12-24T12:47:10.120835Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:47:10.120835Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "15.204.215.165:9415"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3481761550",
+      "title": "SCiFi Weapons",
+      "source_identifier": "SCiFi Weapons",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:47:10.120835Z",
+      "last_seen_at": "2026-12-24T12:47:10.120835Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:47:10.120835Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "169.58.74.169:2302"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3488374545",
+      "title": "Jiggles - Only One Weapon Slot",
+      "source_identifier": "Jiggles - Only One Weapon Slot",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-16T12:57:38.957186Z",
+      "last_seen_at": "2026-12-16T12:57:38.957186Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-16T12:57:38.957186Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:415567974"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 1,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3698663517",
+      "title": "More Durable Weapons - Extra",
+      "source_identifier": "More Durable Weapons - Extra",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:26.375937Z",
+      "last_seen_at": "2026-12-24T12:48:26.375937Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:26.375937Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "DayZMetrics:150175200"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3734649777",
+      "title": "[Remastered] Arma Weapon Pack – Sound Fix",
+      "source_identifier": "[Remastered] Arma Weapon Pack – Sound Fix",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-20T14:00:46.684900Z",
+      "last_seen_at": "2026-12-20T14:00:46.684900Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-20T14:00:46.684900Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "66.45.242.252:2491"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 1,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3820772662",
+      "title": "My Delta Force Weapons Pendant",
+      "source_identifier": "My Delta Force Weapons Pendant",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:47:10.120835Z",
+      "last_seen_at": "2026-12-24T12:47:10.120835Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:47:10.120835Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "41.76.213.221:2555"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3821386135",
+      "title": "Panacea Weapons - 1.30 Fix",
+      "source_identifier": "Panacea Weapons - 1.30 Fix",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-08T02:32:52.500291Z",
+      "last_seen_at": "2026-12-08T02:32:52.500291Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-08T02:32:52.500291Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "117.120.10.149:30748"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 1,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3822518839",
+      "title": "Nw No Weapon Sway",
+      "source_identifier": "Nw No Weapon Sway",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-24T12:48:06.928044Z",
+      "last_seen_at": "2026-12-24T12:48:06.928044Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-24T12:48:06.928044Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [
+            "DayZMetrics:293848472"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 2,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3844318495",
+      "title": "A DayZ Life Server Pack",
+      "source_identifier": "A DayZ Life Server Pack",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-23T02:21:20.150969Z",
+      "last_seen_at": "2026-12-23T02:21:20.150969Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-23T02:21:20.150969Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:103031179"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 1,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
+    },
+    {
+      "id": "3849912120",
+      "title": "Realistic Weapons and Suppressors Pack",
+      "source_identifier": "Realistic Weapons and Suppressors Pack",
+      "status": "Unverified candidate",
+      "suspected_original_ids": [],
+      "overlap": null,
+      "first_observed_at": "2026-12-18T17:12:33.206637Z",
+      "last_seen_at": "2026-12-18T17:12:33.206637Z",
+      "evidence": [
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-18T17:12:33.206637Z",
+          "snapshot_collected_at": "2026-12-24T12:48:45.688599Z",
+          "source_run_id": "51588035221",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "95.70.201.157:2302"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        }
+      ],
+      "last_checked_at": null,
+      "steam_status": null,
+      "priority": {
+        "tier": "weak_lead",
+        "score": 1,
+        "reasons": [
+          "weak_server_cooccurrence"
+        ]
+      }
     }
-  ]
+  ],
+  "intake_state": {
+    "last_server_snapshot": {
+      "collected_at": "2026-12-24T12:48:45.688599Z",
+      "collection_run_id": "51588035221",
+      "ingested_at": "2026-12-24T12:48:45.688599Z"
+    },
+    "last_summary": {
+      "status": "ingested",
+      "collected_at": "2026-12-24T12:48:45.688599Z",
+      "collection_run_id": "51588035221",
+      "added": 31,
+      "updated": 0,
+      "skipped_identical": 0,
+      "excluded": 0
+    }
+  },
+  "refresh_state": {
+    "cursor_id": "2767123037",
+    "budget": 10
+  }
 }

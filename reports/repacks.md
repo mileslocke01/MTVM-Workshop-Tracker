@@ -1,12 +1,12 @@
 # MTVM Workshop repack subscriptions
 
-**944 direct subscriptions** · **433 confirmed-pack subscriptions** · **5 measured packs**
+**946 direct subscriptions** · **433 confirmed-pack subscriptions** · **5 measured packs**
 
-**Direct collection** · December 24, 2026 at 09:17:04 NST · Steam Workshop API
+**Direct collection** · December 24, 2026 at 09:29:30 NST · Steam Workshop API
 
-**Repack collection** · December 24, 2026 at 09:17:04 NST · Steam Workshop API
+**Repack collection** · December 24, 2026 at 09:29:30 NST · Steam Workshop API
 
-**Repack comparison** · December 24, 2026 at 08:51:21 NST · Steam Workshop API
+**Repack comparison** · December 24, 2026 at 09:17:04 NST · Steam Workshop API
 
 **Portfolio repack change** · +0 subscriptions
 
@@ -18,12 +18,12 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 
 | Original mod | Direct subscriptions | Confirmed packs | Pack subscriptions | Pack change |
 |---|---:|---:|---:|---:|
-| [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 122 | 0 | 0 | +0 |
+| [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 123 | 0 | 0 | +0 |
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 86 | 0 | 0 | +0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 93 | 2 | 77 | +0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 58 | 1 | 2 | +0 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 48 | 0 | 0 | +0 |
-| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 173 | 2 | 77 | +0 |
+| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 174 | 2 | 77 | +0 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 46 | 4 | 380 | +0 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 68 | 2 | 77 | +0 |
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 32 | 0 | 0 | +0 |
