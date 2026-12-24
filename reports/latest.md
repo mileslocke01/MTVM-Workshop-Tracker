@@ -1,6 +1,6 @@
 # MTVM Workshop
 
-**Dec 23, 2026 09:55:09 PM NST** · [Run #251](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/runs/51482160196) · schedule · **Fresh** · Validated
+**Dec 23, 2026 09:55:09 PM NST** · [Run #251](https://github.com/mileslocke01/MTVM-Workshop-Tracker/actions/runs/51482160196) · schedule · **STALE DATA WARNING** · Validated
 
 > **Partial coverage** - Steam could not provide counts for 3833235363, 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
@@ -34,7 +34,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 2. Historical growth
 
-![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/86f304738dceea2f96dd1764299f2b600bd80ab1/reports/growth.svg)
+![Workshop growth](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
 | Period | Actual elapsed | Subs | Established | New releases | Visitors | Favorites |
 |---|---|---:|---:|---:|---:|---:|
@@ -48,22 +48,7 @@ Indirect counts can overlap across mods. Each pack contributes once to combined 
 
 ## 3. Releases, updates and visibility
 
-- MTVM - MRP · Overall · Most Popular (One Week) · 30 → #27
-- MTVM Suite · Collections · Most Popular (One Week) · 9 → #8
-- MTVM - MRP · Animation · Most Popular (One Week) · 7 → #6
-- Budget Rifle Pack - 1.30.6 · Animation · Most Popular (One Week) · 49 → #43
-- MTVM - Scaled Ragdolls · Animation · Most Popular (One Week) · 52 → #47
-- MTVM - Scaled Ragdolls · Character · Most Popular (One Week) · 60 → #55
-- Budget Rifle Pack - 1.30.6 · Economy · Most Popular (One Week) · 42 → #37
-- MTVM - MRP · Equipment · Most Popular (One Week) · 8 → #7
-- MTVM - MRP · Mechanics · Most Popular (One Week) · 10 → #8
-- MTVM - MRP · Mod · Most Popular (One Week) · 30 → #27
-- MTVM - MRP · Sound · Most Popular (One Week) · 5 → #4
-- Budget Rifle Pack - 1.30.6 · Sound · Most Popular (One Week) · 33 → #31
-- MTVM - MRP · Weapon · Most Popular (One Week) · 3 → #2
-- Budget Rifle Pack - 1.30.6 · Weapon · Most Popular (One Week) · 34 → #31
-- MTVM - Attachments · Weapon · Most Popular (One Week) · 33 → #30
-- MTVM - ULR Scopes · Weapon · Most Popular (One Week) · 43 → #38
+No new verified events this collection.
 
 ## 4. Distribution and adoption
 
@@ -86,16 +71,16 @@ Population across 12 changed servers · -26
 - Direct · 933/500 · 186.6% · 0 remaining
 - Direct · 933/1000 · 93.3% · 67 remaining
 
-Workflow · in_progress at render time · Last completed #250 success
+Workflow · in_progress at render time · Last completed #252 success
 
 - Workshop expires Dec 23, 2026 11:55:09 PM NST
-- Server scan · Dec 23, 2026 09:56:52 PM NST · fresh
+- Server scan · Dec 23, 2026 09:56:52 PM NST · stale or unavailable
 - DayZMetrics · partial 3832533759: HTTP Error 404: Not Found
 - DayZ Beans · public_lookup_only
 - DZSA Launcher · partial
 - Candidates · ok · Dec 23, 2026 09:55:09 PM NST
 - Collections · ok · Dec 23, 2026 09:55:09 PM NST
-- Rankings · partial  · 0:01:21 · Overall trend page 2: Duplicate results or changing page boundaries
-- Comments · partial  · 0:00:51 · 3856996783: No verified public thread
+- Rankings · partial stale · 6:13:22 · Overall trend page 2: Duplicate results or changing page boundaries
+- Comments · partial stale · 6:12:52 · 3856996783: No verified public thread
 
-[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/86f304738dceea2f96dd1764299f2b600bd80ab1/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/86f304738dceea2f96dd1764299f2b600bd80ab1/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/86f304738dceea2f96dd1764299f2b600bd80ab1/reports)
+[Detailed report](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/detailed.md) · [Full history and charts](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md) · [Reports directory](https://github.com/mileslocke01/MTVM-Workshop-Tracker/tree/main/reports)
