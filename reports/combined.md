@@ -2,17 +2,17 @@
 
 > **Partial coverage** - Steam could not provide counts for 3833235363, 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
-**Originals retrieved** · December 24, 2026 at 06:45:48 NST
+**Originals retrieved** · December 24, 2026 at 08:51:21 NST
 
-**Repacks retrieved** · December 24, 2026 at 06:45:48 NST
+**Repacks retrieved** · December 24, 2026 at 08:51:21 NST
 
-Treat this report as stale after December 24, 2026 at 08:45:48 NST.
+Treat this report as stale after December 24, 2026 at 10:51:21 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 15 | 955 | 3,215 | 162 |
+| Original listings | 15 | 956 | 3,221 | 162 |
 | Confirmed repacks | 5 | 433 | 183 | 1 |
-| All unique listings | 20 | 1,388 | 3,398 | 163 |
+| All unique listings | 20 | 1,389 | 3,404 | 163 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -23,7 +23,7 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 94 | 2 | 77 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 59 | 1 | 2 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 49 | 0 | 0 |
-| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 173 | 2 | 77 |
+| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 174 | 2 | 77 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 47 | 4 | 380 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 69 | 2 | 77 |
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 32 | 0 | 0 |
