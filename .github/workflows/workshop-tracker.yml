@@ -15,7 +15,7 @@ on:
           - report_only
       fresh:
         type: boolean
-        description: Collect fresh counts even if the current three-hour slot already ran.
+        description: Collect fresh counts even if the current two-hour slot already ran.
         required: false
         default: true
       deep_scan:
@@ -29,11 +29,8 @@ on:
         required: false
         default: true
   schedule:
-    # UTC. The fallback retries the same three-hour window if still unpublished.
-    - cron: "17 */3 * * *"
-    - cron: "17 1,4,7,10,13,16,19,22 * * *"
-    # Evaluate the published snapshot with scheduled notification rules, never collect.
-    - cron: "0 10,22 * * *"
+    # One automatic refresh every two hours, on the Newfoundland clock.
+    - cron: "0 */2 * * *"
       timezone: "America/St_Johns"
 
 permissions:
@@ -59,11 +56,8 @@ jobs:
 
       - name: Resolve run mode and target trigger
         id: config
-        env:
-          REPORT_TICK: ${{ github.event_name == 'schedule' && github.event.schedule == '0 10,22 * * *' }}
         shell: bash
         run: |
-          echo "report_tick=$REPORT_TICK" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ inputs.mode || 'full_report' }}" >> "$GITHUB_OUTPUT"
             echo "fresh=${{ inputs.fresh }}" >> "$GITHUB_OUTPUT"
@@ -79,7 +73,7 @@ jobs:
 
       - name: Collect, validate, and render direct and repack datasets
         id: primary
-        if: steps.config.outputs.mode != 'report_only' && steps.config.outputs.report_tick != 'true'
+        if: steps.config.outputs.mode != 'report_only'
         run: |
           if [ "${{ steps.config.outputs.fresh }}" = "true" ]; then
             python3 -B -m scripts.collect_portfolio --fresh
@@ -122,13 +116,13 @@ jobs:
           wait "$server_pid"
 
       - name: Verify alignment and build compact and detailed reports
-        if: steps.primary.outputs.collected == 'true' || steps.config.outputs.mode == 'report_only' || steps.config.outputs.report_tick == 'true'
+        if: steps.primary.outputs.collected == 'true' || steps.config.outputs.mode == 'report_only'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 -B -m scripts.report_workshop --render-only --mode "${{ steps.config.outputs.mode }}"
 
       - name: Commit and push verified datasets and reports
-        if: steps.primary.outputs.collected == 'true' || steps.config.outputs.mode == 'report_only' || steps.config.outputs.report_tick == 'true'
+        if: steps.primary.outputs.collected == 'true' || steps.config.outputs.mode == 'report_only'
         id: publish
         shell: bash
         run: |
