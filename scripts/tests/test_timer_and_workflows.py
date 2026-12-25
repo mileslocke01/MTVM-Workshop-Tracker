@@ -81,26 +81,24 @@ class TimerAndWorkflowTests(unittest.TestCase):
         self.assertTrue(failed["dispatch"])
         self.assertEqual(failed["retry_increment"], 1)
 
-    def test_report_tick_reuses_fresh_snapshot_across_both_seasons(self):
-        from scripts.collect_portfolio import three_hour_slot
+    def test_single_local_two_hour_schedule_across_both_seasons(self):
+        from scripts.collect_portfolio import two_hour_slot
         from scripts.workshop_report_data import FRESH_FOR, LOCAL, scheduled_delivery_slot
         self.assertEqual(FRESH_FOR, timedelta(hours=2))
-        for hour in range(0, 24, 3):
-            primary = datetime(2026, 1, 12, hour, 17, tzinfo=timezone.utc)
-            self.assertEqual(three_hour_slot(primary), three_hour_slot(primary + timedelta(hours=1)))
-        for month, zone, age in [(1, "NST", 73), (7, "NDT", 13)]:
-            for hour in (10, 22):
+        for month, zone in [(1, "NST"), (7, "NDT")]:
+            for hour in range(0, 24, 2):
                 tick = datetime(2026, month, 12, hour, tzinfo=LOCAL).astimezone(timezone.utc)
-                primary = tick.replace(hour=tick.hour // 3 * 3, minute=17)
-                self.assertEqual(tick - primary, timedelta(minutes=age))
-                self.assertLess(tick - primary, FRESH_FOR)
-                self.assertEqual(scheduled_delivery_slot(tick)[0], f"2026-{month:02}-12T{hour}:00-{zone}")
+                self.assertEqual(two_hour_slot(tick), tick)
+                self.assertEqual(two_hour_slot(tick + timedelta(minutes=119)), tick)
+                self.assertEqual(two_hour_slot(tick + timedelta(hours=2)), tick + timedelta(hours=2))
+                if hour in (10, 22):
+                    self.assertEqual(scheduled_delivery_slot(tick)[0], f"2026-{month:02}-12T{hour}:00-{zone}")
         yml = (ROOT / ".github/workflows/workshop-tracker.yml").read_text(encoding="utf8")
-        self.assertIn('cron: "0 10,22 * * *"\n      timezone: "America/St_Johns"', yml)
-        self.assertIn("github.event.schedule == '0 10,22 * * *'", yml)
-        self.assertIn("steps.config.outputs.report_tick != 'true'", yml)
-        self.assertEqual(yml.count("steps.config.outputs.report_tick == 'true'"), 2)
+        self.assertEqual(yml.count("- cron:"), 1)
+        self.assertIn('cron: "0 */2 * * *"\n      timezone: "America/St_Johns"', yml)
+        self.assertNotIn("report_tick", yml)
         self.assertIn('echo "mode=auto"', yml)
+        self.assertIn("steps.config.outputs.mode == 'report_only'", yml)
 
     def test_workflow_ordering_and_secret_handling(self):
         yml = (ROOT / ".github" / "workflows" / "workshop-tracker.yml").read_text(encoding="utf-8")
@@ -108,8 +106,7 @@ class TimerAndWorkflowTests(unittest.TestCase):
         self.assertNotIn("vars.DISCORD_WEBHOOK_URL", yml)
         self.assertIn("secrets.DISCORD_WEBHOOK_URL", yml)
         self.assertIn("cancel-in-progress: false", yml)
-        self.assertIn("17 */3 * * *", yml)
-        self.assertIn("17 1,4,7,10,13,16,19,22 * * *", yml)
+        self.assertIn("0 */2 * * *", yml)
         self.assertIn("if: success() && steps.config.outputs.mode != 'collect_only'", yml)
 
 
