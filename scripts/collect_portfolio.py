@@ -13,7 +13,7 @@ from . import collect_repacks as repacks
 from . import collect_workshop as workshop
 from .render_workshop import render_reports
 from .render_servers import portfolio_markdown, portfolio_section
-from .workshop_report_data import FRESH_FOR
+from .workshop_report_data import FRESH_FOR, LOCAL
 
 
 def now_utc():
@@ -223,9 +223,10 @@ def checked_repacks(registered, details, receipts):
     return rows, excluded
 
 
-def three_hour_slot(when):
-    utc = when.astimezone(timezone.utc)
-    return utc.replace(hour=utc.hour - utc.hour % 3, minute=0, second=0, microsecond=0)
+def two_hour_slot(when):
+    local = when.astimezone(LOCAL)
+    boundary = local.replace(hour=local.hour - local.hour % 2, minute=0, second=0, microsecond=0)
+    return boundary.astimezone(timezone.utc)
 
 
 def scheduled_pair_saved(data, pack_history, slot):
@@ -249,7 +250,7 @@ def collect(root, started, run_id, trigger, *, fresh=False):
     data = root / "data"
     latest = repacks.read_json(data / "latest.json")
     pack_history = repacks.history_rows(data)
-    slot = three_hour_slot(started)
+    slot = two_hour_slot(started)
     if trigger == "schedule" and scheduled_pair_saved(data, pack_history, slot):
         print(f"Scheduled pair already published for {workshop.utc_stamp(slot)}")
         return None
