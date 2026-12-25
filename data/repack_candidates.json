@@ -1,15 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T04:54:11.446493Z",
+  "updated_at": "2026-12-25T12:28:55.454825Z",
   "provider_status": {
     "status": "ok",
-    "checked_ids": 1,
-    "requested_ids": 1,
-    "skipped_ttl": 36,
-    "total_due": 1,
-    "unchanged_cached": 0,
-    "retry_after_until": null,
-    "checked_at": "2026-12-25T04:54:11.446493Z",
+    "checked_ids": 0,
+    "requested_ids": 0,
+    "skipped_ttl": 37,
+    "total_due": 0,
+    "checked_at": "2026-12-25T12:28:55.454825Z",
     "errors": []
   },
   "allowed_statuses": [
@@ -2440,12 +2438,12 @@
       "ingested_at": "2026-12-25T01:19:34.906202Z"
     },
     "last_summary": {
-      "status": "ingested",
+      "status": "already_ingested",
       "collected_at": "2026-12-25T01:19:34.906202Z",
       "collection_run_id": "51700493419",
       "added": 0,
-      "updated": 31,
-      "skipped_identical": 0,
+      "updated": 0,
+      "skipped_identical": 31,
       "excluded": 0
     }
   },
