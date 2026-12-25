@@ -76,9 +76,10 @@ class CandidateAndCollectionTests(unittest.TestCase):
         self.assertEqual(next(item for item in downgrade["candidates"] if item.get("id") == "3843169967")["status"], "Probable partial repack")
 
     def test_server_intake_exclusions_idempotency_and_historical_vs_current(self):
-        # Add a reviewed Rejected false positive entry to verify it is never reopened/modified
+        # Use a fixed temporary queue, not the growing published candidate registry.
+        # A live run may already have ingested the IDs below and recorded different timestamps.
         cand_path = self.root / "data" / "repack_candidates.json"
-        cand_payload = candidates.read_json(cand_path)
+        cand_payload = {"schema_version": 1, "candidates": []}
         cand_payload["candidates"].append({
             "id": "9999000001",
             "title": "Vanilla Scope Pack",
@@ -97,6 +98,9 @@ class CandidateAndCollectionTests(unittest.TestCase):
         confirmed_pack_id = "3760914787"  # M_Pak_Weapons (confirmed)
         new_lead_id = "2443122116"  # SNAFU Weapons
         hist_lead_id = "2143128974"  # Advanced Weapon Scopes (historical carried-forward only)
+        # Fix the exclusions as well; these files are only in the temporary test root.
+        _write_json(self.root / "data" / "latest.json", {"items": [{"id": original_id}]})
+        _write_json(self.root / "data" / "repack_registry.json", {"packs": [{"id": confirmed_pack_id}]})
 
         servers_snap = _offline_servers_snapshot(
             "2026-12-24T10:17:00Z",
@@ -162,7 +166,25 @@ class CandidateAndCollectionTests(unittest.TestCase):
         self.assertEqual(res["intake_state"]["last_summary"]["status"], "no_server_snapshot")
 
     def test_evidence_prioritization_prevents_weak_leads_from_outranking_strong_evidence_or_mpak(self):
-        payload = candidates.read_json(self.root / "data" / "repack_candidates.json")
+        # Fixed evidence fixtures prevent new live candidates or changed review states
+        # from silently replacing the rows exercised by this unit test.
+        payload = {"schema_version": 1, "candidates": [
+            {
+                "id": "3585422263",
+                "title": "M_Pak1",
+                "source_identifier": "M_Pak1",
+                "status": "Awaiting index coverage",
+                "evidence": [],
+            },
+            {
+                "id": None,
+                "title": "Top Shelf Development",
+                "source_identifier": "AwakeningProcedure",
+                "status": "Shared asset match",
+                "overlap": {"matched_assets": 1, "total_assets": 64, "percent": 1.6},
+                "evidence": [],
+            },
+        ]}
         # Add popular SNAFU Weapons weak co-install lead with 12 servers (even duplicated across 2 records) & 500k subscribers
         payload["candidates"].append({
             "id": "2443122116",
@@ -200,6 +222,8 @@ class CandidateAndCollectionTests(unittest.TestCase):
         })
         ordered = candidates.prioritize_candidates(payload["candidates"])
         by_ident = {row.get("id") or row.get("source_identifier"): row for row in ordered}
+        self.assertEqual(len(ordered), 4)
+        self.assertEqual(len(by_ident), len(ordered))
         # Corroborated strong_evidence > M_Pak1 (priority_verification) > Top Shelf 1/64 (shared_asset_lead) > SNAFU (weak_lead)
         self.assertEqual(by_ident["3999888777"]["priority"]["tier"], "strong_evidence")
         self.assertEqual(by_ident["3585422263"]["priority"]["tier"], "priority_verification")
