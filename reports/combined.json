@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "51978709341",
-  "collection_slot": "2026-12-26T15:30:00Z",
-  "collection_trigger": "schedule",
+  "collection_run_id": "52001448412",
+  "collection_slot": "2026-12-26T19:30:00Z",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-26T18:56:11.440510Z",
+  "fresh_until": "2026-12-26T22:05:23.374982Z",
   "direct": {
-    "collected_at": "2026-12-26T16:56:11.440510Z",
-    "collected_at_local": "2026-12-26T13:26:11.440510-03:30",
+    "collected_at": "2026-12-26T20:05:23.374982Z",
+    "collected_at_local": "2026-12-26T16:35:23.374982-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 1065,
-      "visitors": 3424,
-      "favorites": 168
+      "subscribers": 1072,
+      "visitors": 3443,
+      "favorites": 172
     }
   },
   "indirect": {
-    "collected_at": "2026-12-26T16:56:11.440510Z",
-    "collected_at_local": "2026-12-26T13:26:11.440510-03:30",
+    "collected_at": "2026-12-26T20:05:23.374982Z",
+    "collected_at_local": "2026-12-26T16:35:23.374982-03:30",
     "listing_count": 5,
     "totals": {
-      "subscribers": 441,
+      "subscribers": 442,
       "visitors": 184,
       "favorites": 1
     },
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-26T16:56:11.440510Z",
-        "confirmed_at": "2026-12-26T16:56:11.673319Z"
+        "first_check": "2026-12-26T20:05:23.374982Z",
+        "confirmed_at": "2026-12-26T20:05:23.555743Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-26T16:56:11.440510Z",
-        "confirmed_at": "2026-12-26T16:56:11.673319Z"
+        "first_check": "2026-12-26T20:05:23.374982Z",
+        "confirmed_at": "2026-12-26T20:05:23.555743Z"
       }
     }
   },
@@ -41,9 +41,9 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 1506,
-      "visitors": 3608,
-      "favorites": 169
+      "subscribers": 1514,
+      "visitors": 3627,
+      "favorites": 173
     },
     "unique_people": null,
     "server_installations": null,
@@ -60,14 +60,14 @@
     {
       "id": "3818579618",
       "name": "BRP",
-      "direct_subscribers": 86,
+      "direct_subscribers": 85,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 108,
+      "direct_subscribers": 109,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -77,14 +77,14 @@
     {
       "id": "3847135921",
       "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 62,
+      "direct_subscribers": 63,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 202,
+      "direct_subscribers": 203,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -94,16 +94,23 @@
     {
       "id": "3843587482",
       "name": "MTVM338",
-      "direct_subscribers": 58,
+      "direct_subscribers": 59,
       "confirmed_pack_ids": [
         "3839315696"
       ],
       "indirect_subscribers": 2
     },
     {
+      "id": "3850086943",
+      "name": "MTVM - Scaled Ragdolls",
+      "direct_subscribers": 45,
+      "confirmed_pack_ids": [],
+      "indirect_subscribers": 0
+    },
+    {
       "id": "3842450523",
       "name": "MTVM408",
-      "direct_subscribers": 50,
+      "direct_subscribers": 51,
       "confirmed_pack_ids": [
         "3760914787",
         "3832533759",
@@ -111,13 +118,6 @@
         "3843754734"
       ],
       "indirect_subscribers": 385
-    },
-    {
-      "id": "3850086943",
-      "name": "MTVM - Scaled Ragdolls",
-      "direct_subscribers": 44,
-      "confirmed_pack_ids": [],
-      "indirect_subscribers": 0
     },
     {
       "id": "3842661346",
@@ -132,19 +132,19 @@
     {
       "id": "3842230025",
       "name": "MTVM50",
-      "direct_subscribers": 61,
+      "direct_subscribers": 62,
       "confirmed_pack_ids": [
         "3760914787",
         "3827514401",
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 428
+      "indirect_subscribers": 429
     },
     {
       "id": "3848417110",
       "name": "MTVM - 7.82 Warbird",
-      "direct_subscribers": 48,
+      "direct_subscribers": 49,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
