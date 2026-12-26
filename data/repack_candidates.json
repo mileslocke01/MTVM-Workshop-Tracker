@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T20:05:23.736519Z",
+  "updated_at": "2026-12-26T21:00:42.253997Z",
   "provider_status": {
     "status": "ok",
-    "checked_ids": 10,
-    "requested_ids": 10,
-    "skipped_ttl": 32,
-    "total_due": 11,
+    "checked_ids": 1,
+    "requested_ids": 1,
+    "skipped_ttl": 42,
+    "total_due": 1,
     "unchanged_cached": 0,
     "retry_after_until": null,
-    "checked_at": "2026-12-26T20:05:23.736519Z",
+    "checked_at": "2026-12-26T21:00:42.253997Z",
     "errors": []
   },
   "allowed_statuses": [
@@ -513,14 +513,14 @@
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
-      "last_checked_at": "2026-12-25T19:23:59.272250Z",
+      "last_checked_at": "2026-12-26T21:00:42.253997Z",
       "steam_status": {
         "result": 1,
         "title": "SNAFU Weapons",
         "creator": "76561197974118919",
         "visibility": 0,
         "banned": false,
-        "subscribers": 1578697
+        "subscribers": 1578629
       },
       "priority": {
         "tier": "weak_lead",
@@ -5843,17 +5843,17 @@
       "ingested_at": "2026-12-26T16:57:59.084003Z"
     },
     "last_summary": {
-      "status": "ingested",
+      "status": "already_ingested",
       "collected_at": "2026-12-26T16:57:59.084003Z",
       "collection_run_id": "51978709341",
-      "added": 1,
-      "updated": 34,
-      "skipped_identical": 0,
+      "added": 0,
+      "updated": 0,
+      "skipped_identical": 35,
       "excluded": 0
     }
   },
   "refresh_state": {
-    "cursor_id": "2330497955",
+    "cursor_id": "2443122116",
     "budget": 10
   }
 }
