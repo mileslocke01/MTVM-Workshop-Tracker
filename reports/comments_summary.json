@@ -1,27 +1,24 @@
 {
-  "attempted_at": "2026-12-25T23:30:32.322758Z",
-  "run_id": "51864387729",
+  "attempted_at": "2026-12-26T03:17:49.976802Z",
+  "run_id": "51889192050",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
     "3856996783: No verified public thread",
     "3818579618: No verified public thread",
     "3847135921: No verified public thread",
-    "3843587482: HTTP Error 429: Too Many Requests",
-    "3843276988: Public scan budget exhausted",
-    "3842450523: Public scan budget exhausted",
-    "3842661346: Public scan budget exhausted",
-    "3850086943: Public scan budget exhausted",
-    "3842230025: Public scan budget exhausted",
-    "3845419659: Public scan budget exhausted",
-    "3848417110: Public scan budget exhausted",
-    "3843872999: Public scan budget exhausted",
-    "3845419090: Public scan budget exhausted",
-    "3846225397: Public scan budget exhausted",
-    "3842888540: Public scan budget exhausted"
+    "3843587482: No verified public thread",
+    "3843276988: No verified public thread",
+    "3850086943: No verified public thread",
+    "3842230025: No verified public thread",
+    "3848417110: No verified public thread",
+    "3845419659: No verified public thread",
+    "3843872999: No verified public thread",
+    "3846225397: No verified public thread",
+    "3842888540: No verified public thread"
   ],
-  "collected_at": "2026-12-25T23:30:38.059466Z",
-  "fresh_until": "2026-12-26T02:30:38.059466Z",
+  "collected_at": "2026-12-26T03:18:13.301229Z",
+  "fresh_until": "2026-12-26T06:18:13.301229Z",
   "items": {
     "3856996783": {
       "title": "MTVM - MRP",
@@ -63,12 +60,12 @@
       "title": "MTVM - 50",
       "collection": false
     },
-    "3845419659": {
-      "title": "MTVM - 300WM",
-      "collection": false
-    },
     "3848417110": {
       "title": "MTVM - 7.82 Warbird",
+      "collection": false
+    },
+    "3845419659": {
+      "title": "MTVM - 300WM",
       "collection": false
     },
     "3843872999": {
@@ -92,9 +89,30 @@
     {
       "id": "3842684301",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
-      "retrieved_at": "2026-12-25T23:30:38.059466Z",
+      "retrieved_at": "2026-12-26T03:17:56.170518Z",
       "scope": "visible item page",
       "visible": 3
+    },
+    {
+      "id": "3842450523",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
+      "retrieved_at": "2026-12-26T03:18:02.438005Z",
+      "scope": "visible item page",
+      "visible": 4
+    },
+    {
+      "id": "3842661346",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
+      "retrieved_at": "2026-12-26T03:18:03.954485Z",
+      "scope": "visible item page",
+      "visible": 3
+    },
+    {
+      "id": "3845419090",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090&l=english",
+      "retrieved_at": "2026-12-26T03:18:13.301229Z",
+      "scope": "visible item page",
+      "visible": 2
     }
   ],
   "comments": [
@@ -110,7 +128,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-23T05:57:31.570979Z",
-      "last_observed": "2026-12-25T23:30:38.059466Z",
+      "last_observed": "2026-12-26T03:17:56.170518Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -126,7 +144,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "other",
       "first_observed": "2026-12-23T02:21:10.406430Z",
-      "last_observed": "2026-12-25T23:30:38.059466Z",
+      "last_observed": "2026-12-26T03:17:56.170518Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -142,9 +160,153 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "bug report",
       "first_observed": "2026-12-22T16:44:21.938960Z",
-      "last_observed": "2026-12-25T23:30:38.059466Z",
+      "last_observed": "2026-12-26T03:17:56.170518Z",
       "developer_reply": false,
       "possible_unanswered": false
+    },
+    {
+      "comment_id": "574934467727219296",
+      "author": "mtvmiles",
+      "text": "Yeah, having the optional compatibility pbos for SNAFU or RWB installed without the corresponding mods will bring issues. Thanks for sharing your fix.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-06T21:17:57Z",
+      "workshop_id": "3842450523",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
+      "classification": "compatibility question",
+      "first_observed": "2026-12-07T01:33:56.740752Z",
+      "last_observed": "2026-12-26T03:18:02.438005Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "574934467727206777",
+      "author": "Morrisons Security",
+      "text": "fixed saaid issue, what is was is the file contains 2 sets of pbos, the main ones and the additional ones, as soonas i removed the additional ones it worked",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-06T19:10:37Z",
+      "workshop_id": "3842450523",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-06T20:43:40.168945Z",
+      "last_observed": "2026-12-26T03:18:02.438005Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "574933780658376623",
+      "author": "mtvmiles",
+      "text": "Make sure you have the most up to date version. Worked for me on fresh install.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-11-30T03:21:28Z",
+      "workshop_id": "3842450523",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-06T20:43:40.168945Z",
+      "last_observed": "2026-12-26T03:18:02.438005Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "574933780658245738",
+      "author": "Morrisons Security",
+      "text": "mod for me only shows the bullets, no guns",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-11-28T23:12:22Z",
+      "workshop_id": "3842450523",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-06T20:43:40.168945Z",
+      "last_observed": "2026-12-26T03:18:02.438005Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "519766672717939051",
+      "author": "Billy Herrington",
+      "text": "Dude, sick! Thanks miles, I'll keep an eye out.",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-20T01:59:09Z",
+      "workshop_id": "3842661346",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
+      "classification": "feedback",
+      "first_observed": "2026-12-20T04:55:06.327637Z",
+      "last_observed": "2026-12-26T03:18:03.954485Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "519766412987006584",
+      "author": "mtvmiles",
+      "text": "I can do a couple wood models, no sweat..",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-19T19:24:28Z",
+      "workshop_id": "3842661346",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-19T19:51:18.855862Z",
+      "last_observed": "2026-12-26T03:18:03.954485Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "565927910292191534",
+      "author": "Billy Herrington",
+      "text": "This is really solid, my only wish is that there was a version with some wood furniture. I have a thing for civilian firearms, and there aren't that many mods that add them for dayz.",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-13T14:56:47Z",
+      "workshop_id": "3842661346",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-13T17:34:02.638676Z",
+      "last_observed": "2026-12-26T03:18:03.954485Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "519766672718069645",
+      "author": "mtvmiles",
+      "text": "Yeah, go ahead.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-21T04:02:29Z",
+      "workshop_id": "3845419090",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-22T03:21:45.633271Z",
+      "last_observed": "2026-12-26T03:18:13.301229Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "519766672718040625",
+      "author": "SHDAgentRocky",
+      "text": "These rifles are dope bro, great work, I was wondering if I could include a selection of them and the prerequisite mods in my server mod pack?",
+      "developer": false,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-20T22:14:14Z",
+      "workshop_id": "3845419090",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090&l=english",
+      "classification": "feedback",
+      "first_observed": "2026-12-22T03:21:45.633271Z",
+      "last_observed": "2026-12-26T03:18:13.301229Z",
+      "developer_reply": false,
+      "possible_unanswered": true
     }
   ],
   "changes": []
