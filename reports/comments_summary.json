@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-27T04:13:32.389930Z",
-  "run_id": "52055141964",
+  "attempted_at": "2026-12-27T07:31:15.101177Z",
+  "run_id": "52075304325",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
@@ -13,12 +13,13 @@
     "3842230025: No verified public thread",
     "3845419659: No verified public thread",
     "3848417110: No verified public thread",
-    "3843872999: No verified public thread",
-    "3846225397: HTTP Error 429: Too Many Requests",
+    "3843872999: HTTP Error 429: Too Many Requests",
+    "3845419090: Public scan budget exhausted",
+    "3846225397: Public scan budget exhausted",
     "3842888540: Public scan budget exhausted"
   ],
-  "collected_at": "2026-12-27T04:13:55.426771Z",
-  "fresh_until": "2026-12-27T07:13:55.426771Z",
+  "collected_at": "2026-12-27T07:31:29.690783Z",
+  "fresh_until": "2026-12-27T10:31:29.690783Z",
   "items": {
     "3856996783": {
       "title": "MTVM - MRP",
@@ -89,30 +90,23 @@
     {
       "id": "3842684301",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
-      "retrieved_at": "2026-12-27T04:13:38.695499Z",
+      "retrieved_at": "2026-12-27T07:31:20.898950Z",
       "scope": "visible item page",
       "visible": 3
     },
     {
       "id": "3842450523",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
-      "retrieved_at": "2026-12-27T04:13:46.432810Z",
+      "retrieved_at": "2026-12-27T07:31:28.236538Z",
       "scope": "visible item page",
       "visible": 4
     },
     {
       "id": "3842661346",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
-      "retrieved_at": "2026-12-27T04:13:47.922202Z",
+      "retrieved_at": "2026-12-27T07:31:29.690783Z",
       "scope": "visible item page",
       "visible": 3
-    },
-    {
-      "id": "3845419090",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090&l=english",
-      "retrieved_at": "2026-12-27T04:13:55.426771Z",
-      "scope": "visible item page",
-      "visible": 2
     }
   ],
   "comments": [
@@ -128,7 +122,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-23T05:57:31.570979Z",
-      "last_observed": "2026-12-27T04:13:38.695499Z",
+      "last_observed": "2026-12-27T07:31:20.898950Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -144,7 +138,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "other",
       "first_observed": "2026-12-23T02:21:10.406430Z",
-      "last_observed": "2026-12-27T04:13:38.695499Z",
+      "last_observed": "2026-12-27T07:31:20.898950Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -160,7 +154,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "bug report",
       "first_observed": "2026-12-22T16:44:21.938960Z",
-      "last_observed": "2026-12-27T04:13:38.695499Z",
+      "last_observed": "2026-12-27T07:31:20.898950Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -176,7 +170,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "compatibility question",
       "first_observed": "2026-12-07T01:33:56.740752Z",
-      "last_observed": "2026-12-27T04:13:46.432810Z",
+      "last_observed": "2026-12-27T07:31:28.236538Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -192,7 +186,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-27T04:13:46.432810Z",
+      "last_observed": "2026-12-27T07:31:28.236538Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -208,7 +202,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-27T04:13:46.432810Z",
+      "last_observed": "2026-12-27T07:31:28.236538Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -224,7 +218,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-27T04:13:46.432810Z",
+      "last_observed": "2026-12-27T07:31:28.236538Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -240,7 +234,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-20T04:55:06.327637Z",
-      "last_observed": "2026-12-27T04:13:47.922202Z",
+      "last_observed": "2026-12-27T07:31:29.690783Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -256,7 +250,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-19T19:51:18.855862Z",
-      "last_observed": "2026-12-27T04:13:47.922202Z",
+      "last_observed": "2026-12-27T07:31:29.690783Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -272,41 +266,9 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-13T17:34:02.638676Z",
-      "last_observed": "2026-12-27T04:13:47.922202Z",
+      "last_observed": "2026-12-27T07:31:29.690783Z",
       "developer_reply": false,
       "possible_unanswered": false
-    },
-    {
-      "comment_id": "519766672718069645",
-      "author": "mtvmiles",
-      "text": "Yeah, go ahead.",
-      "developer": true,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-21T04:02:29Z",
-      "workshop_id": "3845419090",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090&l=english",
-      "classification": "other",
-      "first_observed": "2026-12-22T03:21:45.633271Z",
-      "last_observed": "2026-12-27T04:13:55.426771Z",
-      "developer_reply": false,
-      "possible_unanswered": false
-    },
-    {
-      "comment_id": "519766672718040625",
-      "author": "SHDAgentRocky",
-      "text": "These rifles are dope bro, great work, I was wondering if I could include a selection of them and the prerequisite mods in my server mod pack?",
-      "developer": false,
-      "reply_to": null,
-      "edited": false,
-      "published_at": "2026-12-20T22:14:14Z",
-      "workshop_id": "3845419090",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090&l=english",
-      "classification": "feedback",
-      "first_observed": "2026-12-22T03:21:45.633271Z",
-      "last_observed": "2026-12-27T04:13:55.426771Z",
-      "developer_reply": false,
-      "possible_unanswered": true
     }
   ],
   "changes": []
