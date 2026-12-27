@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "52155217052",
-  "collection_slot": "2026-12-27T17:30:00Z",
-  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "52174380542",
+  "collection_slot": "2026-12-27T21:30:00Z",
+  "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-27T20:51:06.985861Z",
+  "fresh_until": "2026-12-27T23:30:50.450796Z",
   "direct": {
-    "collected_at": "2026-12-27T18:51:06.985861Z",
-    "collected_at_local": "2026-12-27T15:21:06.985861-03:30",
+    "collected_at": "2026-12-27T21:30:50.450796Z",
+    "collected_at_local": "2026-12-27T18:00:50.450796-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 1200,
-      "visitors": 3479,
+      "subscribers": 1222,
+      "visitors": 3485,
       "favorites": 171
     }
   },
   "indirect": {
-    "collected_at": "2026-12-27T18:51:06.985861Z",
-    "collected_at_local": "2026-12-27T15:21:06.985861-03:30",
+    "collected_at": "2026-12-27T21:30:50.450796Z",
+    "collected_at_local": "2026-12-27T18:00:50.450796-03:30",
     "listing_count": 5,
     "totals": {
-      "subscribers": 441,
+      "subscribers": 442,
       "visitors": 184,
       "favorites": 1
     },
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-27T18:51:06.985861Z",
-        "confirmed_at": "2026-12-27T18:51:07.169991Z"
+        "first_check": "2026-12-27T21:30:50.450796Z",
+        "confirmed_at": "2026-12-27T21:30:50.610445Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-27T18:51:06.985861Z",
-        "confirmed_at": "2026-12-27T18:51:07.169991Z"
+        "first_check": "2026-12-27T21:30:50.450796Z",
+        "confirmed_at": "2026-12-27T21:30:50.610445Z"
       }
     }
   },
@@ -41,8 +41,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 1641,
-      "visitors": 3663,
+      "subscribers": 1664,
+      "visitors": 3669,
       "favorites": 172
     },
     "unique_people": null,
@@ -53,7 +53,7 @@
     {
       "id": "3856996783",
       "name": "MTVM - MRP",
-      "direct_subscribers": 183,
+      "direct_subscribers": 189,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -67,7 +67,7 @@
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 140,
+      "direct_subscribers": 145,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -77,14 +77,14 @@
     {
       "id": "3847135921",
       "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 87,
+      "direct_subscribers": 91,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 241,
+      "direct_subscribers": 247,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -103,7 +103,7 @@
     {
       "id": "3850086943",
       "name": "MTVM - Scaled Ragdolls",
-      "direct_subscribers": 49,
+      "direct_subscribers": 50,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -117,7 +117,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 384
+      "indirect_subscribers": 385
     },
     {
       "id": "3842661346",
@@ -132,14 +132,14 @@
     {
       "id": "3842230025",
       "name": "MTVM50",
-      "direct_subscribers": 65,
+      "direct_subscribers": 66,
       "confirmed_pack_ids": [
         "3760914787",
         "3827514401",
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 428
+      "indirect_subscribers": 429
     },
     {
       "id": "3845419659",
@@ -153,7 +153,7 @@
     {
       "id": "3848417110",
       "name": "MTVM - 7.82 Warbird",
-      "direct_subscribers": 48,
+      "direct_subscribers": 47,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -187,22 +187,22 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-27T18:52:58.873926Z",
-    "collected_at_local": "2026-12-27T15:22:58.873926-03:30",
-    "fresh_until": "2026-12-27T22:52:58.873926Z",
-    "collection_run_id": "52155217052",
+    "collected_at": "2026-12-27T21:30:55.972227Z",
+    "collected_at_local": "2026-12-27T18:00:55.972227-03:30",
+    "fresh_until": "2026-12-28T01:30:55.972227Z",
+    "collection_run_id": "52174380542",
     "metrics": {
       "direct": 67,
       "indirect": 9,
       "either": 76,
       "both": 0,
-      "matched_in_this_collection": 27,
-      "last_known_only": 49,
-      "online_confirmed": 4,
+      "matched_in_this_collection": 20,
+      "last_known_only": 56,
+      "online_confirmed": 0,
       "population": 18,
-      "population_reporting_servers": 27,
-      "capacity": 736,
-      "capacity_reporting_servers": 24,
+      "population_reporting_servers": 20,
+      "capacity": 658,
+      "capacity_reporting_servers": 20,
       "countries": {
         "Unknown": 53,
         "United States": 14,
