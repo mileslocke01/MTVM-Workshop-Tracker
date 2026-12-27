@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "52075304325",
-  "collection_slot": "2026-12-27T07:30:00Z",
-  "collection_trigger": "schedule",
+  "collection_run_id": "52112040111",
+  "collection_slot": "2026-12-27T11:30:00Z",
+  "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-27T09:30:17.084720Z",
+  "fresh_until": "2026-12-27T14:58:49.602416Z",
   "direct": {
-    "collected_at": "2026-12-27T07:30:17.084720Z",
-    "collected_at_local": "2026-12-27T04:00:17.084720-03:30",
+    "collected_at": "2026-12-27T12:58:49.602416Z",
+    "collected_at_local": "2026-12-27T09:28:49.602416-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 1135,
-      "visitors": 3460,
+      "subscribers": 1154,
+      "visitors": 3466,
       "favorites": 171
     }
   },
   "indirect": {
-    "collected_at": "2026-12-27T07:30:17.084720Z",
-    "collected_at_local": "2026-12-27T04:00:17.084720-03:30",
+    "collected_at": "2026-12-27T12:58:49.602416Z",
+    "collected_at_local": "2026-12-27T09:28:49.602416-03:30",
     "listing_count": 5,
     "totals": {
-      "subscribers": 443,
+      "subscribers": 440,
       "visitors": 184,
       "favorites": 1
     },
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-27T07:30:17.084720Z",
-        "confirmed_at": "2026-12-27T07:30:17.245431Z"
+        "first_check": "2026-12-27T12:58:49.602416Z",
+        "confirmed_at": "2026-12-27T12:58:49.762182Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-27T07:30:17.084720Z",
-        "confirmed_at": "2026-12-27T07:30:17.245431Z"
+        "first_check": "2026-12-27T12:58:49.602416Z",
+        "confirmed_at": "2026-12-27T12:58:49.762182Z"
       }
     }
   },
@@ -41,8 +41,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 1578,
-      "visitors": 3644,
+      "subscribers": 1594,
+      "visitors": 3650,
       "favorites": 172
     },
     "unique_people": null,
@@ -53,7 +53,7 @@
     {
       "id": "3856996783",
       "name": "MTVM - MRP",
-      "direct_subscribers": 168,
+      "direct_subscribers": 171,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -67,7 +67,7 @@
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 123,
+      "direct_subscribers": 129,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -77,14 +77,14 @@
     {
       "id": "3847135921",
       "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 75,
+      "direct_subscribers": 79,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 224,
+      "direct_subscribers": 229,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -117,7 +117,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 386
+      "indirect_subscribers": 383
     },
     {
       "id": "3842661346",
@@ -132,14 +132,14 @@
     {
       "id": "3842230025",
       "name": "MTVM50",
-      "direct_subscribers": 61,
+      "direct_subscribers": 62,
       "confirmed_pack_ids": [
         "3760914787",
         "3827514401",
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 430
+      "indirect_subscribers": 427
     },
     {
       "id": "3845419659",
@@ -187,24 +187,24 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2026-12-27T07:31:46.861882Z",
-    "collected_at_local": "2026-12-27T04:01:46.861882-03:30",
-    "fresh_until": "2026-12-27T11:31:46.861882Z",
-    "collection_run_id": "52075304325",
+    "collected_at": "2026-12-27T13:00:21.017958Z",
+    "collected_at_local": "2026-12-27T09:30:21.017958-03:30",
+    "fresh_until": "2026-12-27T17:00:21.017958Z",
+    "collection_run_id": "52112040111",
     "metrics": {
-      "direct": 66,
+      "direct": 67,
       "indirect": 9,
-      "either": 75,
+      "either": 76,
       "both": 0,
-      "matched_in_this_collection": 22,
-      "last_known_only": 53,
+      "matched_in_this_collection": 24,
+      "last_known_only": 52,
       "online_confirmed": 2,
-      "population": 5,
-      "population_reporting_servers": 22,
-      "capacity": 656,
-      "capacity_reporting_servers": 19,
+      "population": 27,
+      "population_reporting_servers": 24,
+      "capacity": 706,
+      "capacity_reporting_servers": 21,
       "countries": {
-        "Unknown": 52,
+        "Unknown": 53,
         "United States": 14,
         "Jordan": 1,
         "United Kingdom": 2,
@@ -213,7 +213,7 @@
         "France": 1
       },
       "maps": {
-        "chernarusplus": 31,
+        "chernarusplus": 32,
         "enoch": 3,
         "nasdara": 5,
         "namalsk": 4,
@@ -225,8 +225,8 @@
         "radana": 1,
         "Livonia": 1,
         "Sakhal Location Jordan Type Modded · 3PP Mods 43 · 8.5 GB download In-game time 20:37 Time acceleration x3.2 Version 1.30.164484 Rank #2775 Mods (43) DreamBatteryCharger9V RestartWarner MTVM - ULR Scopes MTVM - Attachments MTVM - MRP MTVM - Ammo Vehicle Fortifications BetterSuppressors Trunk Loadouts LMs Helicopter Flight Systems Medical Scanner Vanilla - Terje - Inedia SagaHud DynamicTrader FZ_AI_Detection_Sonar_Shades Advanced Weapon Scopes Coco's Inventory Organizer Coco_Core CookZ My Delta Force Medical HFF Medic HealthInjector AI Bandits Paragon Gear and Armor TWOC_CombineItems RM_GHOST LTRGear Universal Weapon Cleaning HealthStick SimZ NewWave Storage Pristine Repair CraftUniversalSupp Backpack Weapons, Melee Slot + 2x Capacity Universal Outfit Swap BuildEverywhere SH4D0X Infinite Stamina InediaInfectedAI Divinus_MiniMap DayZ-Expansion-Animations DayZ-Expansion-Bundle DayZ-Expansion-Licensed Dabs Framework CF Similar": 1,
-        "Banov Location United Kingdom Type Modded · 3PP Mods 39 · 32.0 GB download In-game time 07:27 Time acceleration x3.69 Version 1.30.164484 Rank #3971 Mods (39) MadEagle Ford Mustang Shelby GT500 Eleanor GS_EnergySiphongun BS KeyRoom VanillaPlusPlusMap DevCA King of the Hill SENTINEL - Admin Tool Paragon Arsenal Paragon Storage Solitude Survivor BaseBuild COB_WeaponPack COB_VehiclePack COB_ServerPack sVisual sGunplay sFramework RotorCraft Evolution: DayZ Helicopters Forward Operator Gear DayZ-Expansion-Groups Anti-NVIDIA Inspector Mortys Weapons DayZ Editor Loader BallerZ Virtual Garage (replacement for BallerZ Garage) Solitude Storage Mod CJ187-PokemonCards RZZ Field Of View iM7s_DrugRunning IAT_Crafting_Plus DayZ-Expansion-AI SNAFU Weapons BuilderItems DNA Keycards DayZ-Expansion-Book DayZ-Expansion-BaseBuilding DayZ-Expansion-Vehicles DayZ-Expansion-Licensed DayZ-Expansion-Core Dabs Framework Banov CF Similar": 1,
-        "Badlands Location Germany Type Modded · 3PP Mods 21 · 4.2 GB download In-game time 22:30 Time acceleration x12.0 Version 1.30.164484 Rank #4029 Mods (21) BulletStacksPlusPlus Code Lock DayZ-Expansion-Licensed Dabs Framework CF DayZ-Expansion-Bundle VPPAdminTools PristineRepair MMG Base Storage ArzzzWeapons Community-Online-Tools MTVM300PRC - .300 PRC Precision Rifle Expansion MTVM - 308 MTVM - 338 MTVM - Ammo MTVM Attachments Medical Recipe Jeni's Pechka Jeni's Rabbit Farm Better NBC Packs Bed-Respawning Similar": 1,
+        "Banov Location United Kingdom Type Modded · 3PP Mods 39 · 32.0 GB download In-game time 12:57 Time acceleration x3.69 Version 1.30.164484 Rank #3971 Mods (39) MadEagle Ford Mustang Shelby GT500 Eleanor GS_EnergySiphongun BS KeyRoom VanillaPlusPlusMap DevCA King of the Hill SENTINEL - Admin Tool Paragon Arsenal Paragon Storage Solitude Survivor BaseBuild COB_WeaponPack COB_VehiclePack COB_ServerPack sVisual sGunplay sFramework RotorCraft Evolution: DayZ Helicopters Forward Operator Gear DayZ-Expansion-Groups Anti-NVIDIA Inspector Mortys Weapons DayZ Editor Loader BallerZ Virtual Garage (replacement for BallerZ Garage) Solitude Storage Mod CJ187-PokemonCards RZZ Field Of View iM7s_DrugRunning IAT_Crafting_Plus DayZ-Expansion-AI SNAFU Weapons BuilderItems DNA Keycards DayZ-Expansion-Book DayZ-Expansion-BaseBuilding DayZ-Expansion-Vehicles DayZ-Expansion-Licensed DayZ-Expansion-Core Dabs Framework Banov CF Similar": 1,
+        "Badlands Location Germany Type Modded · 3PP Mods 21 · 4.2 GB download In-game time 16:31 Time acceleration x12.0 Version 1.30.164484 Rank #4029 Mods (21) BulletStacksPlusPlus Code Lock DayZ-Expansion-Licensed Dabs Framework CF DayZ-Expansion-Bundle VPPAdminTools PristineRepair MMG Base Storage ArzzzWeapons Community-Online-Tools MTVM300PRC - .300 PRC Precision Rifle Expansion MTVM - 308 MTVM - 338 MTVM - Ammo MTVM Attachments Medical Recipe Jeni's Pechka Jeni's Rabbit Farm Better NBC Packs Bed-Respawning Similar": 1,
         "Livonia Location United States Type Modded · 3PP Mods 77 · 8.9 GB download In-game time 08:00 Time acceleration – Version 1.30.164484 Rank #4042 Mods (77) Eastern Operator Gear QoL_NightMeteors Radio Rumors NCPR Bushcrafting NCPR Repairing MadEagle Really Ambient Animals DayZ-Laternen DBP CampEvent Bed-Respawning ETMissions Expansion Budget Rifle Pack - 1.30.6 MTVM - 7.82 Warbird MTVM - 300PRC MTVM - 300WM MTVM - 408 MTVM - 50 MTVM - 338 MTVM - 308 MTVM - 3006 MTVM - ULR Scopes MTVM - Scaled Ragdolls MTVM - Attachments Early Winter or Late Fall Livonia MTVM - Ammo MTVM - MRP Dynamic AI Missions for DayZ Expansion AI @A Beautiful Ragdoll @DayZ-Expansion-Market @DayZ-Expansion-Vehicles @DayZ-Expansion-Weapons NCPR Sewing NCPR Armors Realistic AI Vision DayZ-Expansion-Licensed @Nasdara Trader - Expansion Market DayZ-Expansion-Bundle @BuilderItems BuildAnywhere_v3 NCPR Weapons Just Gasmasks! @[Remastered] Arma Weapon Pack Moving AI Convoy Expansion Live Map Marker Moving AI Convoy NCPR Scrapmetal NCPR Core NCPR Vehicles @sGunplay_AWS @Advanced Weapon Scopes @sVisual @My Delta Force Weapons @sFramework @sGunplay Reborn AC-130 Vehicle Shooting Rifles @Search For Loot Improved @Zens Ice Pack Immersive Armor InediaInfectedAI ArmbandBags MPG_CarFellingTrees fx-earplugs MaharlikaPH_MilitaryPack @Forward Operator Gear Gerphelius_CarXFence ZeroWeight UStamina AnimatedDynamicHelicopters @Reactive Ragdolls @100 Max Ammo Stack @InventoryInCar Field Cases @Sleeping Bag - Free DayZ-Expansion-Core Dabs Framework DayZ-Expansion-AI CF VPPAdminTools Similar": 1,
         "Badlands Location United States Type Modded · 3PP Mods 44 · 2.0 GB download In-game time 08:21 Time acceleration x1.0 Version 1.30.164484 Rank – Mods (44) Repair To Pristine Updated FoxBox Leaderboards with Rewards Battery Charger Plus AI Survivors Client DayZ-Expansion-BaseBuilding IronhordeIngameMap 3D Printer Zens Ice Pack Voice instead of Morse code [Badlands bunkers] Skufy VehicleInventory UndergroundBunker TLB_IcePack Sleeping Bag - Free Shooting from bikes Realistic Suppressors NightVision MTVM - 408 More Durable Weapons - Extra Loot Barrel Transfer Lamp_Stove_Mod Krak3nsItemStackAndResize Knife Throw FairZ Quick Transfer DivinuS_Mod_Restart Continuous Sawing Combined Repair Tools CG_SmallFlagpole 1.30 working Skufy CarJack Calendar. Watch and Wrist Watch Better NBC Packs Better Humvee | Vanilla+ Rework Badlands Rebuild Storage Backpack Weapons, Melee Slot + 2x Capacity Auto Stack - Proper A Beautiful Nasdara Sunstroke Icon DayZ-Expansion-AI DayZ-Expansion-Vehicles DayZ-Expansion-Licensed DayZ-Expansion-Groups DayZ-Expansion-Book DayZ-Expansion DayZ-Expansion-Core Dabs Framework CF Similar": 1,
         "Chernarus": 10,
