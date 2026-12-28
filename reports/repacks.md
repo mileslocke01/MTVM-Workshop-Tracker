@@ -1,12 +1,12 @@
 # MTVM Workshop repack subscriptions
 
-**1,257 direct subscriptions** · **442 confirmed-pack subscriptions** · **5 measured packs**
+**1,258 direct subscriptions** · **442 confirmed-pack subscriptions** · **5 measured packs**
 
-**Direct collection** · December 27, 2026 at 22:39:55 NST · Steam Workshop API
+**Direct collection** · December 27, 2026 at 23:32:10 NST · Steam Workshop API
 
-**Repack collection** · December 27, 2026 at 22:39:55 NST · Steam Workshop API
+**Repack collection** · December 27, 2026 at 23:32:10 NST · Steam Workshop API
 
-**Repack comparison** · December 27, 2026 at 18:00:50 NST · Steam Workshop API
+**Repack comparison** · December 27, 2026 at 22:39:55 NST · Steam Workshop API
 
 **Portfolio repack change** · +0 subscriptions
 
@@ -22,7 +22,7 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 85 | 0 | 0 | +0 |
 | [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 153 | 2 | 79 | +0 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 99 | 0 | 0 | +0 |
-| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 256 | 2 | 79 | +0 |
+| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 257 | 2 | 79 | +0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 60 | 1 | 2 | +0 |
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 49 | 0 | 0 | +0 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 50 | 4 | 385 | +0 |
