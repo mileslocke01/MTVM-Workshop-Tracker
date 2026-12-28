@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-28T12:02:06.902506Z",
-  "collected_at_local": "2026-12-28T08:32:06.902506-03:30",
+  "collected_at": "2026-12-28T14:38:36.288463Z",
+  "collected_at_local": "2026-12-28T11:08:36.288463-03:30",
   "reporting_timezone": "America/St_Johns",
   "source": "Steam Workshop API",
   "creator_steamid": "76561198255759143",
   "app_id": 221100,
-  "collection_slot": "2026-12-28T11:30:00Z",
-  "collection_trigger": "schedule",
-  "collection_run_id": "52290679582",
+  "collection_slot": "2026-12-28T13:30:00Z",
+  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "52317117382",
   "discovery": {
     "status": "ok",
     "listed_items": 15,
@@ -27,21 +27,29 @@
         "Weapon",
         "Mod"
       ],
-      "subscribers": 202,
-      "visitors": 1225,
+      "subscribers": 204,
+      "visitors": 1226,
       "favorites": 45,
-      "conversion_pct": 16.5,
-      "subscriber_peak": 202,
-      "delta_subscribers": 3,
-      "delta_visitors": 8,
+      "conversion_pct": 16.6,
+      "subscriber_peak": 204,
+      "delta_subscribers": 2,
+      "delta_visitors": 1,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-16T03:28:04.900946Z",
       "is_new": false,
       "published_at": "2026-12-16T03:17:41Z",
       "steam_updated_at": "2026-12-23T00:54:18Z",
       "changes": {
-        "24h": null,
-        "7d": null,
+        "24h": {
+          "subscribers": 33,
+          "visitors": 24,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 132,
+          "visitors": 509,
+          "favorites": 16
+        },
         "30d": null
       },
       "initial_counts": {
@@ -77,13 +85,17 @@
       "published_at": "2026-10-12T15:47:29Z",
       "steam_updated_at": "2026-12-23T02:50:40Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 30,
-          "visitors": 85,
-          "favorites": 6
-        }
+        "24h": {
+          "subscribers": 1,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 5,
+          "visitors": 32,
+          "favorites": 2
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 55,
@@ -100,12 +112,12 @@
         "Weapon",
         "Mod"
       ],
-      "subscribers": 161,
+      "subscribers": 165,
       "visitors": 267,
       "favorites": 13,
-      "conversion_pct": 60.3,
-      "subscriber_peak": 161,
-      "delta_subscribers": 8,
+      "conversion_pct": 61.8,
+      "subscriber_peak": 165,
+      "delta_subscribers": 4,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
@@ -113,13 +125,17 @@
       "published_at": "2026-11-20T00:01:27Z",
       "steam_updated_at": "2026-12-23T02:36:12Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 116,
-          "visitors": 145,
-          "favorites": 8
-        }
+        "24h": {
+          "subscribers": 36,
+          "visitors": 3,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 87,
+          "visitors": 65,
+          "favorites": 3
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 44,
@@ -137,12 +153,12 @@
         "Weapon",
         "Mod"
       ],
-      "subscribers": 107,
+      "subscribers": 111,
       "visitors": 192,
       "favorites": 12,
-      "conversion_pct": 55.7,
-      "subscriber_peak": 107,
-      "delta_subscribers": 8,
+      "conversion_pct": 57.8,
+      "subscriber_peak": 111,
+      "delta_subscribers": 4,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-28T05:45:06.978203Z",
@@ -150,13 +166,17 @@
       "published_at": "2026-11-28T05:13:21Z",
       "steam_updated_at": "2026-12-27T04:03:56Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 106,
-          "visitors": 185,
-          "favorites": 10
-        }
+        "24h": {
+          "subscribers": 32,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 75,
+          "visitors": 52,
+          "favorites": 2
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 1,
@@ -173,26 +193,30 @@
         "Mechanics",
         "Mod"
       ],
-      "subscribers": 260,
+      "subscribers": 263,
       "visitors": 190,
       "favorites": 11,
-      "conversion_pct": 136.8,
-      "subscriber_peak": 260,
+      "conversion_pct": 138.4,
+      "subscriber_peak": 263,
       "delta_subscribers": 3,
-      "delta_visitors": 2,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-21T03:41:04Z",
       "steam_updated_at": "2026-12-16T02:10:58Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 235,
-          "visitors": 130,
-          "favorites": 8
-        }
+        "24h": {
+          "subscribers": 34,
+          "visitors": 6,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 144,
+          "visitors": 42,
+          "favorites": 0
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 25,
@@ -224,13 +248,17 @@
       "published_at": "2026-11-21T16:20:47Z",
       "steam_updated_at": "2026-12-23T00:52:48Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 32,
-          "visitors": 102,
-          "favorites": 8
-        }
+        "24h": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": -1
+        },
+        "7d": {
+          "subscribers": 3,
+          "visitors": 14,
+          "favorites": -1
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 26,
@@ -253,7 +281,7 @@
       "favorites": 13,
       "conversion_pct": 30.2,
       "subscriber_peak": 52,
-      "delta_subscribers": 3,
+      "delta_subscribers": 0,
       "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-12-03T13:33:47.720356Z",
@@ -261,8 +289,16 @@
       "published_at": "2026-12-03T13:29:11Z",
       "steam_updated_at": "2026-12-03T13:32:28Z",
       "changes": {
-        "24h": null,
-        "7d": null,
+        "24h": {
+          "subscribers": 3,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 31,
+          "visitors": 43,
+          "favorites": 2
+        },
         "30d": null
       },
       "initial_counts": {
@@ -292,15 +328,19 @@
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-19T14:33:48Z",
-      "steam_updated_at": "2026-12-23T00:50:55Z",
+      "steam_updated_at": "2026-12-28T14:24:21Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 25,
-          "visitors": 46,
-          "favorites": 1
-        }
+        "24h": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 7,
+          "visitors": 7,
+          "favorites": 0
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 24,
@@ -328,15 +368,19 @@
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-19T22:53:31Z",
-      "steam_updated_at": "2026-12-23T00:51:25Z",
+      "steam_updated_at": "2026-12-28T14:26:24Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 31,
-          "visitors": 76,
-          "favorites": 6
-        }
+        "24h": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 4,
+          "visitors": 8,
+          "favorites": 1
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 36,
@@ -358,21 +402,25 @@
       "favorites": 4,
       "conversion_pct": 44.5,
       "subscriber_peak": 66,
-      "delta_subscribers": -1,
-      "delta_visitors": 2,
+      "delta_subscribers": 0,
+      "delta_visitors": 0,
       "delta_favorites": 0,
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-19T01:31:32Z",
-      "steam_updated_at": "2026-12-23T00:50:33Z",
+      "steam_updated_at": "2026-12-28T14:25:32Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 41,
-          "visitors": 64,
-          "favorites": 2
-        }
+        "24h": {
+          "subscribers": 3,
+          "visitors": 2,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 15,
+          "visitors": 17,
+          "favorites": -1
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 22,
@@ -402,13 +450,17 @@
       "published_at": "2026-11-24T20:06:52Z",
       "steam_updated_at": "2026-12-17T23:01:26Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 28,
-          "visitors": 103,
-          "favorites": 5
-        }
+        "24h": {
+          "subscribers": 0,
+          "visitors": 2,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 3,
+          "visitors": 13,
+          "favorites": 0
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 7,
@@ -437,10 +489,18 @@
       "first_seen_at": "2026-11-30T15:05:46.327700Z",
       "is_new": false,
       "published_at": "2026-11-30T03:05:00Z",
-      "steam_updated_at": "2026-12-17T23:08:44Z",
+      "steam_updated_at": "2026-12-28T14:28:06Z",
       "changes": {
-        "24h": null,
-        "7d": null,
+        "24h": {
+          "subscribers": -1,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 9,
+          "visitors": 17,
+          "favorites": 0
+        },
         "30d": null
       },
       "initial_counts": {
@@ -470,15 +530,19 @@
       "first_seen_at": "2026-11-27T14:01:00Z",
       "is_new": false,
       "published_at": "2026-11-22T01:50:33Z",
-      "steam_updated_at": "2026-12-23T00:53:15Z",
+      "steam_updated_at": "2026-12-28T14:27:18Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 27,
-          "visitors": 47,
-          "favorites": 3
-        }
+        "24h": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 3,
+          "visitors": 8,
+          "favorites": 0
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 23,
@@ -508,13 +572,17 @@
       "published_at": "2026-11-24T20:05:16Z",
       "steam_updated_at": "2026-12-17T23:02:11Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 16,
-          "visitors": 59,
-          "favorites": 4
-        }
+        "24h": {
+          "subscribers": 0,
+          "visitors": 1,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 2,
+          "visitors": 8,
+          "favorites": 0
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 6,
@@ -544,13 +612,17 @@
       "published_at": "2026-11-26T13:44:14Z",
       "steam_updated_at": "2026-12-23T02:44:21Z",
       "changes": {
-        "24h": null,
-        "7d": null,
-        "30d": {
-          "subscribers": 10,
-          "visitors": 32,
-          "favorites": 1
-        }
+        "24h": {
+          "subscribers": 0,
+          "visitors": 0,
+          "favorites": 0
+        },
+        "7d": {
+          "subscribers": 3,
+          "visitors": 6,
+          "favorites": 0
+        },
+        "30d": null
       },
       "initial_counts": {
         "subscribers": 5,
@@ -560,25 +632,25 @@
     }
   ],
   "totals": {
-    "subscribers": 1282,
-    "visitors": 3505,
+    "subscribers": 1295,
+    "visitors": 3506,
     "favorites": 170,
-    "conversion_pct": 36.6
+    "conversion_pct": 36.9
   },
   "goals": {
     "individual_target": 100,
     "leading_mod": "MTVM Ammo",
-    "individual_current": 260,
+    "individual_current": 263,
     "combined_target": 1000,
-    "combined_current": 1282
+    "combined_current": 1295
   },
   "portfolio_changes": {
     "previous": {
-      "reference_collected_at": "2026-12-28T03:02:10.506168Z",
+      "reference_collected_at": "2026-12-28T12:02:06.902506Z",
       "comparable_items": 15,
       "comparable_delta": {
-        "subscribers": 24,
-        "visitors": 12,
+        "subscribers": 13,
+        "visitors": 1,
         "favorites": 0
       },
       "new_item_ids": [],
@@ -593,50 +665,70 @@
         "favorites": 0
       },
       "total_delta": {
-        "subscribers": 24,
-        "visitors": 12,
+        "subscribers": 13,
+        "visitors": 1,
         "favorites": 0
       }
     },
-    "24h": null,
-    "7d": null,
-    "30d": {
-      "reference_collected_at": "2026-11-28T11:52:09.041773Z",
-      "comparable_items": 12,
+    "24h": {
+      "reference_collected_at": "2026-12-27T12:58:49.602416Z",
+      "comparable_items": 15,
       "comparable_delta": {
-        "subscribers": 697,
-        "visitors": 1074,
-        "favorites": 62
+        "subscribers": 141,
+        "visitors": 40,
+        "favorites": -1
       },
-      "new_item_ids": [
-        "3856996783",
-        "3850086943",
-        "3848417110"
-      ],
+      "new_item_ids": [],
       "new_item_initial_counts": {
-        "subscribers": 5,
-        "visitors": 8,
-        "favorites": 2
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
       },
       "new_item_change_since_first_seen": {
-        "subscribers": 296,
-        "visitors": 1530,
-        "favorites": 65
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
       },
       "total_delta": {
-        "subscribers": 998,
-        "visitors": 2612,
-        "favorites": 129
+        "subscribers": 141,
+        "visitors": 40,
+        "favorites": -1
       }
-    }
+    },
+    "7d": {
+      "reference_collected_at": "2026-12-21T14:03:25.480634Z",
+      "comparable_items": 15,
+      "comparable_delta": {
+        "subscribers": 523,
+        "visitors": 841,
+        "favorites": 24
+      },
+      "new_item_ids": [],
+      "new_item_initial_counts": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "new_item_change_since_first_seen": {
+        "subscribers": 0,
+        "visitors": 0,
+        "favorites": 0
+      },
+      "total_delta": {
+        "subscribers": 523,
+        "visitors": 841,
+        "favorites": 24
+      }
+    },
+    "30d": null
   },
   "milestones": {
     "individual_100": {
       "target": 100,
-      "current": 260,
+      "current": 263,
       "remaining": 0,
       "completion_pct": 100.0,
-      "peak": 260,
+      "peak": 263,
       "ever_reached": true,
       "leader_id": "3843276988",
       "leaders": [
@@ -645,10 +737,10 @@
           "title": "MTVM - MRP",
           "subscriber_rank": 2,
           "target": 100,
-          "current": 202,
+          "current": 204,
           "remaining": 0,
           "completion_pct": 100.0,
-          "peak": 202,
+          "peak": 204,
           "ever_reached": true
         },
         {
@@ -656,10 +748,10 @@
           "title": "MTVM - Attachments",
           "subscriber_rank": 3,
           "target": 100,
-          "current": 161,
+          "current": 165,
           "remaining": 0,
           "completion_pct": 100.0,
-          "peak": 161,
+          "peak": 165,
           "ever_reached": true
         },
         {
@@ -667,10 +759,10 @@
           "title": "MTVM - Ammo",
           "subscriber_rank": 1,
           "target": 100,
-          "current": 260,
+          "current": 263,
           "remaining": 0,
           "completion_pct": 100.0,
-          "peak": 260,
+          "peak": 263,
           "ever_reached": true
         }
       ]
@@ -678,26 +770,26 @@
     "portfolio": {
       "300": {
         "target": 300,
-        "current": 1282,
+        "current": 1295,
         "remaining": 0,
         "completion_pct": 100.0,
-        "peak": 1282,
+        "peak": 1295,
         "ever_reached": true
       },
       "500": {
         "target": 500,
-        "current": 1282,
+        "current": 1295,
         "remaining": 0,
         "completion_pct": 100.0,
-        "peak": 1282,
+        "peak": 1295,
         "ever_reached": true
       },
       "1000": {
         "target": 1000,
-        "current": 1282,
+        "current": 1295,
         "remaining": 0,
         "completion_pct": 100.0,
-        "peak": 1282,
+        "peak": 1295,
         "ever_reached": true
       }
     }
