@@ -1,12 +1,12 @@
 # MTVM Workshop repack subscriptions
 
-**1,374 direct subscriptions** · **443 confirmed-pack subscriptions** · **5 measured packs**
+**1,378 direct subscriptions** · **443 confirmed-pack subscriptions** · **5 measured packs**
 
-**Direct collection** · December 29, 2026 at 00:28:23 NST · Steam Workshop API
+**Direct collection** · December 29, 2026 at 01:18:25 NST · Steam Workshop API
 
-**Repack collection** · December 29, 2026 at 00:28:23 NST · Steam Workshop API
+**Repack collection** · December 29, 2026 at 01:18:25 NST · Steam Workshop API
 
-**Repack comparison** · December 28, 2026 at 21:05:47 NST · Steam Workshop API
+**Repack comparison** · December 29, 2026 at 00:28:23 NST · Steam Workshop API
 
 **Portfolio repack change** · +0 subscriptions
 
@@ -18,13 +18,13 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 
 | Original mod | Direct subscriptions | Confirmed packs | Pack subscriptions | Pack change |
 |---|---:|---:|---:|---:|
-| [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 217 | 0 | 0 | +0 |
+| [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 218 | 0 | 0 | +0 |
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 87 | 0 | 0 | +0 |
-| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 185 | 2 | 78 | +0 |
+| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 187 | 2 | 78 | +0 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 276 | 2 | 78 | +0 |
 | [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 132 | 0 | 0 | +0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 62 | 1 | 2 | +0 |
-| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 55 | 0 | 0 | +0 |
+| [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 56 | 0 | 0 | +0 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 51 | 4 | 385 | +0 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 69 | 2 | 78 | +0 |
 | [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 66 | 4 | 427 | +0 |
