@@ -81,24 +81,37 @@ class TimerAndWorkflowTests(unittest.TestCase):
         self.assertTrue(failed["dispatch"])
         self.assertEqual(failed["retry_increment"], 1)
 
-    def test_single_local_two_hour_schedule_across_both_seasons(self):
-        from scripts.collect_portfolio import two_hour_slot
+    def test_single_local_six_hour_schedule_across_both_seasons(self):
+        from scripts.collect_portfolio import six_hour_slot
         from scripts.workshop_report_data import FRESH_FOR, LOCAL, scheduled_delivery_slot
         self.assertEqual(FRESH_FOR, timedelta(hours=2))
         for month, zone in [(1, "NST"), (7, "NDT")]:
-            for hour in range(0, 24, 2):
+            for hour in range(0, 24, 6):
                 tick = datetime(2026, month, 12, hour, tzinfo=LOCAL).astimezone(timezone.utc)
-                self.assertEqual(two_hour_slot(tick), tick)
-                self.assertEqual(two_hour_slot(tick + timedelta(minutes=119)), tick)
-                self.assertEqual(two_hour_slot(tick + timedelta(hours=2)), tick + timedelta(hours=2))
-                if hour in (10, 22):
-                    self.assertEqual(scheduled_delivery_slot(tick)[0], f"2026-{month:02}-12T{hour}:00-{zone}")
+                self.assertEqual(six_hour_slot(tick), tick)
+                self.assertEqual(six_hour_slot(tick + timedelta(minutes=359)), tick)
+                self.assertEqual(six_hour_slot(tick + timedelta(hours=6)), tick + timedelta(hours=6))
+            # Notification gating remains independent of the collection schedule.
+            for hour in (10, 22):
+                tick = datetime(2026, month, 12, hour, tzinfo=LOCAL).astimezone(timezone.utc)
+                self.assertEqual(scheduled_delivery_slot(tick)[0], f"2026-{month:02}-12T{hour}:00-{zone}")
         yml = (ROOT / ".github/workflows/workshop-tracker.yml").read_text(encoding="utf8")
         self.assertEqual(yml.count("- cron:"), 1)
-        self.assertIn('cron: "0 */2 * * *"\n      timezone: "America/St_Johns"', yml)
+        self.assertIn('cron: "0 0,6,12,18 * * *"\n      timezone: "America/St_Johns"', yml)
         self.assertNotIn("report_tick", yml)
         self.assertIn('echo "mode=auto"', yml)
         self.assertIn("steps.config.outputs.mode == 'report_only'", yml)
+
+    def test_six_hour_slot_across_dst_transitions(self):
+        from scripts.collect_portfolio import six_hour_slot
+        from scripts.workshop_report_data import LOCAL
+        for month, day, elapsed in ((3, 8, 5), (11, 1, 7)):
+            midnight = datetime(2026, month, day, 0, tzinfo=LOCAL).astimezone(timezone.utc)
+            morning = datetime(2026, month, day, 6, tzinfo=LOCAL).astimezone(timezone.utc)
+            self.assertEqual(morning - midnight, timedelta(hours=elapsed))
+            for minute in range(elapsed * 60):
+                self.assertEqual(six_hour_slot(midnight + timedelta(minutes=minute)), midnight)
+            self.assertEqual(six_hour_slot(morning), morning)
 
     def test_workflow_ordering_and_secret_handling(self):
         yml = (ROOT / ".github" / "workflows" / "workshop-tracker.yml").read_text(encoding="utf-8")
@@ -106,7 +119,7 @@ class TimerAndWorkflowTests(unittest.TestCase):
         self.assertNotIn("vars.DISCORD_WEBHOOK_URL", yml)
         self.assertIn("secrets.DISCORD_WEBHOOK_URL", yml)
         self.assertIn("cancel-in-progress: false", yml)
-        self.assertIn("0 */2 * * *", yml)
+        self.assertIn("0 0,6,12,18 * * *", yml)
         self.assertIn("if: success() && steps.config.outputs.mode != 'collect_only'", yml)
 
 
