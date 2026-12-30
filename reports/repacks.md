@@ -1,12 +1,12 @@
 # MTVM Workshop repack subscriptions
 
-**1,447 direct subscriptions** · **445 confirmed-pack subscriptions** · **5 measured packs**
+**1,449 direct subscriptions** · **445 confirmed-pack subscriptions** · **5 measured packs**
 
-**Direct collection** · December 30, 2026 at 00:06:39 NST · Steam Workshop API
+**Direct collection** · December 30, 2026 at 01:57:02 NST · Steam Workshop API
 
-**Repack collection** · December 30, 2026 at 00:06:39 NST · Steam Workshop API
+**Repack collection** · December 30, 2026 at 01:57:02 NST · Steam Workshop API
 
-**Repack comparison** · December 29, 2026 at 22:40:11 NST · Steam Workshop API
+**Repack comparison** · December 30, 2026 at 00:06:39 NST · Steam Workshop API
 
 **Portfolio repack change** · +0 subscriptions
 
@@ -20,9 +20,9 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 |---|---:|---:|---:|---:|
 | [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 232 | 0 | 0 | +0 |
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 87 | 0 | 0 | +0 |
-| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 202 | 2 | 79 | +0 |
+| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 203 | 2 | 79 | +0 |
 | [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 294 | 2 | 79 | +0 |
-| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 148 | 0 | 0 | +0 |
+| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 149 | 0 | 0 | +0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 62 | 1 | 2 | +0 |
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 58 | 0 | 0 | +0 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 53 | 4 | 386 | +0 |
@@ -41,7 +41,7 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 | [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | MTVM50, MTVM408 | 291 | +0 | 109 | 0 |
 | [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM Bevs | 77 | +0 | 46 | 1 |
 | [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | MTVM50 | 59 | +0 | 3 | 0 |
-| [COB_WeaponPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3843754734) | MTVM408 | 16 | +0 | 27 | 0 |
+| [COB_WeaponPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3843754734) | MTVM408 | 16 | +0 | 28 | 0 |
 | [CipherZ Server Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3839315696) | MTVM50, MTVM408, MTVM308, MTVM Attachments, MTVM Ammo, MTVM338, MTVM300PRC, MTVM3006, MTVM300WM | 2 | +0 | 1 | 0 |
 
 A zero pack count means no confirmed pack in this snapshot. Coverage grows as confirmed packs are added to the [registry](../data/repack_registry.json).
