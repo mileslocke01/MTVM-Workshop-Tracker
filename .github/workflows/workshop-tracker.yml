@@ -15,7 +15,7 @@ on:
           - report_only
       fresh:
         type: boolean
-        description: Collect fresh counts even if the current two-hour slot already ran.
+        description: Collect fresh counts even if the current six-hour slot already ran.
         required: false
         default: true
       deep_scan:
@@ -29,8 +29,8 @@ on:
         required: false
         default: true
   schedule:
-    # One automatic refresh every two hours, on the Newfoundland clock.
-    - cron: "0 */2 * * *"
+    # Four automatic refreshes daily at midnight, 6 AM, noon and 6 PM Newfoundland time.
+    - cron: "0 0,6,12,18 * * *"
       timezone: "America/St_Johns"
 
 permissions:
