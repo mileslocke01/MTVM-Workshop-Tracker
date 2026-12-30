@@ -2,17 +2,17 @@
 
 > **Partial coverage** - Steam could not provide counts for 3833235363, 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
-**Originals retrieved** · December 29, 2026 at 22:40:11 NST
+**Originals retrieved** · December 30, 2026 at 00:06:39 NST
 
-**Repacks retrieved** · December 29, 2026 at 22:40:11 NST
+**Repacks retrieved** · December 30, 2026 at 00:06:39 NST
 
-Treat this report as stale after December 30, 2026 at 00:40:11 NST.
+Treat this report as stale after December 30, 2026 at 02:06:39 NST.
 
 | Scope | Listings | Subscriptions | Item visitors | Favorites |
 |---|---:|---:|---:|---:|
-| Original listings | 15 | 1,440 | 3,564 | 169 |
+| Original listings | 15 | 1,447 | 3,565 | 169 |
 | Confirmed repacks | 5 | 445 | 186 | 1 |
-| All unique listings | 20 | 1,885 | 3,750 | 170 |
+| All unique listings | 20 | 1,892 | 3,751 | 170 |
 
 Each Workshop listing contributes once to the portfolio totals. People can subscribe to more than one listing. A pack contributes to every original mod it contains.
 
@@ -20,9 +20,9 @@ Each Workshop listing contributes once to the portfolio totals. People can subsc
 |---|---:|---:|---:|
 | [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 232 | 0 | 0 |
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 87 | 0 | 0 |
-| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 199 | 2 | 79 |
-| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 293 | 2 | 79 |
-| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 145 | 0 | 0 |
+| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 202 | 2 | 79 |
+| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 294 | 2 | 79 |
+| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 148 | 0 | 0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 62 | 1 | 2 |
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 58 | 0 | 0 |
 | [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 53 | 4 | 386 |
