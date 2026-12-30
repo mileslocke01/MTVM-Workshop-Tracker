@@ -223,9 +223,9 @@ def checked_repacks(registered, details, receipts):
     return rows, excluded
 
 
-def two_hour_slot(when):
+def six_hour_slot(when):
     local = when.astimezone(LOCAL)
-    boundary = local.replace(hour=local.hour - local.hour % 2, minute=0, second=0, microsecond=0)
+    boundary = local.replace(hour=local.hour - local.hour % 6, minute=0, second=0, microsecond=0)
     return boundary.astimezone(timezone.utc)
 
 
@@ -250,7 +250,7 @@ def collect(root, started, run_id, trigger, *, fresh=False):
     data = root / "data"
     latest = repacks.read_json(data / "latest.json")
     pack_history = repacks.history_rows(data)
-    slot = two_hour_slot(started)
+    slot = six_hour_slot(started)
     if trigger == "schedule" and scheduled_pair_saved(data, pack_history, slot):
         print(f"Scheduled pair already published for {workshop.utc_stamp(slot)}")
         return None
