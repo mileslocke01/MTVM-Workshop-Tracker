@@ -89,7 +89,10 @@ class TimerAndWorkflowTests(unittest.TestCase):
             for hour in range(0, 24, 6):
                 tick = datetime(2026, month, 12, hour, tzinfo=LOCAL).astimezone(timezone.utc)
                 self.assertEqual(six_hour_slot(tick), tick)
-                self.assertEqual(six_hour_slot(tick + timedelta(minutes=359)), tick)
+                self.assertEqual(six_hour_slot(tick - timedelta(minutes=13)), tick - timedelta(hours=6))
+                self.assertEqual(six_hour_slot(tick - timedelta(minutes=12)), tick)
+                self.assertEqual(six_hour_slot(tick + timedelta(minutes=347)), tick)
+                self.assertEqual(six_hour_slot(tick + timedelta(minutes=348)), tick + timedelta(hours=6))
                 self.assertEqual(six_hour_slot(tick + timedelta(hours=6)), tick + timedelta(hours=6))
             # Notification gating remains independent of the collection schedule.
             for hour in (10, 22):
@@ -97,7 +100,7 @@ class TimerAndWorkflowTests(unittest.TestCase):
                 self.assertEqual(scheduled_delivery_slot(tick)[0], f"2026-{month:02}-12T{hour}:00-{zone}")
         yml = (ROOT / ".github/workflows/workshop-tracker.yml").read_text(encoding="utf8")
         self.assertEqual(yml.count("- cron:"), 1)
-        self.assertIn('cron: "0 0,6,12,18 * * *"\n      timezone: "America/St_Johns"', yml)
+        self.assertIn('cron: "48 5,11,17,23 * * *"\n      timezone: "America/St_Johns"', yml)
         self.assertNotIn("report_tick", yml)
         self.assertIn('echo "mode=auto"', yml)
         self.assertIn("steps.config.outputs.mode == 'report_only'", yml)
@@ -109,8 +112,9 @@ class TimerAndWorkflowTests(unittest.TestCase):
             midnight = datetime(2026, month, day, 0, tzinfo=LOCAL).astimezone(timezone.utc)
             morning = datetime(2026, month, day, 6, tzinfo=LOCAL).astimezone(timezone.utc)
             self.assertEqual(morning - midnight, timedelta(hours=elapsed))
-            for minute in range(elapsed * 60):
+            for minute in range(elapsed * 60 - 12):
                 self.assertEqual(six_hour_slot(midnight + timedelta(minutes=minute)), midnight)
+            self.assertEqual(six_hour_slot(morning - timedelta(minutes=12)), morning)
             self.assertEqual(six_hour_slot(morning), morning)
 
     def test_workflow_ordering_and_secret_handling(self):
@@ -119,7 +123,7 @@ class TimerAndWorkflowTests(unittest.TestCase):
         self.assertNotIn("vars.DISCORD_WEBHOOK_URL", yml)
         self.assertIn("secrets.DISCORD_WEBHOOK_URL", yml)
         self.assertIn("cancel-in-progress: false", yml)
-        self.assertIn("0 0,6,12,18 * * *", yml)
+        self.assertIn("48 5,11,17,23 * * *", yml)
         self.assertIn("if: success() && steps.config.outputs.mode != 'collect_only'", yml)
 
 
