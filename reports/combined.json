@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "53031472355",
-  "collection_slot": "2026-12-31T15:30:00Z",
-  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "53040922751",
+  "collection_slot": "2026-12-31T21:30:00Z",
+  "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2026-12-31T22:14:00.348418Z",
+  "fresh_until": "2026-12-31T23:26:46.403148Z",
   "direct": {
-    "collected_at": "2026-12-31T20:14:00.348418Z",
-    "collected_at_local": "2026-12-31T16:44:00.348418-03:30",
+    "collected_at": "2026-12-31T21:26:46.403148Z",
+    "collected_at_local": "2026-12-31T17:56:46.403148-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 1568,
-      "visitors": 3646,
+      "subscribers": 1572,
+      "visitors": 3647,
       "favorites": 175
     }
   },
   "indirect": {
-    "collected_at": "2026-12-31T20:14:00.348418Z",
-    "collected_at_local": "2026-12-31T16:44:00.348418-03:30",
+    "collected_at": "2026-12-31T21:26:46.403148Z",
+    "collected_at_local": "2026-12-31T17:56:46.403148-03:30",
     "listing_count": 5,
     "totals": {
-      "subscribers": 448,
+      "subscribers": 449,
       "visitors": 190,
       "favorites": 1
     },
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-31T20:14:00.348418Z",
-        "confirmed_at": "2026-12-31T20:14:00.530013Z"
+        "first_check": "2026-12-31T21:26:46.403148Z",
+        "confirmed_at": "2026-12-31T21:26:46.565021Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2026-12-31T20:14:00.348418Z",
-        "confirmed_at": "2026-12-31T20:14:00.530013Z"
+        "first_check": "2026-12-31T21:26:46.403148Z",
+        "confirmed_at": "2026-12-31T21:26:46.565021Z"
       }
     }
   },
@@ -41,8 +41,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 2016,
-      "visitors": 3836,
+      "subscribers": 2021,
+      "visitors": 3837,
       "favorites": 176
     },
     "unique_people": null,
@@ -53,7 +53,7 @@
     {
       "id": "3856996783",
       "name": "MTVM - MRP",
-      "direct_subscribers": 250,
+      "direct_subscribers": 251,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -67,7 +67,7 @@
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 231,
+      "direct_subscribers": 232,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -77,14 +77,14 @@
     {
       "id": "3847135921",
       "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 171,
+      "direct_subscribers": 172,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 314,
+      "direct_subscribers": 315,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -139,7 +139,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 432
+      "indirect_subscribers": 433
     },
     {
       "id": "3845419659",

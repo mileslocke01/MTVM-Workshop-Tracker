@@ -3,95 +3,95 @@
 > **Partial coverage** - Steam could not provide counts for 3833235363, 3838704760. Repack and combined totals exclude these listings. A coverage change is not a subscription loss.
 
 
-**Collected Dec 31, 2026 04:44:00 PM NST** · Steam Workshop API · Run `53031472355`
+**Collected Dec 31, 2026 05:56:46 PM NST** · Steam Workshop API · Run `53040922751`
 
-Treat direct/repack snapshot as stale after **Dec 31, 2026 06:44:00 PM NST** (UTC `2026-12-31T22:14:00.348418Z`).
-**Pipeline status** · `fresh_all` — Fresh direct, repack, and server snapshots
+Treat direct/repack snapshot as stale after **Dec 31, 2026 07:56:46 PM NST** (UTC `2026-12-31T23:26:46.403148Z`).
+**Pipeline status** · `fresh_direct_older_server` — Fresh direct/repack with older valid server snapshot (<4h)
 
 
 ## 1. Overview
 
-![Subscription, visitor, favorite, conversion and tracked mod cards](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/overview.svg)
+![Subscription, visitor, favorite, conversion and tracked mod cards](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/overview.svg)
 
 | Metric | Current | vs Previous | Scope |
 |---|---:|---:|---|
-| Direct subscriptions | 1,568 | +29 | 15 original listings |
-| Unique item visitors | 3,646 | +22 | Sum across items (people may overlap) |
-| Favorites | 175 | +1 | Sum across items |
-| Conversion ratio | 43.0% | +0.5 pp | Subscriptions ÷ cumulative visitors |
-| Confirmed repack subscriptions | 448 | −1 | 5 verified third-party packs |
-| Combined subscriptions | 2,016 | +28 | 20 deduplicated IDs |
+| Direct subscriptions | 1,572 | +4 | 15 original listings |
+| Unique item visitors | 3,647 | +1 | Sum across items (people may overlap) |
+| Favorites | 175 | 0 | Sum across items |
+| Conversion ratio | 43.1% | +0.1 pp | Subscriptions ÷ cumulative visitors |
+| Confirmed repack subscriptions | 449 | +1 | 5 verified third-party packs |
+| Combined subscriptions | 2,021 | +5 | 20 deduplicated IDs |
 
 ## 2. Original mod statistics
 
-Sorted by cumulative unique item visitors descending. Deltas compare against Dec 31, 2026 07:50:32 AM NST. Ratios below `30` visitors are flagged as small samples.
+Sorted by cumulative unique item visitors descending. Deltas compare against Dec 31, 2026 04:44:00 PM NST. Ratios below `30` visitors are flagged as small samples.
 
 | Mod | Visitors | Subscribers | Favorites | Conversion |
 |---|---:|---:|---:|---:|
-| [MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 1,285 (+11) | 250 (+3) | 47 | 19.5% |
-| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 290 (+1) | 87 (−1) | 12 | 30.0% |
-| [Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 285 (+5) | 231 (+7) | 14 (+1) | 81.1% |
-| [ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 208 (+1) | 171 (+5) | 13 | 82.2% |
-| [Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 203 | 314 (+3) | 12 | 154.7% |
-| [338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 187 | 62 (+1) | 14 | 33.2% |
-| [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 178 (+3) | 67 (+2) | 13 | 37.6% |
-| [408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 173 | 55 (+1) | 8 | 31.8% |
-| [308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 168 | 69 (+1) | 10 | 41.1% |
-| [50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 149 | 77 (+2) | 4 | 51.7% |
-| [300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 145 | 39 (+1) | 6 | 26.9% |
-| [7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 145 | 51 (+1) | 9 | 35.2% |
-| [300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 100 | 56 (+2) | 6 | 56.0% |
-| [3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 90 (+1) | 25 (+1) | 5 | 27.8% |
+| [MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 1,285 | 251 (+1) | 47 | 19.5% |
+| [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 290 | 87 | 12 | 30.0% |
+| [Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 285 | 232 (+1) | 14 | 81.4% |
+| [ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 208 | 172 (+1) | 13 | 82.7% |
+| [Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 203 | 315 (+1) | 12 | 155.2% |
+| [338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 187 | 62 | 14 | 33.2% |
+| [Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 178 | 67 | 13 | 37.6% |
+| [408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 173 | 55 | 8 | 31.8% |
+| [308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 168 | 69 | 10 | 41.1% |
+| [50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 149 | 77 | 4 | 51.7% |
+| [300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 146 (+1) | 39 | 6 | 26.7% |
+| [7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 145 | 51 | 9 | 35.2% |
+| [300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 100 | 56 | 6 | 56.0% |
+| [3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 90 | 25 | 5 | 27.8% |
 | [Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 40 | 14 | 2 | 35.0% |
-| **Combined · 15 mods** | **3,646 (+22)** | **1,568 (+29)** | **175 (+1)** | **43.0%** |
+| **Combined · 15 mods** | **3,647 (+1)** | **1,572 (+4)** | **175** | **43.1%** |
 
 ## 3. Conversion bands
 
-![Horizontal ratio chart using conversion bands](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/conversion.svg)
+![Horizontal ratio chart using conversion bands](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/conversion.svg)
 
 Bands classify current subscriptions ÷ cumulative unique item visitors (`Green ≥ 40%`, `Blue 30–39.9%`, `Yellow 25–29.9%`, `Red < 25%`).
 
 | Band | Range | Mods | Sample note |
 |---|---|---|---|
-| **Green** | ≥ 40% | Attachments (81.1%), ULR Scopes (82.2%), Ammo (154.7%), 308 (41.1%), 50 (51.7%), 300PRC (56.0%) | All ≥30 visitors |
+| **Green** | ≥ 40% | Attachments (81.4%), ULR Scopes (82.7%), Ammo (155.2%), 308 (41.1%), 50 (51.7%), 300PRC (56.0%) | All ≥30 visitors |
 | **Blue** | 30–39.9% | BRP (30.0%), 338 (33.2%), Scaled Ragdolls (37.6%), 408 (31.8%), 7.82 Warbird (35.2%), Bevs (35.0%) | All ≥30 visitors |
-| **Yellow** | 25–29.9% | 300WM (26.9%), 3006 (27.8%) | All ≥30 visitors |
+| **Yellow** | 25–29.9% | 300WM (26.7%), 3006 (27.8%) | All ≥30 visitors |
 | **Red** | < 25% | MRP (19.5%) | All ≥30 visitors |
 
 ## 4. Historical tracker growth
 
-![Combined subscriptions, visitors, favorites and individual subscriber history](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/growth.svg)
+![Combined subscriptions, visitors, favorites and individual subscriber history](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg)
 
-Comparison baseline for delivery gating: `nearest_earlier (2026-12-31T05:16:22.716048Z, ~15.0h)`. Tracker windows preserve the **Nov 27, 2026** automated baseline separately from the **Nov 23, 2026** author-supplied baseline.
+Comparison baseline for delivery gating: `nearest_earlier (2026-12-31T11:20:32.794667Z, ~10.1h)`. Tracker windows preserve the **Nov 27, 2026** automated baseline separately from the **Nov 23, 2026** author-supplied baseline.
 
 | Window | Reference in Newfoundland | Net growth | Existing mods | Opening counts from new mods | Later growth of new mods |
 |---|---|---|---|---|---|
-| Previous collection | Dec 31, 2026 07:50 AM NST | +29 / +22 / +1 | +29 / +22 / +1 | 0 / 0 / 0 | 0 / 0 / 0 |
-| Last 24 hours | Insufficient history | — | — | — | — |
+| Previous collection | Dec 31, 2026 04:44 PM NST | +4 / +1 / 0 | +4 / +1 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Last 24 hours | Dec 30, 2026 04:51 PM NST | +87 / +50 / +2 | +87 / +50 / +2 | 0 / 0 / 0 | 0 / 0 / 0 |
 | Last 7 days | Insufficient history | — | — | — | — |
-| Last 30 days | Dec 01, 2026 04:01 PM NST | +1,198 / +2,551 / +123 | +881 / +1,088 / +63 | +1 / +2 / +1 | +316 / +1,461 / +59 |
-| Since first tracker snapshot | Nov 27, 2026 10:31 AM NST | +1,295 / +2,802 / +135 | +756 / +986 / +53 | +6 / +9 / +3 | +533 / +1,807 / +79 |
+| Last 30 days | Dec 01, 2026 04:01 PM NST | +1,202 / +2,552 / +123 | +884 / +1,089 / +63 | +1 / +2 / +1 | +317 / +1,461 / +59 |
+| Since first tracker snapshot | Nov 27, 2026 10:31 AM NST | +1,299 / +2,803 / +135 | +758 / +987 / +53 | +6 / +9 / +3 | +535 / +1,807 / +79 |
 
 <details>
 <summary>Individual mod comparisons by tracker window</summary>
 
 | Mod | Previous | 24h | 7d | 30d | Since first tracker snapshot (Nov 27) |
 |---|---|---|---|---|---|
-| MRP | +3 / +11 / 0 | — | — | New | New |
-| BRP | −1 / +1 / 0 | — | — | +30 / +80 / +5 | +32 / +91 / +7 |
-| Attachments | +7 / +5 / +1 | — | — | +178 / +151 / +9 | +187 / +166 / +8 |
-| ULR Scopes | +5 / +1 / 0 | — | — | +159 / +164 / +10 | New |
-| Ammo | +3 / 0 / 0 | — | — | +286 / +137 / +8 | +289 / +147 / +9 |
-| 338 | +1 / 0 / 0 | — | — | +19 / +74 / +6 | +36 / +116 / +8 |
-| Scaled Ragdolls | +2 / +3 / 0 | — | — | New | New |
-| 408 | +1 / 0 / 0 | — | — | +23 / +44 / +1 | +31 / +54 / 0 |
-| 308 | +1 / 0 / 0 | — | — | +24 / +73 / +6 | +33 / +83 / +6 |
-| 50 | +2 / 0 / 0 | — | — | +43 / +51 / +2 | +55 / +70 / +2 |
-| 300WM | +1 / 0 / 0 | — | — | +27 / +76 / +2 | +32 / +111 / +5 |
-| 7.82 Warbird | +1 / 0 / 0 | — | — | +45 / +127 / +8 | New |
-| 300PRC | +2 / 0 / 0 | — | — | +24 / +42 / +2 | +33 / +51 / +3 |
-| 3006 | +1 / +1 / 0 | — | — | +15 / +44 / +3 | +19 / +65 / +4 |
-| Bevs | 0 / 0 / 0 | — | — | +8 / +25 / +1 | +9 / +32 / +1 |
+| MRP | +1 / 0 / 0 | +15 / +21 / +1 | — | New | New |
+| BRP | 0 / 0 / 0 | +1 / +2 / 0 | — | +30 / +80 / +5 | +32 / +91 / +7 |
+| Attachments | +1 / 0 / 0 | +18 / +6 / +1 | — | +179 / +151 / +9 | +188 / +166 / +8 |
+| ULR Scopes | +1 / 0 / 0 | +13 / +5 / 0 | — | +160 / +164 / +10 | New |
+| Ammo | +1 / 0 / 0 | +16 / +2 / 0 | — | +287 / +137 / +8 | +290 / +147 / +9 |
+| 338 | 0 / 0 / 0 | 0 / +1 / 0 | — | +19 / +74 / +6 | +36 / +116 / +8 |
+| Scaled Ragdolls | 0 / 0 / 0 | +5 / +3 / 0 | — | New | New |
+| 408 | 0 / 0 / 0 | +1 / +2 / 0 | — | +23 / +44 / +1 | +31 / +54 / 0 |
+| 308 | 0 / 0 / 0 | +2 / +1 / 0 | — | +24 / +73 / +6 | +33 / +83 / +6 |
+| 50 | 0 / 0 / 0 | +5 / +1 / 0 | — | +43 / +51 / +2 | +55 / +70 / +2 |
+| 300WM | 0 / +1 / 0 | +2 / +2 / 0 | — | +27 / +77 / +2 | +32 / +112 / +5 |
+| 7.82 Warbird | 0 / 0 / 0 | +2 / +1 / 0 | — | +45 / +127 / +8 | New |
+| 300PRC | 0 / 0 / 0 | +5 / +1 / 0 | — | +24 / +42 / +2 | +33 / +51 / +3 |
+| 3006 | 0 / 0 / 0 | +2 / +2 / 0 | — | +15 / +44 / +3 | +19 / +65 / +4 |
+| Bevs | 0 / 0 / 0 | 0 / 0 / 0 | — | +8 / +25 / +1 | +9 / +32 / +1 |
 
 </details>
 
@@ -99,17 +99,17 @@ Comparison baseline for delivery gating: `nearest_earlier (2026-12-31T05:16:22.7
 
 ### Growth since Nov 23, 2026 morning
 
-Baseline supplied by the author. The latest column uses the Dec 31, 2026 04:44:00 PM NST tracker snapshot.
+Baseline supplied by the author. The latest column uses the Dec 31, 2026 05:56:46 PM NST tracker snapshot.
 
 | Metric | Reported baseline | Latest | Net change | Growth |
 |---|---:|---:|---:|---:|
-| Subscriptions | 128 | 1,568 | +1,440 | +1125.0% |
-| Item visitors | 529 | 3,646 | +3,117 | +589.2% |
+| Subscriptions | 128 | 1,572 | +1,444 | +1128.1% |
+| Item visitors | 529 | 3,647 | +3,118 | +589.4% |
 | Favorites | 28 | 175 | +147 | +525.0% |
 | Published mods | 8 | 15 | +7 | +87.5% |
-| Conversion | 24.2% | 43.0% | +18.8 pp | — |
+| Conversion | 24.2% | 43.1% | +18.9 pp | — |
 
-Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new releases (42.8%)**.
+Subscriber growth came from **+825 on existing mods (57.1%)** and **+619 on new releases (42.9%)**.
 
 <details>
 <summary>Reported observations and individual subscriber growth</summary>
@@ -125,11 +125,11 @@ Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new 
 
 | Mod | Nov 23, 2026 morning | Latest subscribers | Change |
 |---|---:|---:|---:|
-| MRP | Unreleased | 250 | +250 |
+| MRP | Unreleased | 251 | +251 |
 | BRP | 52 | 87 | +35 |
-| Attachments | 20 | 231 | +211 |
-| ULR Scopes | Unreleased | 171 | +171 |
-| Ammo | 5 | 314 | +309 |
+| Attachments | 20 | 232 | +212 |
+| ULR Scopes | Unreleased | 172 | +172 |
+| Ammo | 5 | 315 | +310 |
 | 338 | 5 | 62 | +57 |
 | Scaled Ragdolls | Unreleased | 67 | +67 |
 | 408 | 12 | 55 | +43 |
@@ -145,23 +145,23 @@ Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new 
 
 ## 6. Confirmed repacks
 
-**Confirmed repacks retrieved** · Dec 31, 2026 04:44:00 PM NST · **448 pack subscriptions** across **5 verified packs** (strictly separated from direct subscriptions and unverified candidates).
+**Confirmed repacks retrieved** · Dec 31, 2026 05:56:46 PM NST · **449 pack subscriptions** across **5 verified packs** (strictly separated from direct subscriptions and unverified candidates).
 
 | Workshop pack | MTVM mods covered | Subscribers | Visitors | Favorites |
 |---|---|---:|---:|---:|
 | [M_Pak_Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3760914787) | 50, 408 | 293 | 109 | 0 |
 | [Houses Loaded Guns Loading Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=3832533759) | 50, 408, 308, Attachments, Ammo, Bevs | 77 | 48 | 1 |
-| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | 50 | 60 | 3 | 0 |
+| [Lost Paradise Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3827514401) | 50 | 61 | 3 | 0 |
 | [COB_WeaponPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3843754734) | 408 | 16 | 29 | 0 |
 | [CipherZ Server Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3839315696) | 50, 408, 308, Attachments, Ammo, 338, 300PRC, 3006, 300WM | 2 | 1 | 0 |
 
-**Candidate audit queue (`data/repack_candidates.json`, excluded from totals):** 49 tracked candidate(s) — COB_ServerPack [Unverified candidate], COB_VehiclePack [Unverified candidate], M_Pak1 [Awaiting index coverage], M_Pak1_1 [Awaiting index coverage], M_Pak1_2 [Awaiting index coverage], M_Pak1_3 [Awaiting index coverage], Top Shelf Development [Shared asset match], SNAFU Weapons [Unverified candidate], Advanced Weapon Scopes [Unverified candidate], Mortys Weapons [Unverified candidate], Backpack Weapons, Melee Slot + 2x Capacity [Unverified candidate], AJs Weapons [Unverified candidate], My Delta Force Weapons [Unverified candidate], [M.W.P] Modular Weapon Pack [Unverified candidate], Universal Weapon Cleaning [Unverified candidate], Asmond Vanilla Weapons [Unverified candidate], Bags-Guns [Unverified candidate], [Remastered] Arma Weapon Pack [Unverified candidate], GRW ER7 Gauss Rifle [Unverified candidate], Central European Asset Pack [Unverified candidate], More Melee Weapons [Unverified candidate], Quadley's Tools and Melee Weapons [Unverified candidate], FOX WEAPONS 2.0 [Unverified candidate], Stone Temple Assets [Unverified candidate], Blackout's EDO Weapons [Unverified candidate], DayZ-Expansion-Map-Assets [Unverified candidate], DayZ-Expansion-Weapons [Unverified candidate], GSC Gameworld Assets (JMC Edition) [Unverified candidate], TLZ SAAMI for Snafu Weapons [Unverified candidate], SCiFi Weapons [Unverified candidate], Jiggles - Only One Weapon Slot [Unverified candidate], More Durable Weapons - Extra [Unverified candidate], [Remastered] Arma Weapon Pack – Sound Fix [Unverified candidate], My Delta Force Weapons Pendant [Unverified candidate], Panacea Weapons - 1.30 Fix [Unverified candidate], Nw No Weapon Sway [Unverified candidate], A DayZ Life Server Pack [Unverified candidate], Realistic Weapons and Suppressors Pack [Unverified candidate], NCPR Weapons [Unverified candidate], Buca Weapons [Unverified candidate], Vehicle Shooting Rifles [Unverified candidate], Techs Weapon Mod [Unverified candidate], Marmite Server Pack - Every Mod in a Big Black Jar [Unverified candidate], BDE Bipod for Vanilla Guns [Unverified candidate], Huge Advance Weapon Pack [Unverified candidate], CipherZ Assets [Unverified candidate], More Durable Weapons [Unverified candidate], MWGSMTechno-Weapons [Unverified candidate], Hollow World - Server Pack [Unverified candidate].
+**Candidate audit queue (`data/repack_candidates.json`, excluded from totals):** 51 tracked candidate(s) — COB_ServerPack [Unverified candidate], COB_VehiclePack [Unverified candidate], M_Pak1 [Awaiting index coverage], M_Pak1_1 [Awaiting index coverage], M_Pak1_2 [Awaiting index coverage], M_Pak1_3 [Awaiting index coverage], Top Shelf Development [Shared asset match], SNAFU Weapons [Unverified candidate], Advanced Weapon Scopes [Unverified candidate], Mortys Weapons [Unverified candidate], Backpack Weapons, Melee Slot + 2x Capacity [Unverified candidate], AJs Weapons [Unverified candidate], My Delta Force Weapons [Unverified candidate], [M.W.P] Modular Weapon Pack [Unverified candidate], Universal Weapon Cleaning [Unverified candidate], Asmond Vanilla Weapons [Unverified candidate], Bags-Guns [Unverified candidate], [Remastered] Arma Weapon Pack [Unverified candidate], GRW ER7 Gauss Rifle [Unverified candidate], Central European Asset Pack [Unverified candidate], More Melee Weapons [Unverified candidate], Quadley's Tools and Melee Weapons [Unverified candidate], FOX WEAPONS 2.0 [Unverified candidate], Stone Temple Assets [Unverified candidate], Blackout's EDO Weapons [Unverified candidate], DayZ-Expansion-Map-Assets [Unverified candidate], DayZ-Expansion-Weapons [Unverified candidate], GSC Gameworld Assets (JMC Edition) [Unverified candidate], TLZ SAAMI for Snafu Weapons [Unverified candidate], SCiFi Weapons [Unverified candidate], Jiggles - Only One Weapon Slot [Unverified candidate], More Durable Weapons - Extra [Unverified candidate], [Remastered] Arma Weapon Pack – Sound Fix [Unverified candidate], My Delta Force Weapons Pendant [Unverified candidate], Panacea Weapons - 1.30 Fix [Unverified candidate], Nw No Weapon Sway [Unverified candidate], A DayZ Life Server Pack [Unverified candidate], Realistic Weapons and Suppressors Pack [Unverified candidate], NCPR Weapons [Unverified candidate], Buca Weapons [Unverified candidate], Vehicle Shooting Rifles [Unverified candidate], Techs Weapon Mod [Unverified candidate], Marmite Server Pack - Every Mod in a Big Black Jar [Unverified candidate], BDE Bipod for Vanilla Guns [Unverified candidate], Huge Advance Weapon Pack [Unverified candidate], CipherZ Assets [Unverified candidate], More Durable Weapons [Unverified candidate], MWGSMTechno-Weapons [Unverified candidate], Hollow World - Server Pack [Unverified candidate], Priz's Weapon Mod [Unverified candidate], BDE Weapons Pack [Unverified candidate].
 
 ## 7. Server adoption (independently timestamped)
 
-**Server snapshot collected** · Dec 31, 2026 04:45:32 PM NST · **Fresh until** Dec 31, 2026 08:45:32 PM NST · Status: **Fresh (<4h)**
+**Server snapshot collected** · Dec 31, 2026 04:45:32 PM NST · **Fresh until** Dec 31, 2026 08:45:32 PM NST · Status: **Fresh (<4h · older than Workshop snapshot)**
 
-![Server adoption](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/server_adoption.svg)
+![Server adoption](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/server_adoption.svg)
 
 | Direct servers | Indirect (repack) servers | Either | Both | Online confirmed | Players | Capacity |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -169,7 +169,7 @@ Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new 
 
 ## 8. Collection adoption (Tracker D)
 
-**Collections retrieved** · Dec 31, 2026 04:44:01 PM NST · Provider status: `ok` (tracked separately from repacks and subscription totals).
+**Collections retrieved** · Dec 31, 2026 05:56:47 PM NST · Provider status: `ok` (tracked separately from repacks and subscription totals).
 
 | Collection | Status / Source | Items | Matched MTVM mods |
 |---|---|---:|---|
@@ -179,6 +179,7 @@ Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new 
 
 | Mod | Event | Newfoundland date and time | Evidence |
 |---|---|---|---|
+| ULR Scopes | Steam update · Workshop timestamp changed | Dec 31, 2026 04:57 PM NST | Steam timestamp |
 | 50 | Steam update · Workshop timestamp changed | Dec 31, 2026 04:42 PM NST | Steam timestamp |
 | Ammo | Steam update · Workshop timestamp changed | Dec 31, 2026 04:41 PM NST | Steam timestamp |
 | Scaled Ragdolls | Steam update · Workshop timestamp changed | Dec 31, 2026 10:55 AM NST | Steam timestamp |
@@ -278,41 +279,42 @@ Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new 
 
 | Mod and update | Pre-update snapshot | Since baseline | 24h | 48h | 72h | 7d | 30d |
 |---|---|---|---|---|---|---|---|
+| ULR Scopes · Workshop timestamp changed | Dec 31, 2026 04:44:00 PM NST | +1 / 0 / 0 | — | — | — | — | — |
 | 50 · Workshop timestamp changed | Dec 31, 2026 07:50:32 AM NST | +2 / 0 / 0 | — | — | — | — | — |
-| Ammo · Workshop timestamp changed | Dec 31, 2026 07:50:32 AM NST | +3 / 0 / 0 | — | — | — | — | — |
+| Ammo · Workshop timestamp changed | Dec 31, 2026 07:50:32 AM NST | +4 / 0 / 0 | — | — | — | — | — |
 | Scaled Ragdolls · Workshop timestamp changed | Dec 31, 2026 07:50:32 AM NST | +2 / +3 / 0 | — | — | — | — | — |
-| 300WM · Workshop timestamp changed | Dec 30, 2026 10:17:56 PM NST | +2 / +1 / 0 | — | — | — | — | — |
+| 300WM · Workshop timestamp changed | Dec 30, 2026 10:17:56 PM NST | +2 / +2 / 0 | — | — | — | — | — |
 | 3006 · Workshop timestamp changed | Dec 30, 2026 10:17:56 PM NST | +2 / +2 / 0 | — | — | — | — | — |
-| MRP · Workshop timestamp changed | Dec 30, 2026 09:25:45 PM NST | +8 / +16 / 0 | — | — | — | — | — |
-| MRP · Workshop timestamp changed | Dec 30, 2026 04:51:46 PM NST | +14 / +21 / +1 | — | — | — | — | — |
-| ULR Scopes · Workshop timestamp changed | Dec 30, 2026 12:06:39 AM NST | +23 / +13 / +2 | — | — | — | — | — |
+| MRP · Workshop timestamp changed | Dec 30, 2026 09:25:45 PM NST | +9 / +16 / 0 | — | — | — | — | — |
+| MRP · Workshop timestamp changed | Dec 30, 2026 04:51:46 PM NST | +15 / +21 / +1 | +15 / +21 / +1 (+51.4 min late) | — | — | — | — |
+| ULR Scopes · Workshop timestamp changed | Dec 30, 2026 12:06:39 AM NST | +24 / +13 / +2 | — | — | — | — | — |
 | Bevs · Workshop timestamp changed | Dec 29, 2026 10:40:11 PM NST | 0 / 0 / 0 | 0 / 0 / 0 (+112.7 min late) | — | — | — | — |
-| MRP · Workshop timestamp changed | Dec 29, 2026 10:40:11 PM NST | +18 / +33 / +2 | +13 / +19 / +2 (+113.6 min late) | — | — | — | — |
+| MRP · Workshop timestamp changed | Dec 29, 2026 10:40:11 PM NST | +19 / +33 / +2 | +13 / +19 / +2 (+113.6 min late) | — | — | — | — |
 | 300PRC · Workshop timestamp changed | Dec 29, 2026 07:55:37 PM NST | +3 / +1 / 0 | −1 / 0 / 0 (+23.2 min late) | — | — | — | — |
 | 308 · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | 0 / +2 / 0 | −1 / +1 / 0 (+61.1 min late) | −2 / +1 / 0 (+50.4 min late) | — | — | — |
 | BRP · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | 0 / +3 / 0 | 0 / 0 / 0 (+63.0 min late) | 0 / +1 / 0 (+52.4 min late) | — | — | — |
-| 300WM · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +2 / +1 / 0 | 0 / 0 / 0 (+63.6 min late) | 0 / 0 / 0 (+53.0 min late) | — | — | — |
+| 300WM · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +2 / +2 / 0 | 0 / 0 / 0 (+63.6 min late) | 0 / 0 / 0 (+53.0 min late) | — | — | — |
 | 3006 · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +2 / +2 / 0 | 0 / 0 / 0 (+64.2 min late) | 0 / 0 / 0 (+53.5 min late) | — | — | — |
-| MRP · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +33 / +49 / +2 | +15 / +19 / 0 (+64.9 min late) | +28 / +35 / +2 (+54.2 min late) | — | — | — |
+| MRP · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +34 / +49 / +2 | +15 / +19 / 0 (+64.9 min late) | +28 / +35 / +2 (+54.2 min late) | — | — | — |
 | 7.82 Warbird · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +4 / +3 / 0 | +1 / +2 / 0 (+65.9 min late) | +2 / +2 / 0 (+55.2 min late) | — | — | — |
 | 300PRC · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +3 / +1 / 0 | 0 / 0 / 0 (+66.9 min late) | 0 / 0 / 0 (+56.3 min late) | — | — | — |
 | 338 · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | 0 / +2 / 0 | 0 / +1 / 0 (+67.5 min late) | −2 / +1 / 0 (+56.8 min late) | — | — | — |
 | 50 · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +11 / +2 / 0 | +2 / +1 / 0 (+68.1 min late) | +8 / +1 / 0 (+57.5 min late) | — | — | — |
 | 408 · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +4 / +3 / 0 | +2 / 0 / 0 (+68.6 min late) | +2 / +2 / 0 (+58.0 min late) | — | — | — |
-| Ammo · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +38 / +11 / +1 | +18 / +6 / +1 (+69.4 min late) | +33 / +10 / +1 (+58.8 min late) | — | — | — |
-| ULR Scopes · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +39 / +16 / +1 | +17 / +3 / −1 (+71.3 min late) | +32 / +12 / +1 (+60.6 min late) | — | — | — |
+| Ammo · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +39 / +11 / +1 | +18 / +6 / +1 (+69.4 min late) | +33 / +10 / +1 (+58.8 min late) | — | — | — |
+| ULR Scopes · Workshop timestamp changed | Dec 29, 2026 12:28:23 AM NST | +40 / +16 / +1 | +17 / +3 / −1 (+71.3 min late) | +32 / +12 / +1 (+60.6 min late) | — | — | — |
 | 7.82 Warbird · Workshop timestamp changed | Dec 28, 2026 08:32:06 AM NST | +4 / +4 / 0 | — | — | — | — | — |
 | 300PRC · Workshop timestamp changed | Dec 28, 2026 08:32:06 AM NST | +4 / +2 / 0 | — | — | — | — | — |
 | 308 · Workshop timestamp changed | Dec 28, 2026 08:32:06 AM NST | 0 / +3 / 0 | — | — | — | — | — |
 | 50 · Workshop timestamp changed | Dec 28, 2026 08:32:06 AM NST | +12 / +3 / 0 | — | — | — | — | — |
 | 408 · Workshop timestamp changed | Dec 28, 2026 08:32:06 AM NST | +5 / +4 / 0 | — | — | — | — | — |
-| ULR Scopes · Workshop timestamp changed | Dec 26, 2026 09:28:39 PM NST | +100 / +18 / +1 | — | +61 / +2 / 0 (+44.5 min late) | +78 / +5 / −1 (+83.1 min late) | — | — |
-| ULR Scopes · Workshop timestamp changed | Dec 24, 2026 09:29:30 AM NST | +123 / +35 / +3 | — | — | — | — | — |
-| ULR Scopes · Workshop timestamp changed | Dec 23, 2026 09:55:09 PM NST | +124 / +37 / +3 | +6 / +6 / +1 (+109.6 min late) | +14 / +11 / +1 (+12.3 min late) | +25 / +19 / +2 (+67.9 min late) | — | — |
+| ULR Scopes · Workshop timestamp changed | Dec 26, 2026 09:28:39 PM NST | +101 / +18 / +1 | — | +61 / +2 / 0 (+44.5 min late) | +78 / +5 / −1 (+83.1 min late) | — | — |
+| ULR Scopes · Workshop timestamp changed | Dec 24, 2026 09:29:30 AM NST | +124 / +35 / +3 | — | — | — | — | — |
+| ULR Scopes · Workshop timestamp changed | Dec 23, 2026 09:55:09 PM NST | +125 / +37 / +3 | +6 / +6 / +1 (+109.6 min late) | +14 / +11 / +1 (+12.3 min late) | +25 / +19 / +2 (+67.9 min late) | — | — |
 | BRP · Workshop timestamp changed | Dec 22, 2026 10:57:17 PM NST | +5 / +23 / 0 | — | — | +4 / +15 / +1 (+26.2 min late) | +5 / +20 / 0 (+46.0 min late) | — |
 | Bevs · Workshop timestamp changed | Dec 22, 2026 10:57:17 PM NST | +2 / +3 / 0 | — | — | +2 / +2 / 0 (+32.5 min late) | +2 / +3 / 0 (+52.3 min late) | — |
-| Attachments · Workshop timestamp changed | Dec 22, 2026 10:57:17 PM NST | +142 / +59 / +4 | — | — | +12 / +26 / +2 (+40.7 min late) | +113 / +46 / +2 (+60.5 min late) | — |
-| MRP · Workshop timestamp changed | Dec 22, 2026 07:31:44 PM NST | +143 / +319 / +11 | +8 / +82 / +1 (+24.2 min late) | +22 / +145 / +7 (+23.7 min late) | — | +125 / +286 / +9 (+75.9 min late) | — |
+| Attachments · Workshop timestamp changed | Dec 22, 2026 10:57:17 PM NST | +143 / +59 / +4 | — | — | +12 / +26 / +2 (+40.7 min late) | +113 / +46 / +2 (+60.5 min late) | — |
+| MRP · Workshop timestamp changed | Dec 22, 2026 07:31:44 PM NST | +144 / +319 / +11 | +8 / +82 / +1 (+24.2 min late) | +22 / +145 / +7 (+23.7 min late) | — | +125 / +286 / +9 (+75.9 min late) | — |
 | 300PRC · Workshop timestamp changed | Dec 22, 2026 07:31:44 PM NST | +5 / +9 / 0 | +1 / +3 / 0 (+25.3 min late) | −1 / +4 / 0 (+24.7 min late) | — | +2 / +8 / 0 (+76.9 min late) | — |
 | 338 · Workshop timestamp changed | Dec 22, 2026 07:31:44 PM NST | +3 / +13 / −1 | 0 / +3 / 0 (+25.7 min late) | −1 / +4 / 0 (+25.2 min late) | — | +3 / +12 / −1 (+77.4 min late) | — |
 | 308 · Workshop timestamp changed | Dec 22, 2026 07:31:44 PM NST | +1 / +8 / +1 | +1 / +2 / 0 (+27.1 min late) | 0 / +3 / 0 (+26.6 min late) | — | 0 / +7 / +1 (+78.8 min late) | — |
@@ -320,11 +322,11 @@ Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new 
 | 50 · Workshop timestamp changed | Dec 22, 2026 07:31:44 PM NST | +25 / +15 / −1 | +1 / +2 / 0 (+28.0 min late) | +2 / +2 / 0 (+27.4 min late) | — | +16 / +14 / −1 (+79.6 min late) | — |
 | BRP · Workshop timestamp changed | Dec 22, 2026 07:31:44 PM NST | +6 / +24 / 0 | +5 / +7 / +1 (+28.3 min late) | +6 / +12 / +1 (+27.8 min late) | — | +6 / +21 / 0 (+80.0 min late) | — |
 | 338 · Workshop timestamp changed | Dec 21, 2026 11:50:21 PM NST | +3 / +15 / −1 | −1 / +4 / 0 (+46.3 min late) | — | — | — | — |
-| ULR Scopes · Workshop timestamp changed | Dec 21, 2026 11:50:21 PM NST | +130 / +63 / +3 | +5 / +17 / −1 (+51.4 min late) | — | — | — | — |
-| ULR Scopes · Workshop timestamp changed | Dec 20, 2026 09:46:54 PM NST | +137 / +74 / +3 | +7 / +11 / 0 (+83.8 min late) | +12 / +27 / −1 (+23.6 min late) | — | +65 / +58 / +2 (+13.3 min late) | — |
-| MRP · Workshop timestamp changed | Dec 20, 2026 09:46:54 PM NST | +186 / +644 / +20 | +20 / +190 / +2 (+88.3 min late) | +45 / +338 / +9 (+28.1 min late) | — | +135 / +576 / +18 (+17.9 min late) | — |
-| MRP · Workshop timestamp changed | Dec 20, 2026 01:24:50 AM NST | +213 / +899 / +34 | +34 / +279 / +16 (+2.0 min late) | +51 / +461 / +16 (+70.4 min late) | +72 / +600 / +23 (+26.2 min late) | — | — |
-| MRP · Workshop timestamp changed | Dec 17, 2026 07:18:33 PM NST | +242 / +1,113 / +43 | — | +25 / +184 / +9 (+99.5 min late) | — | +121 / +939 / +39 (+78.5 min late) | — |
+| ULR Scopes · Workshop timestamp changed | Dec 21, 2026 11:50:21 PM NST | +131 / +63 / +3 | +5 / +17 / −1 (+51.4 min late) | — | — | — | — |
+| ULR Scopes · Workshop timestamp changed | Dec 20, 2026 09:46:54 PM NST | +138 / +74 / +3 | +7 / +11 / 0 (+83.8 min late) | +12 / +27 / −1 (+23.6 min late) | — | +65 / +58 / +2 (+13.3 min late) | — |
+| MRP · Workshop timestamp changed | Dec 20, 2026 09:46:54 PM NST | +187 / +644 / +20 | +20 / +190 / +2 (+88.3 min late) | +45 / +338 / +9 (+28.1 min late) | — | +135 / +576 / +18 (+17.9 min late) | — |
+| MRP · Workshop timestamp changed | Dec 20, 2026 01:24:50 AM NST | +214 / +899 / +34 | +34 / +279 / +16 (+2.0 min late) | +51 / +461 / +16 (+70.4 min late) | +72 / +600 / +23 (+26.2 min late) | — | — |
+| MRP · Workshop timestamp changed | Dec 17, 2026 07:18:33 PM NST | +243 / +1,113 / +43 | — | +25 / +184 / +9 (+99.5 min late) | — | +121 / +939 / +39 (+78.5 min late) | — |
 | 7.82 Warbird · Workshop timestamp changed | Dec 17, 2026 07:18:33 PM NST | +19 / +40 / +1 | — | +5 / +13 / +1 (+100.5 min late) | — | +14 / +34 / +1 (+79.4 min late) | — |
 | 50 · Workshop timestamp changed | Dec 17, 2026 07:18:33 PM NST | +34 / +28 / 0 | — | +5 / +3 / 0 (+101.2 min late) | — | +11 / +15 / +1 (+80.2 min late) | — |
 | 408 · Workshop timestamp changed | Dec 17, 2026 07:18:33 PM NST | +18 / +23 / +1 | — | +4 / +9 / +1 (+101.8 min late) | — | +11 / +17 / +1 (+80.8 min late) | — |
@@ -332,19 +334,19 @@ Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new 
 | 300PRC · Workshop timestamp changed | Dec 17, 2026 07:18:33 PM NST | +10 / +17 / 0 | — | +2 / +3 / 0 (+104.3 min late) | — | +4 / +12 / 0 (+83.2 min late) | — |
 | 308 · Workshop timestamp changed | Dec 17, 2026 07:18:33 PM NST | +8 / +22 / +2 | — | 0 / +6 / 0 (+105.2 min late) | — | +7 / +17 / +1 (+84.1 min late) | — |
 | 3006 · Workshop timestamp changed | Dec 17, 2026 07:18:33 PM NST | +8 / +16 / 0 | — | 0 / +2 / 0 (+107.0 min late) | — | +5 / +11 / 0 (+86.0 min late) | — |
-| 300WM · Workshop timestamp changed | Dec 17, 2026 07:18:33 PM NST | +10 / +20 / 0 | — | +2 / +3 / 0 (+107.8 min late) | — | +7 / +12 / 0 (+86.7 min late) | — |
+| 300WM · Workshop timestamp changed | Dec 17, 2026 07:18:33 PM NST | +10 / +21 / 0 | — | +2 / +3 / 0 (+107.8 min late) | — | +7 / +12 / 0 (+86.7 min late) | — |
 | 3006 · Workshop timestamp changed | Dec 17, 2026 04:13:28 PM NST | +8 / +16 / 0 | 0 / +1 / 0 (+7.7 min late) | 0 / +2 / 0 (+70.0 min late) | 0 / +4 / 0 (+0.7 min late) | — | — |
-| 300WM · Workshop timestamp changed | Dec 17, 2026 04:13:28 PM NST | +10 / +20 / 0 | 0 / +1 / 0 (+8.3 min late) | +2 / +3 / 0 (+70.6 min late) | +2 / +3 / 0 (+1.2 min late) | — | — |
-| MRP · Workshop timestamp changed | Dec 17, 2026 01:04:33 PM NST | +243 / +1,148 / +43 | +9 / +83 / +3 (+6.7 min late) | — | — | — | — |
-| MRP · Workshop timestamp changed | Dec 17, 2026 09:27:23 AM NST | +243 / +1,164 / +42 | +6 / +86 / +2 (+21.6 min late) | +14 / +134 / +2 (+117.5 min late) | +38 / +383 / +17 (+29.7 min late) | — | — |
-| ULR Scopes · Workshop timestamp changed | Dec 17, 2026 09:27:23 AM NST | +149 / +106 / +6 | 0 / +6 / +1 (+31.6 min late) | +1 / +7 / +1 (+9.1 min late) | +7 / +20 / +2 (+39.7 min late) | — | — |
-| ULR Scopes · Workshop timestamp changed | Dec 16, 2026 01:40:27 PM NST | +148 / +109 / +6 | −1 / +6 / +1 (+100.4 min late) | −1 / +10 / +1 (+47.5 min late) | +3 / +14 / +1 (+6.1 min late) | — | — |
+| 300WM · Workshop timestamp changed | Dec 17, 2026 04:13:28 PM NST | +10 / +21 / 0 | 0 / +1 / 0 (+8.3 min late) | +2 / +3 / 0 (+70.6 min late) | +2 / +3 / 0 (+1.2 min late) | — | — |
+| MRP · Workshop timestamp changed | Dec 17, 2026 01:04:33 PM NST | +244 / +1,148 / +43 | +9 / +83 / +3 (+6.7 min late) | — | — | — | — |
+| MRP · Workshop timestamp changed | Dec 17, 2026 09:27:23 AM NST | +244 / +1,164 / +42 | +6 / +86 / +2 (+21.6 min late) | +14 / +134 / +2 (+117.5 min late) | +38 / +383 / +17 (+29.7 min late) | — | — |
+| ULR Scopes · Workshop timestamp changed | Dec 17, 2026 09:27:23 AM NST | +150 / +106 / +6 | 0 / +6 / +1 (+31.6 min late) | +1 / +7 / +1 (+9.1 min late) | +7 / +20 / +2 (+39.7 min late) | — | — |
+| ULR Scopes · Workshop timestamp changed | Dec 16, 2026 01:40:27 PM NST | +149 / +109 / +6 | −1 / +6 / +1 (+100.4 min late) | −1 / +10 / +1 (+47.5 min late) | +3 / +14 / +1 (+6.1 min late) | — | — |
 | 50 · Workshop timestamp changed | Dec 15, 2026 11:58:04 PM NST | +33 / +32 / 0 | 0 / +4 / 0 (+118.8 min late) | — | −1 / +4 / 0 (+77.0 min late) | — | — |
-| Ammo · Workshop timestamp changed | Dec 15, 2026 05:50:38 PM NST | +264 / +118 / +6 | +2 / +9 / 0 (+52.7 min late) | — | — | +108 / +80 / +5 (+9.2 min late) | — |
+| Ammo · Workshop timestamp changed | Dec 15, 2026 05:50:38 PM NST | +265 / +118 / +6 | +2 / +9 / 0 (+52.7 min late) | — | — | +108 / +80 / +5 (+9.2 min late) | — |
 | 408 · Workshop timestamp changed | Dec 15, 2026 05:50:38 PM NST | +18 / +26 / +1 | +1 / +3 / 0 (+67.4 min late) | — | — | +9 / +18 / +1 (+23.9 min late) | — |
-| ULR Scopes · Workshop timestamp changed | Dec 15, 2026 03:05:43 AM NST | +150 / +116 / +6 | — | — | +1 / +15 / +1 (+77.0 min late) | +23 / +54 / +2 (+76.1 min late) | — |
+| ULR Scopes · Workshop timestamp changed | Dec 15, 2026 03:05:43 AM NST | +151 / +116 / +6 | — | — | +1 / +15 / +1 (+77.0 min late) | +23 / +54 / +2 (+76.1 min late) | — |
 | 50 · Workshop timestamp changed | Dec 15, 2026 03:05:43 AM NST | +35 / +34 / 0 | — | — | +1 / +6 / 0 (+85.4 min late) | +10 / +16 / +1 (+84.4 min late) | — |
-| ULR Scopes · Workshop timestamp changed | Dec 13, 2026 08:12:21 PM NST | +148 / +118 / +6 | — | −1 / +6 / 0 (+1.5 min late) | — | — | — |
+| ULR Scopes · Workshop timestamp changed | Dec 13, 2026 08:12:21 PM NST | +149 / +118 / +6 | — | −1 / +6 / 0 (+1.5 min late) | — | — | — |
 | 50 · Workshop timestamp changed | Dec 13, 2026 03:35:02 PM NST | +35 / +37 / +1 | — | +1 / +5 / +1 (+17.1 min late) | +2 / +7 / +1 (+22.7 min late) | +6 / +14 / +1 (+29.7 min late) | — |
 | 408 · Workshop timestamp changed | Dec 06, 2026 05:23:26 PM NST | +22 / +33 / 0 | — | — | +2 / +1 / 0 (+102.9 min late) | — | — |
 | 50 · Workshop timestamp changed | Dec 06, 2026 05:23:26 PM NST | +41 / +39 / +1 | — | — | +2 / +1 / 0 (+105.2 min late) | — | — |
@@ -354,7 +356,7 @@ Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new 
 | 50 · Workshop timestamp changed | Dec 02, 2026 03:10:43 PM NST | +40 / +50 / +2 | — | −2 / +7 / 0 (+51.2 min late) | −3 / +7 / 0 (+3.2 min late) | — | — |
 | 408 · Workshop timestamp changed | Nov 28, 2026 01:25:07 AM NST | +31 / +50 / 0 | — | — | — | — | — |
 | BRP · v1.30.5 → v1.30.6 | Nov 27, 2026 08:54:43 PM NST | +32 / +89 / +7 | — | +2 / +7 / +2 (+67.8 min late) | — | — | +30 / +86 / +7 (+47.5 min late) |
-| 300WM · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +32 / +111 / +5 | — | — | — | — | — |
+| 300WM · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +32 / +112 / +5 | — | — | — | — | — |
 | 3006 · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +19 / +65 / +4 | — | — | — | — | — |
 | 408 · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +31 / +54 / 0 | — | — | — | — | — |
 | 50 · November 27 update baseline | Nov 27, 2026 10:31:00 AM NST | +55 / +70 / +2 | — | — | — | — | — |
@@ -363,6 +365,7 @@ Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new 
 
 | Event | Target | Nearest before | At or after |
 |---|---|---|---|
+| MRP · Steam update · Dec 30, 2026 05:05 PM NST | 24h · Dec 31, 2026 05:05:24 PM NST | Dec 31, 2026 04:44:00 PM NST · 250 / 1,285 / 47 | Dec 31, 2026 05:56:46 PM NST · 251 / 1,285 / 47 |
 | ULR Scopes · Steam update · Dec 30, 2026 01:52 AM NST | 24h · Dec 31, 2026 01:52:11 AM NST | Dec 31, 2026 01:46:22 AM NST · 164 / 204 / 13 | Dec 31, 2026 07:50:32 AM NST · 166 / 207 / 13 |
 | Bevs · Steam update · Dec 29, 2026 11:53 PM NST | 24h · Dec 30, 2026 11:53:38 PM NST | Dec 30, 2026 10:17:56 PM NST · 14 / 40 / 2 | Dec 31, 2026 01:46:22 AM NST · 14 / 40 / 2 |
 | MRP · Steam update · Dec 29, 2026 11:52 PM NST | 24h · Dec 30, 2026 11:52:47 PM NST | Dec 30, 2026 10:17:56 PM NST · 243 / 1,269 / 47 | Dec 31, 2026 01:46:22 AM NST · 245 / 1,271 / 47 |
@@ -675,36 +678,36 @@ Subscriber growth came from **+823 on existing mods (57.2%)** and **+617 on new 
 
 ## 10. Milestones
 
-![Progress bars for subscriber milestones](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/milestones.svg)
+![Progress bars for subscriber milestones](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/milestones.svg)
 
-- Closest to **100** individual subscribers: **Ammo** at **314** (0 to go).
+- Closest to **100** individual subscribers: **Ammo** at **315** (0 to go).
 - All configured portfolio milestones reached.
-  - Portfolio **300**: 1,568 / 300 (522.7%) · First observed Nov 29, 2026 04:27 AM NST
-  - Portfolio **500**: 1,568 / 500 (313.6%) · First observed Dec 10, 2026 07:41 AM NST
-  - Portfolio **1,000**: 1,568 / 1,000 (156.8%) · First observed Dec 25, 2026 03:53 PM NST
+  - Portfolio **300**: 1,572 / 300 (524.0%) · First observed Nov 29, 2026 04:27 AM NST
+  - Portfolio **500**: 1,572 / 500 (314.4%) · First observed Dec 10, 2026 07:41 AM NST
+  - Portfolio **1,000**: 1,572 / 1,000 (157.2%) · First observed Dec 25, 2026 03:53 PM NST
 
 ## 11. Performance highlights
 
-- **Biggest subscriber gains** · Attachments +7, ULR Scopes +5, Ammo +3, MRP +3, 50 +2, 300PRC +2, Scaled Ragdolls +2, 408 +1, 308 +1, 338 +1, 3006 +1, 300WM +1, 7.82 Warbird +1.
-- **Biggest visitor gains** · MRP +11, Attachments +5, Scaled Ragdolls +3, BRP +1, 3006 +1, ULR Scopes +1.
-- **Subscriber losses** · BRP −1.
-- **New all-time subscriber peaks** · MRP 250, Attachments 231, ULR Scopes 171, Ammo 314, Scaled Ragdolls 67, 408 55, 50 77, 300WM 39, 7.82 Warbird 51, 300PRC 56, 3006 25.
-- **Highest ratios on 30+ visitors** · Ammo 154.7%, ULR Scopes 82.2%, Attachments 81.1%.
+- **Biggest subscriber gains** · Attachments +1, Ammo +1, ULR Scopes +1, MRP +1.
+- **Biggest visitor gains** · 300WM +1.
+- **Subscriber losses** · None in latest collection.
+- **New all-time subscriber peaks** · MRP 251, Attachments 232, ULR Scopes 172, Ammo 315.
+- **Highest ratios on 30+ visitors** · Ammo 155.2%, ULR Scopes 82.7%, Attachments 81.4%.
 - **Below 25% on 30+ visitors** · MRP 19.5%.
 - **Small samples (<30 visitors)** · None in latest collection.
 
 ## 12. Coverage & verification status
 
 - **Identity & scope verified**: SteamID64 `76561198255759143`, DayZ AppID `221100`, unique IDs (`15` direct + `5` repacks), row sums verified (`True`).
-- **Run classification**: `fresh_all` (`workflow=in_progress`, `dataset=fresh_all`). Detail: Run 53031472355 was generating this report. Its final conclusion was pending at render time.
-- **Delivery rule evaluation**: mode=`full_report`, send=`True`, reason=`manual_dispatch_always_reports`, baseline=`nearest_earlier (2026-12-31T05:16:22.716048Z, ~15.0h)`.
-- **Candidate queue (`repack_candidates.json`) provider**: `ok` (49 candidates, excluded from totals).
+- **Run classification**: `fresh_direct_older_server` (`workflow=in_progress`, `dataset=fresh_direct_older_server`). Detail: Run 53040922751 was generating this report. Its final conclusion was pending at render time.
+- **Delivery rule evaluation**: mode=`scheduled`, send=`False`, reason=`outside_scheduled_window`, baseline=`nearest_earlier (2026-12-31T11:20:32.794667Z, ~10.1h)`.
+- **Candidate queue (`repack_candidates.json`) provider**: `ok` (51 candidates, excluded from totals).
 - **Collection tracker (`collections.json`) provider**: `ok` (1 tracked collections, excluded from totals).
 
 ## 13. Pinned snapshot & report links
 
-- [Full Growth Report (`reports/growth_details.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/growth_details.md)
-- [Combined Portfolio (`reports/combined.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/combined.md)
-- [Confirmed Repacks (`reports/repacks.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/repacks.md)
-- [Server Adoption (`reports/servers.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/servers.md)
-- Commit-pinned charts (`eba779165ed6`): [overview.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/overview.svg) · [conversion.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/conversion.svg) · [growth.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/growth.svg) · [milestones.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/eba779165ed6f6c021f1c2434fe66d6feb38585e/reports/milestones.svg)
+- [Full Growth Report (`reports/growth_details.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/growth_details.md)
+- [Combined Portfolio (`reports/combined.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/combined.md)
+- [Confirmed Repacks (`reports/repacks.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/repacks.md)
+- [Server Adoption (`reports/servers.md`)](https://github.com/mileslocke01/MTVM-Workshop-Tracker/blob/main/reports/servers.md)
+- Commit-pinned charts (`main`): [overview.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/overview.svg) · [conversion.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/conversion.svg) · [growth.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/growth.svg) · [milestones.svg](https://raw.githubusercontent.com/mileslocke01/MTVM-Workshop-Tracker/main/reports/milestones.svg)
