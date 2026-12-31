@@ -224,7 +224,8 @@ def checked_repacks(registered, details, receipts):
 
 
 def six_hour_slot(when):
-    local = when.astimezone(LOCAL)
+    # Early scheduled collections belong to the upcoming nominal six-hour slot.
+    local = when.astimezone(LOCAL) + timedelta(minutes=12)
     boundary = local.replace(hour=local.hour - local.hour % 6, minute=0, second=0, microsecond=0)
     return boundary.astimezone(timezone.utc)
 
