@@ -1,12 +1,12 @@
 # MTVM Workshop repack subscriptions
 
-**1,511 direct subscriptions** · **450 confirmed-pack subscriptions** · **5 measured packs**
+**1,521 direct subscriptions** · **450 confirmed-pack subscriptions** · **5 measured packs**
 
-**Direct collection** · December 30, 2026 at 22:17:56 NST · Steam Workshop API
+**Direct collection** · December 31, 2026 at 01:46:22 NST · Steam Workshop API
 
-**Repack collection** · December 30, 2026 at 22:17:56 NST · Steam Workshop API
+**Repack collection** · December 31, 2026 at 01:46:22 NST · Steam Workshop API
 
-**Repack comparison** · December 30, 2026 at 21:25:45 NST · Steam Workshop API
+**Repack comparison** · December 30, 2026 at 22:17:56 NST · Steam Workshop API
 
 **Portfolio repack change** · +0 subscriptions
 
@@ -18,19 +18,19 @@ A repack subscription is a Steam subscription to a third-party pack containing t
 
 | Original mod | Direct subscriptions | Confirmed packs | Pack subscriptions | Pack change |
 |---|---:|---:|---:|---:|
-| [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 243 | 0 | 0 | +0 |
+| [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783) | 245 | 0 | 0 | +0 |
 | [BRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3818579618) | 87 | 0 | 0 | +0 |
-| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 219 | 2 | 79 | +0 |
-| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 161 | 0 | 0 | +0 |
-| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 307 | 2 | 79 | +0 |
+| [MTVM Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301) | 222 | 2 | 79 | +0 |
+| [MTVM - ULR Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=3847135921) | 164 | 0 | 0 | +0 |
+| [MTVM Ammo](https://steamcommunity.com/sharedfiles/filedetails/?id=3843276988) | 309 | 2 | 79 | +0 |
 | [MTVM338](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482) | 60 | 1 | 2 | +0 |
 | [MTVM - Scaled Ragdolls](https://steamcommunity.com/sharedfiles/filedetails/?id=3850086943) | 64 | 0 | 0 | +0 |
-| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 54 | 4 | 390 | +0 |
+| [MTVM408](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523) | 53 | 4 | 390 | +0 |
 | [MTVM308](https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346) | 67 | 2 | 79 | +0 |
 | [MTVM50](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025) | 74 | 4 | 434 | +0 |
 | [MTVM300WM](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419659) | 37 | 1 | 2 | +0 |
 | [MTVM - 7.82 Warbird](https://steamcommunity.com/sharedfiles/filedetails/?id=3848417110) | 49 | 0 | 0 | +0 |
-| [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 52 | 1 | 2 | +0 |
+| [MTVM300PRC](https://steamcommunity.com/sharedfiles/filedetails/?id=3843872999) | 53 | 1 | 2 | +0 |
 | [MTVM3006](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090) | 23 | 1 | 2 | +0 |
 | [MTVM Bevs](https://steamcommunity.com/sharedfiles/filedetails/?id=3846225397) | 14 | 1 | 77 | +0 |
 
