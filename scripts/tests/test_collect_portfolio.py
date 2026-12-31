@@ -105,8 +105,12 @@ class CoordinatedCollectionTests(unittest.TestCase):
             self.assertIsNone(self.collect("fallback", "schedule", delay=40 * 60))
             self.assertEqual(saved, self.files())
             fetch.assert_called_once()
-            following = self.collect("next", "schedule", delay=360 * 60)
+            following = self.collect("next", "schedule", delay=343 * 60)
             self.assertEqual(following["collection_slot"], portfolio.workshop.utc_stamp(self.started + timedelta(minutes=355)))
+            saved = self.files()
+            self.assertIsNone(self.collect("next-delayed", "schedule", delay=360 * 60))
+            self.assertEqual(saved, self.files())
+            self.assertEqual(fetch.call_count, 2)
 
     def test_failed_scheduled_attempt_leaves_slot_retryable(self):
         with (patch.object(portfolio.workshop, "discover_ids", side_effect=self.discover),
