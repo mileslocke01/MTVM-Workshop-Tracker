@@ -29,8 +29,8 @@ on:
         required: false
         default: true
   schedule:
-    # Four automatic refreshes daily at midnight, 6 AM, noon and 6 PM Newfoundland time.
-    - cron: "0 0,6,12,18 * * *"
+    # Four automatic refreshes daily 12 minutes before midnight, 6 AM, noon and 6 PM Newfoundland time.
+    - cron: "48 5,11,17,23 * * *"
       timezone: "America/St_Johns"
 
 permissions:
