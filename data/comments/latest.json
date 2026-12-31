@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-31T11:21:28.959523Z",
-  "run_id": "52955276906",
+  "attempted_at": "2026-12-31T20:15:05.127816Z",
+  "run_id": "53031472355",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
@@ -8,18 +8,16 @@
     "3818579618: No verified public thread",
     "3847135921: No verified public thread",
     "3843276988: No verified public thread",
-    "3843587482: No verified public thread",
     "3850086943: No verified public thread",
-    "3842230025: No verified public thread",
     "3845419659: No verified public thread",
     "3848417110: No verified public thread",
-    "3843872999: No verified public thread",
-    "3845419090: HTTP Error 429: Too Many Requests",
+    "3843872999: HTTP Error 429: Too Many Requests",
+    "3845419090: Public scan budget exhausted",
     "3846225397: Public scan budget exhausted",
     "3842888540: Public scan budget exhausted"
   ],
-  "collected_at": "2026-12-31T11:21:43.055843Z",
-  "fresh_until": "2026-12-31T14:21:43.055843Z",
+  "collected_at": "2026-12-31T20:15:22.800283Z",
+  "fresh_until": "2026-12-31T23:15:22.800283Z",
   "items": {
     "3856996783": {
       "title": "MTVM - MRP",
@@ -90,23 +88,37 @@
     {
       "id": "3842684301",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
-      "retrieved_at": "2026-12-31T11:21:34.557110Z",
+      "retrieved_at": "2026-12-31T20:15:11.994748Z",
       "scope": "visible item page",
       "visible": 3
+    },
+    {
+      "id": "3843587482",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
+      "retrieved_at": "2026-12-31T20:15:16.689182Z",
+      "scope": "visible item page",
+      "visible": 1
     },
     {
       "id": "3842450523",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
-      "retrieved_at": "2026-12-31T11:21:41.677491Z",
+      "retrieved_at": "2026-12-31T20:15:19.731099Z",
       "scope": "visible item page",
-      "visible": 4
+      "visible": 5
     },
     {
       "id": "3842661346",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
-      "retrieved_at": "2026-12-31T11:21:43.055843Z",
+      "retrieved_at": "2026-12-31T20:15:21.214082Z",
       "scope": "visible item page",
       "visible": 3
+    },
+    {
+      "id": "3842230025",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025&l=english",
+      "retrieved_at": "2026-12-31T20:15:22.800283Z",
+      "scope": "visible item page",
+      "visible": 1
     }
   ],
   "comments": [
@@ -122,7 +134,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-23T05:57:31.570979Z",
-      "last_observed": "2026-12-31T11:21:34.557110Z",
+      "last_observed": "2026-12-31T20:15:11.994748Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -138,7 +150,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "other",
       "first_observed": "2026-12-23T02:21:10.406430Z",
-      "last_observed": "2026-12-31T11:21:34.557110Z",
+      "last_observed": "2026-12-31T20:15:11.994748Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -154,7 +166,39 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "bug report",
       "first_observed": "2026-12-22T16:44:21.938960Z",
-      "last_observed": "2026-12-31T11:21:34.557110Z",
+      "last_observed": "2026-12-31T20:15:11.994748Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "519767654848914939",
+      "author": "mtvmiles",
+      "text": "The ammo included in this mod will be moved to MTVM - Ammo in a couple days time. It will become a dependency.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-31T16:55:03Z",
+      "workshop_id": "3843587482",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-31T20:15:16.689182Z",
+      "last_observed": "2026-12-31T20:15:16.689182Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "519767654848915036",
+      "author": "mtvmiles",
+      "text": "The ammo included in this mod will be moved to MTVM - Ammo in a couple days time. It will become a dependency.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-31T16:55:37Z",
+      "workshop_id": "3842450523",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-31T20:15:19.731099Z",
+      "last_observed": "2026-12-31T20:15:19.731099Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -170,7 +214,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "compatibility question",
       "first_observed": "2026-12-07T01:33:56.740752Z",
-      "last_observed": "2026-12-31T11:21:41.677491Z",
+      "last_observed": "2026-12-31T20:15:19.731099Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -186,7 +230,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-31T11:21:41.677491Z",
+      "last_observed": "2026-12-31T20:15:19.731099Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -202,7 +246,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-31T11:21:41.677491Z",
+      "last_observed": "2026-12-31T20:15:19.731099Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -218,7 +262,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2026-12-31T11:21:41.677491Z",
+      "last_observed": "2026-12-31T20:15:19.731099Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -234,7 +278,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-20T04:55:06.327637Z",
-      "last_observed": "2026-12-31T11:21:43.055843Z",
+      "last_observed": "2026-12-31T20:15:21.214082Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -250,7 +294,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-19T19:51:18.855862Z",
-      "last_observed": "2026-12-31T11:21:43.055843Z",
+      "last_observed": "2026-12-31T20:15:21.214082Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -266,10 +310,61 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-13T17:34:02.638676Z",
-      "last_observed": "2026-12-31T11:21:43.055843Z",
+      "last_observed": "2026-12-31T20:15:21.214082Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "comment_id": "519767654848915002",
+      "author": "mtvmiles",
+      "text": "The ammo included in this mod will be moved to MTVM - Ammo in a couple days time. It will become a dependency.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-31T16:55:26Z",
+      "workshop_id": "3842230025",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-31T20:15:22.800283Z",
+      "last_observed": "2026-12-31T20:15:22.800283Z",
       "developer_reply": false,
       "possible_unanswered": false
     }
   ],
-  "changes": []
+  "changes": [
+    {
+      "change": "new",
+      "comment_id": "519767654848914939",
+      "author": "mtvmiles",
+      "text": "The ammo included in this mod will be moved to MTVM - Ammo in a couple days time. It will become a dependency.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-31T16:55:03Z",
+      "workshop_id": "3843587482",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-31T20:15:16.689182Z",
+      "last_observed": "2026-12-31T20:15:16.689182Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    },
+    {
+      "change": "new",
+      "comment_id": "519767654848915036",
+      "author": "mtvmiles",
+      "text": "The ammo included in this mod will be moved to MTVM - Ammo in a couple days time. It will become a dependency.",
+      "developer": true,
+      "reply_to": null,
+      "edited": false,
+      "published_at": "2026-12-31T16:55:37Z",
+      "workshop_id": "3842450523",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
+      "classification": "other",
+      "first_observed": "2026-12-31T20:15:19.731099Z",
+      "last_observed": "2026-12-31T20:15:19.731099Z",
+      "developer_reply": false,
+      "possible_unanswered": false
+    }
+  ]
 }

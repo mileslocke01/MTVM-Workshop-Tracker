@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T11:20:33.085425Z",
+  "updated_at": "2026-12-31T20:14:00.713995Z",
   "provider_status": {
     "status": "ok",
     "checked_ids": 10,
     "requested_ids": 10,
-    "skipped_ttl": 37,
-    "total_due": 11,
-    "unchanged_cached": 1,
+    "skipped_ttl": 35,
+    "total_due": 13,
+    "unchanged_cached": 2,
     "retry_after_until": null,
-    "checked_at": "2026-12-31T11:20:33.085425Z",
+    "checked_at": "2026-12-31T20:14:00.713995Z",
     "errors": []
   },
   "allowed_statuses": [
@@ -38,7 +38,7 @@
           "note": "Seeded candidate server pack for non-destructive verification; excluded from confirmed repack counts."
         }
       ],
-      "last_checked_at": "2026-12-30T12:48:06.926282Z",
+      "last_checked_at": "2026-12-31T20:14:00.713995Z",
       "steam_status": {
         "result": 1,
         "title": "COB_ServerPack",
@@ -66,7 +66,7 @@
           "note": "Seeded COB vehicle pack candidate awaiting verification."
         }
       ],
-      "last_checked_at": "2026-12-30T12:48:06.926282Z",
+      "last_checked_at": "2026-12-31T20:14:00.713995Z",
       "steam_status": {
         "result": 1,
         "title": "COB_VehiclePack",
@@ -260,7 +260,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:48:39.217886Z",
-      "last_seen_at": "2026-12-31T05:17:46.579093Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -1199,6 +1199,34 @@
           ],
           "server_count": 15,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "109.248.4.85:2302",
+            "15.204.215.165:9415",
+            "173.234.137.181:33001",
+            "178.13.74.37:2402",
+            "208.115.219.250:27120",
+            "31.214.238.182:11200",
+            "38.103.248.74:27593",
+            "66.151.242.114:2312"
+          ],
+          "carried_forward_server_keys": [
+            "103.45.143.71:2302",
+            "145.40.40.13:2302",
+            "169.58.74.169:2302",
+            "208.115.196.12:2680",
+            "DayZMetrics:124734717",
+            "DayZMetrics:293848472",
+            "DayZMetrics:313623642"
+          ],
+          "server_count": 15,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-31T05:16:23.087377Z",
@@ -1226,7 +1254,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:48:17.666167Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -1860,6 +1888,25 @@
           ],
           "server_count": 6,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "188.40.137.144:3202",
+            "38.103.248.74:27593",
+            "66.45.242.252:2491"
+          ],
+          "carried_forward_server_keys": [
+            "DayZMetrics:10750932",
+            "DayZMetrics:386647198",
+            "DayZMetrics:415567974"
+          ],
+          "server_count": 6,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-31T05:16:23.087377Z",
@@ -1887,7 +1934,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:48:22.002590Z",
-      "last_seen_at": "2026-12-31T05:17:46.579093Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -2540,6 +2587,25 @@
           ],
           "server_count": 6,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "173.234.137.181:33001",
+            "66.151.242.114:2312"
+          ],
+          "carried_forward_server_keys": [
+            "23.26.2.10:2402",
+            "DayZMetrics:124734717",
+            "DayZMetrics:291246178",
+            "DayZMetrics:293848472"
+          ],
+          "server_count": 6,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-31T05:16:23.087377Z",
@@ -2567,7 +2633,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:48:26.375937Z",
-      "last_seen_at": "2026-12-31T05:17:53.141067Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -3155,6 +3221,24 @@
           ],
           "server_count": 5,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "194.50.234.154:2302",
+            "208.115.219.250:27120",
+            "41.76.213.221:2555"
+          ],
+          "carried_forward_server_keys": [
+            "DayZMetrics:10750932",
+            "DayZMetrics:150175200"
+          ],
+          "server_count": 5,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-31T00:55:45.605025Z",
@@ -3182,7 +3266,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-23T19:36:26.982522Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -3760,6 +3844,24 @@
           ],
           "server_count": 5,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "198.96.88.253:2302",
+            "66.45.242.252:2491"
+          ],
+          "carried_forward_server_keys": [
+            "163.245.197.139:2680",
+            "DayZMetrics:315224677",
+            "DayZMetrics:406822882"
+          ],
+          "server_count": 5,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-30T20:21:46.754758Z",
@@ -3787,7 +3889,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:47:10.120835Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -4344,6 +4446,22 @@
           ],
           "server_count": 3,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "193.34.77.152:2309",
+            "41.76.213.221:2555"
+          ],
+          "carried_forward_server_keys": [
+            "103.45.143.71:2302"
+          ],
+          "server_count": 3,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-30T20:21:46.754758Z",
@@ -4891,16 +5009,30 @@
           ],
           "server_count": 2,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T05:17:31.310993Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:293848472",
+            "DayZMetrics:346179"
+          ],
+          "server_count": 2,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
-      "last_checked_at": "2026-12-30T12:48:06.926282Z",
+      "last_checked_at": "2026-12-31T20:14:00.713995Z",
       "steam_status": {
         "result": 1,
         "title": "[M.W.P] Modular Weapon Pack",
         "creator": "76561198128510621",
         "visibility": 0,
         "banned": false,
-        "subscribers": 13371
+        "subscribers": 13376
       },
       "priority": {
         "tier": "weak_lead",
@@ -5419,6 +5551,20 @@
           ],
           "server_count": 2,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-26T16:57:32.339578Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:10750932",
+            "DayZMetrics:418730754"
+          ],
+          "server_count": 2,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-30T20:21:46.754758Z",
@@ -5446,7 +5592,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:47:10.120835Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -5980,6 +6126,21 @@
           ],
           "server_count": 2,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "188.40.137.144:3202"
+          ],
+          "carried_forward_server_keys": [
+            "DayZMetrics:386647198"
+          ],
+          "server_count": 2,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-30T20:21:46.754758Z",
@@ -6007,7 +6168,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:48:06.928044Z",
-      "last_seen_at": "2026-12-31T05:17:31.310993Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -6500,6 +6661,21 @@
           "carried_forward_server_keys": [],
           "server_count": 2,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "136.175.187.82:2302"
+          ],
+          "carried_forward_server_keys": [
+            "DayZMetrics:293848472"
+          ],
+          "server_count": 2,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-30T20:21:46.754758Z",
@@ -6973,7 +7149,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:47:10.120835Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -7423,6 +7599,19 @@
           "observed_at": "2026-12-31T05:16:29.435152Z",
           "snapshot_collected_at": "2026-12-31T05:17:53.141067Z",
           "source_run_id": "52907258501",
+          "current_server_keys": [
+            "216.173.114.6:2302"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
           "current_server_keys": [
             "216.173.114.6:2302"
           ],
@@ -7456,7 +7645,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:47:10.120835Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -7912,6 +8101,19 @@
           "carried_forward_server_keys": [],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "208.115.219.250:27120"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-31T11:20:33.085425Z",
@@ -7939,7 +8141,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:47:10.120835Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -8389,6 +8591,19 @@
           "observed_at": "2026-12-31T05:16:29.435152Z",
           "snapshot_collected_at": "2026-12-31T05:17:53.141067Z",
           "source_run_id": "52907258501",
+          "current_server_keys": [
+            "216.201.72.70:2000"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
           "current_server_keys": [
             "216.201.72.70:2000"
           ],
@@ -8878,6 +9093,19 @@
           "carried_forward_server_keys": [],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T05:17:31.310993Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:293848472"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-31T11:20:33.085425Z",
@@ -9355,6 +9583,19 @@
           "observed_at": "2026-12-08T02:32:52.500291Z",
           "snapshot_collected_at": "2026-12-31T05:17:53.141067Z",
           "source_run_id": "52907258501",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "117.120.10.149:30748"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-08T02:32:52.500291Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
           "current_server_keys": [],
           "carried_forward_server_keys": [
             "117.120.10.149:30748"
@@ -9844,16 +10085,29 @@
           ],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-16T12:57:38.957186Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:415567974"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
-      "last_checked_at": "2026-12-30T12:48:06.926282Z",
+      "last_checked_at": "2026-12-31T20:14:00.713995Z",
       "steam_status": {
         "result": 1,
         "title": "EDO_WEAPONS",
         "creator": "76561199159374153",
         "visibility": 0,
         "banned": false,
-        "subscribers": 327584
+        "subscribers": 327419
       },
       "priority": {
         "tier": "weak_lead",
@@ -10343,16 +10597,30 @@
           ],
           "server_count": 2,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T05:16:29.435152Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "109.248.4.178:2374",
+            "169.58.74.169:2302"
+          ],
+          "server_count": 2,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
-      "last_checked_at": "2026-12-30T12:48:06.926282Z",
+      "last_checked_at": "2026-12-31T20:14:00.713995Z",
       "steam_status": {
         "result": 1,
         "title": "DayZ-Expansion-Map-Assets",
         "creator": "76561198959715227",
         "visibility": 0,
         "banned": false,
-        "subscribers": 358035
+        "subscribers": 358057
       },
       "priority": {
         "tier": "weak_lead",
@@ -10836,16 +11104,29 @@
           ],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-16T16:58:27.776451Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:406822882"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
-      "last_checked_at": "2026-12-30T12:48:06.926282Z",
+      "last_checked_at": "2026-12-31T20:14:00.713995Z",
       "steam_status": {
         "result": 1,
         "title": "DayZ-Expansion-Weapons",
         "creator": "76561198959715227",
         "visibility": 0,
         "banned": false,
-        "subscribers": 312515
+        "subscribers": 313139
       },
       "priority": {
         "tier": "weak_lead",
@@ -11319,16 +11600,29 @@
           ],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-25T12:30:36.430188Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:346179"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
-      "last_checked_at": "2026-12-30T12:48:06.926282Z",
+      "last_checked_at": "2026-12-31T20:14:00.713995Z",
       "steam_status": {
         "result": 1,
         "title": "GSC Gameworld Assets (JMC Edition)",
         "creator": "76561197985277393",
         "visibility": 0,
         "banned": false,
-        "subscribers": 170471
+        "subscribers": 170435
       },
       "priority": {
         "tier": "weak_lead",
@@ -11346,7 +11640,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:47:10.120835Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -11796,6 +12090,19 @@
           "observed_at": "2026-12-31T05:16:29.435152Z",
           "snapshot_collected_at": "2026-12-31T05:17:53.141067Z",
           "source_run_id": "52907258501",
+          "current_server_keys": [
+            "15.204.215.165:9415"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
           "current_server_keys": [
             "15.204.215.165:9415"
           ],
@@ -12456,6 +12763,19 @@
           ],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-16T12:57:38.957186Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:415567974"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-30T13:00:27.236486Z",
@@ -12939,6 +13259,19 @@
           "carried_forward_server_keys": [],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T05:17:53.141067Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:150175200"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-30T20:21:46.754758Z",
@@ -13241,7 +13574,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-24T12:47:10.120835Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -13691,6 +14024,19 @@
           "observed_at": "2026-12-31T05:16:29.435152Z",
           "snapshot_collected_at": "2026-12-31T05:17:53.141067Z",
           "source_run_id": "52907258501",
+          "current_server_keys": [
+            "41.76.213.221:2555"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
           "current_server_keys": [
             "41.76.213.221:2555"
           ],
@@ -14180,6 +14526,19 @@
           ],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-08T02:32:52.500291Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "117.120.10.149:30748"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-30T20:21:46.754758Z",
@@ -14663,6 +15022,19 @@
           "carried_forward_server_keys": [],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T05:17:31.310993Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "DayZMetrics:293848472"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-31T00:55:45.605025Z",
@@ -15044,14 +15416,14 @@
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
-      "last_checked_at": "2026-12-30T12:48:06.926282Z",
+      "last_checked_at": "2026-12-31T20:14:00.713995Z",
       "steam_status": {
         "result": 1,
         "title": "ADL Buildings Pack",
         "creator": "76561198860615151",
         "visibility": 0,
         "banned": false,
-        "subscribers": 14
+        "subscribers": 15
       },
       "priority": {
         "tier": "weak_lead",
@@ -15525,6 +15897,19 @@
           ],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-18T17:12:33.206637Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "95.70.201.157:2302"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-31T00:55:45.605025Z",
@@ -15723,7 +16108,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-25T19:24:05.491111Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -16146,6 +16531,21 @@
           "observed_at": "2026-12-31T05:16:29.435152Z",
           "snapshot_collected_at": "2026-12-31T05:17:53.141067Z",
           "source_run_id": "52907258501",
+          "current_server_keys": [
+            "212.22.93.9:2332"
+          ],
+          "carried_forward_server_keys": [
+            "DayZMetrics:188361"
+          ],
+          "server_count": 2,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
           "current_server_keys": [
             "212.22.93.9:2332"
           ],
@@ -16753,16 +17153,29 @@
           ],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-26T13:57:04.683693Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "94.16.117.238:2302"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
-      "last_checked_at": "2026-12-30T12:48:06.926282Z",
+      "last_checked_at": "2026-12-31T20:14:00.713995Z",
       "steam_status": {
         "result": 1,
         "title": "Techs Weapon Mod",
         "creator": "76561198056769848",
         "visibility": 0,
         "banned": false,
-        "subscribers": 13887
+        "subscribers": 13880
       },
       "priority": {
         "tier": "weak_lead",
@@ -16780,7 +17193,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-26T13:57:04.683693Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -17132,16 +17545,29 @@
           "carried_forward_server_keys": [],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "89.34.97.17:2302"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
-      "last_checked_at": "2026-12-30T02:10:11.985373Z",
+      "last_checked_at": "2026-12-31T20:14:00.713995Z",
       "steam_status": {
         "result": 1,
         "title": "Marmite Server Pack - Every Mod in a Big Black Jar",
         "creator": "76561197998574385",
         "visibility": 0,
         "banned": false,
-        "subscribers": 97
+        "subscribers": 107
       },
       "priority": {
         "tier": "weak_lead",
@@ -17239,7 +17665,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-26T21:00:48.273537Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -17565,6 +17991,19 @@
           "carried_forward_server_keys": [],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "198.96.88.253:2302"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-31T11:20:33.085425Z",
@@ -17801,6 +18240,19 @@
           "carried_forward_server_keys": [],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T05:16:29.435152Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [],
+          "carried_forward_server_keys": [
+            "163.245.197.139:2680"
+          ],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-30T20:21:46.754758Z",
@@ -17895,7 +18347,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-29T21:53:24.515021Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -18000,6 +18452,19 @@
           "carried_forward_server_keys": [],
           "server_count": 1,
           "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
+          "current_server_keys": [
+            "198.96.88.253:2302"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
         }
       ],
       "last_checked_at": "2026-12-31T00:55:45.605025Z",
@@ -18027,7 +18492,7 @@
       "suspected_original_ids": [],
       "overlap": null,
       "first_observed_at": "2026-12-31T00:55:56.505338Z",
-      "last_seen_at": "2026-12-31T05:16:29.435152Z",
+      "last_seen_at": "2026-12-31T11:20:37.955014Z",
       "evidence": [
         {
           "kind": "server_cooccurrence",
@@ -18048,6 +18513,19 @@
           "observed_at": "2026-12-31T05:16:29.435152Z",
           "snapshot_collected_at": "2026-12-31T05:17:53.141067Z",
           "source_run_id": "52907258501",
+          "current_server_keys": [
+            "66.45.242.252:2491"
+          ],
+          "carried_forward_server_keys": [],
+          "server_count": 1,
+          "basis": "Co-occurs in a matched server inventory and has a pack or asset keyword"
+        },
+        {
+          "kind": "server_cooccurrence",
+          "source": "data/servers/latest.json",
+          "observed_at": "2026-12-31T11:20:37.955014Z",
+          "snapshot_collected_at": "2026-12-31T11:20:37.955014Z",
+          "source_run_id": "52955276906",
           "current_server_keys": [
             "66.45.242.252:2491"
           ],
@@ -18076,14 +18554,14 @@
   ],
   "intake_state": {
     "last_server_snapshot": {
-      "collected_at": "2026-12-31T05:17:53.141067Z",
-      "collection_run_id": "52907258501",
-      "ingested_at": "2026-12-31T05:17:53.141067Z"
+      "collected_at": "2026-12-31T11:20:37.955014Z",
+      "collection_run_id": "52955276906",
+      "ingested_at": "2026-12-31T11:20:37.955014Z"
     },
     "last_summary": {
       "status": "ingested",
-      "collected_at": "2026-12-31T05:17:53.141067Z",
-      "collection_run_id": "52907258501",
+      "collected_at": "2026-12-31T11:20:37.955014Z",
+      "collection_run_id": "52955276906",
       "added": 0,
       "updated": 33,
       "skipped_identical": 0,
@@ -18091,7 +18569,7 @@
     }
   },
   "refresh_state": {
-    "cursor_id": "3821610253",
+    "cursor_id": "3154500253",
     "budget": 10
   }
 }

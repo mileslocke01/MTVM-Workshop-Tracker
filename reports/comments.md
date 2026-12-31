@@ -1,13 +1,16 @@
 # Public Workshop comments
 
-2026-12-31T11:21:43.055843Z
+2026-12-31T20:15:22.800283Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
 
-**0 new or edited comments**
+**2 new or edited comments**
 
 ## MTVM - 338
+
+- [2026-12-31T16:55:03Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english) · mtvmiles · other, developer
+  > The ammo included in this mod will be moved to MTVM - Ammo in a couple days time. It will become a dependency.
 
 - [2026-12-02T00:09:51Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english) · payoutrivals · repack request, possible unanswered
   > Hello! First of all, thank you for your work on this mod. I really appreciate the time and effort you put into creating it. I&#x27;m currently working on a DayZ server called \*\*REDPILL\*\*, and I would like to ask for your permission to repack your mod into our server pack so that our players can use it without having to subscribe to it separately. Would you be willing to grant us permission to do so? Also, if possible, could you share your Discord username or a Discord invitation link? It would be great to have a way to contact you directly in case we have any questions or need to discuss anything related to your mod. Thank you for your time, and keep up the great work! Best regards, REDPILL Server Team
@@ -16,6 +19,9 @@ Developer replies require a verified creator identifier and an explicit parent c
   > Like for the mod, can I get a repackaging?
 
 ## MTVM - 408
+
+- [2026-12-31T16:55:37Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · mtvmiles · other, developer
+  > The ammo included in this mod will be moved to MTVM - Ammo in a couple days time. It will become a dependency.
 
 - [2026-12-06T21:17:57Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english) · mtvmiles · compatibility question, developer
   > Yeah, having the optional compatibility pbos for SNAFU or RWB installed without the corresponding mods will bring issues. Thanks for sharing your fix.
@@ -143,16 +149,19 @@ Developer replies require a verified creator identifier and an explicit parent c
 - [2026-12-20T22:14:14Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3845419090&l=english) · SHDAgentRocky · feedback, possible unanswered
   > These rifles are dope bro, great work, I was wondering if I could include a selection of them and the prerequisite mods in my server mod pack?
 
+## MTVM - 50
+
+- [2026-12-31T16:55:26Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025&l=english) · mtvmiles · other, developer
+  > The ammo included in this mod will be moved to MTVM - Ammo in a couple days time. It will become a dependency.
+
 - 3856996783: No verified public thread
 - 3818579618: No verified public thread
 - 3847135921: No verified public thread
 - 3843276988: No verified public thread
-- 3843587482: No verified public thread
 - 3850086943: No verified public thread
-- 3842230025: No verified public thread
 - 3845419659: No verified public thread
 - 3848417110: No verified public thread
-- 3843872999: No verified public thread
-- 3845419090: HTTP Error 429: Too Many Requests
+- 3843872999: HTTP Error 429: Too Many Requests
+- 3845419090: Public scan budget exhausted
 - 3846225397: Public scan budget exhausted
 - 3842888540: Public scan budget exhausted
