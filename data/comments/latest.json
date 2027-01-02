@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2027-01-01T19:54:45.688488Z",
-  "run_id": "53190922205",
+  "attempted_at": "2027-01-02T01:00:32.624721Z",
+  "run_id": "53226373689",
   "interval_hours": 3,
   "status": "partial",
   "errors": [
@@ -9,26 +9,26 @@
     "3847135921: No verified public thread",
     "3843276988: No verified public thread",
     "3850086943: No verified public thread",
+    "3848417110: No verified public thread",
     "3845419659: HTTP Error 429: Too Many Requests",
-    "3848417110: Public scan budget exhausted",
     "3843872999: Public scan budget exhausted",
     "3845419090: Public scan budget exhausted",
     "3846225397: Public scan budget exhausted",
     "3842888540: Public scan budget exhausted"
   ],
-  "collected_at": "2027-01-01T19:55:01.500260Z",
-  "fresh_until": "2027-01-01T22:55:01.500260Z",
+  "collected_at": "2027-01-02T01:00:49.273028Z",
+  "fresh_until": "2027-01-02T04:00:49.273028Z",
   "items": {
     "3856996783": {
       "title": "MTVM - MRP",
       "collection": false
     },
-    "3818579618": {
-      "title": "Budget Rifle Pack - 1.30.6",
-      "collection": false
-    },
     "3842684301": {
       "title": "MTVM - Attachments",
+      "collection": false
+    },
+    "3818579618": {
+      "title": "Budget Rifle Pack - 1.30.6",
       "collection": false
     },
     "3847135921": {
@@ -59,12 +59,12 @@
       "title": "MTVM - 50",
       "collection": false
     },
-    "3845419659": {
-      "title": "MTVM - 300WM",
-      "collection": false
-    },
     "3848417110": {
       "title": "MTVM - 7.82 Warbird",
+      "collection": false
+    },
+    "3845419659": {
+      "title": "MTVM - 300WM",
       "collection": false
     },
     "3843872999": {
@@ -88,35 +88,35 @@
     {
       "id": "3842684301",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
-      "retrieved_at": "2027-01-01T19:54:51.350487Z",
+      "retrieved_at": "2027-01-02T01:00:37.321207Z",
       "scope": "visible item page",
       "visible": 3
     },
     {
       "id": "3843587482",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
-      "retrieved_at": "2027-01-01T19:54:55.553347Z",
+      "retrieved_at": "2027-01-02T01:00:43.440222Z",
       "scope": "visible item page",
       "visible": 1
     },
     {
       "id": "3842450523",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
-      "retrieved_at": "2027-01-01T19:54:58.324097Z",
+      "retrieved_at": "2027-01-02T01:00:46.346053Z",
       "scope": "visible item page",
       "visible": 5
     },
     {
       "id": "3842661346",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
-      "retrieved_at": "2027-01-01T19:54:59.802054Z",
+      "retrieved_at": "2027-01-02T01:00:47.872853Z",
       "scope": "visible item page",
       "visible": 3
     },
     {
       "id": "3842230025",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025&l=english",
-      "retrieved_at": "2027-01-01T19:55:01.500260Z",
+      "retrieved_at": "2027-01-02T01:00:49.273028Z",
       "scope": "visible item page",
       "visible": 1
     }
@@ -134,7 +134,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-23T05:57:31.570979Z",
-      "last_observed": "2027-01-01T19:54:51.350487Z",
+      "last_observed": "2027-01-02T01:00:37.321207Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -150,7 +150,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "other",
       "first_observed": "2026-12-23T02:21:10.406430Z",
-      "last_observed": "2027-01-01T19:54:51.350487Z",
+      "last_observed": "2027-01-02T01:00:37.321207Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -166,7 +166,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842684301&l=english",
       "classification": "bug report",
       "first_observed": "2026-12-22T16:44:21.938960Z",
-      "last_observed": "2027-01-01T19:54:51.350487Z",
+      "last_observed": "2027-01-02T01:00:37.321207Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -182,7 +182,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843587482&l=english",
       "classification": "other",
       "first_observed": "2026-12-31T20:15:16.689182Z",
-      "last_observed": "2027-01-01T19:54:55.553347Z",
+      "last_observed": "2027-01-02T01:00:43.440222Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -198,7 +198,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-31T20:15:19.731099Z",
-      "last_observed": "2027-01-01T19:54:58.324097Z",
+      "last_observed": "2027-01-02T01:00:46.346053Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -214,7 +214,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "compatibility question",
       "first_observed": "2026-12-07T01:33:56.740752Z",
-      "last_observed": "2027-01-01T19:54:58.324097Z",
+      "last_observed": "2027-01-02T01:00:46.346053Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -230,7 +230,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2027-01-01T19:54:58.324097Z",
+      "last_observed": "2027-01-02T01:00:46.346053Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -246,7 +246,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2027-01-01T19:54:58.324097Z",
+      "last_observed": "2027-01-02T01:00:46.346053Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -262,7 +262,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842450523&l=english",
       "classification": "other",
       "first_observed": "2026-12-06T20:43:40.168945Z",
-      "last_observed": "2027-01-01T19:54:58.324097Z",
+      "last_observed": "2027-01-02T01:00:46.346053Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -278,7 +278,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "feedback",
       "first_observed": "2026-12-20T04:55:06.327637Z",
-      "last_observed": "2027-01-01T19:54:59.802054Z",
+      "last_observed": "2027-01-02T01:00:47.872853Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -294,7 +294,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-19T19:51:18.855862Z",
-      "last_observed": "2027-01-01T19:54:59.802054Z",
+      "last_observed": "2027-01-02T01:00:47.872853Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -310,7 +310,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842661346&l=english",
       "classification": "other",
       "first_observed": "2026-12-13T17:34:02.638676Z",
-      "last_observed": "2027-01-01T19:54:59.802054Z",
+      "last_observed": "2027-01-02T01:00:47.872853Z",
       "developer_reply": false,
       "possible_unanswered": false
     },
@@ -326,7 +326,7 @@
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025&l=english",
       "classification": "other",
       "first_observed": "2026-12-31T20:15:22.800283Z",
-      "last_observed": "2027-01-01T19:55:01.500260Z",
+      "last_observed": "2027-01-02T01:00:49.273028Z",
       "developer_reply": false,
       "possible_unanswered": false
     }
