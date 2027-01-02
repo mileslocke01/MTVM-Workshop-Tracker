@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "53246524108",
+  "collection_run_id": "53263643692",
   "collection_slot": "2027-01-02T03:30:00Z",
   "collection_trigger": "workflow_dispatch",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2027-01-02T06:11:56.716073Z",
+  "fresh_until": "2027-01-02T09:02:37.942953Z",
   "direct": {
-    "collected_at": "2027-01-02T04:11:56.716073Z",
-    "collected_at_local": "2027-01-02T00:41:56.716073-03:30",
+    "collected_at": "2027-01-02T07:02:37.942953Z",
+    "collected_at_local": "2027-01-02T03:32:37.942953-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 1674,
-      "visitors": 3711,
+      "subscribers": 1683,
+      "visitors": 3713,
       "favorites": 178
     }
   },
   "indirect": {
-    "collected_at": "2027-01-02T04:11:56.716073Z",
-    "collected_at_local": "2027-01-02T00:41:56.716073-03:30",
+    "collected_at": "2027-01-02T07:02:37.942953Z",
+    "collected_at_local": "2027-01-02T03:32:37.942953-03:30",
     "listing_count": 5,
     "totals": {
-      "subscribers": 457,
+      "subscribers": 455,
       "visitors": 191,
       "favorites": 1
     },
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2027-01-02T04:11:56.716073Z",
-        "confirmed_at": "2027-01-02T04:11:56.855441Z"
+        "first_check": "2027-01-02T07:02:37.942953Z",
+        "confirmed_at": "2027-01-02T07:02:38.122062Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2027-01-02T04:11:56.716073Z",
-        "confirmed_at": "2027-01-02T04:11:56.855441Z"
+        "first_check": "2027-01-02T07:02:37.942953Z",
+        "confirmed_at": "2027-01-02T07:02:38.122062Z"
       }
     }
   },
@@ -41,8 +41,8 @@
     "deduplication_key": "workshop_listing_id",
     "listing_count": 20,
     "totals": {
-      "subscribers": 2131,
-      "visitors": 3902,
+      "subscribers": 2138,
+      "visitors": 3904,
       "favorites": 179
     },
     "unique_people": null,
@@ -53,14 +53,14 @@
     {
       "id": "3856996783",
       "name": "MTVM - MRP",
-      "direct_subscribers": 265,
+      "direct_subscribers": 266,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3842684301",
       "name": "MTVM Attachments",
-      "direct_subscribers": 263,
+      "direct_subscribers": 267,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -77,14 +77,14 @@
     {
       "id": "3847135921",
       "name": "MTVM - ULR Scopes",
-      "direct_subscribers": 207,
+      "direct_subscribers": 211,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 331,
+      "direct_subscribers": 332,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -94,7 +94,7 @@
     {
       "id": "3843587482",
       "name": "MTVM338",
-      "direct_subscribers": 62,
+      "direct_subscribers": 63,
       "confirmed_pack_ids": [
         "3839315696"
       ],
@@ -103,7 +103,7 @@
     {
       "id": "3850086943",
       "name": "MTVM - Scaled Ragdolls",
-      "direct_subscribers": 78,
+      "direct_subscribers": 76,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -117,7 +117,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 394
+      "indirect_subscribers": 392
     },
     {
       "id": "3842661346",
@@ -139,7 +139,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 441
+      "indirect_subscribers": 439
     },
     {
       "id": "3848417110",
@@ -187,10 +187,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2027-01-02T04:12:01.669276Z",
-    "collected_at_local": "2027-01-02T00:42:01.669276-03:30",
-    "fresh_until": "2027-01-02T08:12:01.669276Z",
-    "collection_run_id": "53246524108",
+    "collected_at": "2027-01-02T07:02:44.764268Z",
+    "collected_at_local": "2027-01-02T03:32:44.764268-03:30",
+    "fresh_until": "2027-01-02T11:02:44.764268Z",
+    "collection_run_id": "53263643692",
     "metrics": {
       "direct": 81,
       "indirect": 9,
@@ -199,7 +199,7 @@
       "matched_in_this_collection": 21,
       "last_known_only": 69,
       "online_confirmed": 0,
-      "population": 14,
+      "population": 21,
       "population_reporting_servers": 21,
       "capacity": 596,
       "capacity_reporting_servers": 21,
