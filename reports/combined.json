@@ -1,25 +1,25 @@
 {
-  "collection_run_id": "53263643692",
-  "collection_slot": "2027-01-02T03:30:00Z",
-  "collection_trigger": "workflow_dispatch",
+  "collection_run_id": "53285288784",
+  "collection_slot": "2027-01-02T09:30:00Z",
+  "collection_trigger": "schedule",
   "reporting_timezone": "America/St_Johns",
-  "fresh_until": "2027-01-02T09:02:37.942953Z",
+  "fresh_until": "2027-01-02T12:34:11.164413Z",
   "direct": {
-    "collected_at": "2027-01-02T07:02:37.942953Z",
-    "collected_at_local": "2027-01-02T03:32:37.942953-03:30",
+    "collected_at": "2027-01-02T10:34:11.164413Z",
+    "collected_at_local": "2027-01-02T07:04:11.164413-03:30",
     "listing_count": 15,
     "totals": {
-      "subscribers": 1683,
-      "visitors": 3713,
+      "subscribers": 1682,
+      "visitors": 3715,
       "favorites": 178
     }
   },
   "indirect": {
-    "collected_at": "2027-01-02T07:02:37.942953Z",
-    "collected_at_local": "2027-01-02T03:32:37.942953-03:30",
+    "collected_at": "2027-01-02T10:34:11.164413Z",
+    "collected_at_local": "2027-01-02T07:04:11.164413-03:30",
     "listing_count": 5,
     "totals": {
-      "subscribers": 455,
+      "subscribers": 456,
       "visitors": 191,
       "favorites": 1
     },
@@ -27,13 +27,13 @@
     "unavailable": {
       "3838704760": {
         "reason": "Steam result 9",
-        "first_check": "2027-01-02T07:02:37.942953Z",
-        "confirmed_at": "2027-01-02T07:02:38.122062Z"
+        "first_check": "2027-01-02T10:34:11.164413Z",
+        "confirmed_at": "2027-01-02T10:34:11.223622Z"
       },
       "3833235363": {
         "reason": "Steam result 9",
-        "first_check": "2027-01-02T07:02:37.942953Z",
-        "confirmed_at": "2027-01-02T07:02:38.122062Z"
+        "first_check": "2027-01-02T10:34:11.164413Z",
+        "confirmed_at": "2027-01-02T10:34:11.223622Z"
       }
     }
   },
@@ -42,7 +42,7 @@
     "listing_count": 20,
     "totals": {
       "subscribers": 2138,
-      "visitors": 3904,
+      "visitors": 3906,
       "favorites": 179
     },
     "unique_people": null,
@@ -53,7 +53,7 @@
     {
       "id": "3856996783",
       "name": "MTVM - MRP",
-      "direct_subscribers": 266,
+      "direct_subscribers": 265,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -84,7 +84,7 @@
     {
       "id": "3843276988",
       "name": "MTVM Ammo",
-      "direct_subscribers": 332,
+      "direct_subscribers": 331,
       "confirmed_pack_ids": [
         "3832533759",
         "3839315696"
@@ -103,7 +103,7 @@
     {
       "id": "3850086943",
       "name": "MTVM - Scaled Ragdolls",
-      "direct_subscribers": 76,
+      "direct_subscribers": 77,
       "confirmed_pack_ids": [],
       "indirect_subscribers": 0
     },
@@ -117,7 +117,7 @@
         "3839315696",
         "3843754734"
       ],
-      "indirect_subscribers": 392
+      "indirect_subscribers": 393
     },
     {
       "id": "3842661346",
@@ -139,7 +139,7 @@
         "3832533759",
         "3839315696"
       ],
-      "indirect_subscribers": 439
+      "indirect_subscribers": 440
     },
     {
       "id": "3848417110",
@@ -187,10 +187,10 @@
   ],
   "server_adoption": {
     "status": "partial",
-    "collected_at": "2027-01-02T07:02:44.764268Z",
-    "collected_at_local": "2027-01-02T03:32:44.764268-03:30",
-    "fresh_until": "2027-01-02T11:02:44.764268Z",
-    "collection_run_id": "53263643692",
+    "collected_at": "2027-01-02T10:34:15.811898Z",
+    "collected_at_local": "2027-01-02T07:04:15.811898-03:30",
+    "fresh_until": "2027-01-02T14:34:15.811898Z",
+    "collection_run_id": "53285288784",
     "metrics": {
       "direct": 81,
       "indirect": 9,
@@ -199,9 +199,9 @@
       "matched_in_this_collection": 21,
       "last_known_only": 69,
       "online_confirmed": 0,
-      "population": 21,
+      "population": 18,
       "population_reporting_servers": 21,
-      "capacity": 596,
+      "capacity": 646,
       "capacity_reporting_servers": 21,
       "countries": {
         "Unknown": 66,

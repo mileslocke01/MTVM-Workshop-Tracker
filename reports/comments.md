@@ -1,11 +1,11 @@
 # Public Workshop comments
 
-2027-01-02T04:13:09.294989Z
+2027-01-02T10:35:18.084293Z
 
 Visible public comments only. Categories and possible unanswered questions are advisory.
 Developer replies require a verified creator identifier and an explicit parent comment.
 
-**0 new or edited comments**
+**1 new or edited comments**
 
 ## MTVM - 338
 
@@ -87,6 +87,9 @@ Developer replies require a verified creator identifier and an explicit parent c
 
 ## MTVM - MRP
 
+- [2027-01-02T09:53:44Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · KBR-Kasi · feedback
+  > thx for your great mod - but its hard to run a server if there are so many updates ;-)
+
 - [2026-12-21T04:01:03Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783&l=english) · mtvmiles · other, developer
   > Yeah, go for it.
 
@@ -154,7 +157,6 @@ Developer replies require a verified creator identifier and an explicit parent c
 - [2026-12-31T16:55:26Z](https://steamcommunity.com/sharedfiles/filedetails/?id=3842230025&l=english) · mtvmiles · other, developer
   > The ammo included in this mod will be moved to MTVM - Ammo in a couple days time. It will become a dependency.
 
-- 3856996783: No verified public thread
 - 3818579618: No verified public thread
 - 3847135921: No verified public thread
 - 3843276988: No verified public thread
